@@ -11,6 +11,7 @@ from __future__ import annotations
 
 import asyncio
 import json
+import os
 import re
 from dataclasses import dataclass
 from pathlib import Path
@@ -23,7 +24,8 @@ from app.services.knowledge import read_document, split_sections
 
 log = structlog.get_logger()
 
-CONTENT_DIR = Path(__file__).resolve().parents[2] / "content"
+# In Docker the package lives in site-packages, so the image sets CONTENT_DIR=/app/content.
+CONTENT_DIR = Path(os.environ.get("CONTENT_DIR") or Path(__file__).resolve().parents[2] / "content")
 
 # Animations the web player can draw (web/src/features/learn/scenarios.ts). Keep the two lists in step.
 SCENARIOS: dict[str, str] = {

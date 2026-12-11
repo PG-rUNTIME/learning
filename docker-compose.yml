@@ -1,0 +1,122 @@
+# Whole stack in one command:
+#   cp .env.example .env     (or just run ./start.sh, which does it for you)
+#   docker compose up --build
+# Then open http://localhost:3000
+#
+# Optional: run a local AI model instead of a cloud key:
+#   docker compose --profile local-llm up --build
+
+name: learner-licence
+
+x-backend: &backend
+  build: ./backend
+  image: learner-licence-backend
+  env_file: .env
+  environment: &backend-env
+    DATABASE_URL: postgresql+asyncpg://llb:${POSTGRES_PASSWORD:-llb-dev-password}@db:5432/llb
+    REDIS_URL: redis://redis:6379/0
+    MEDIA_DIR: /app/media
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: llb
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-llb-dev-password}
+      POSTGRES_DB: llb
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U llb -d llb"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    <<: *backend
+    command: ["api"]
+    environment:
+      <<: *backend-env
+      WEB_PROXY_SECRET: ${WEB_PROXY_SECRET:-dev-only-proxy-secret-change-me}
+    ports: ["${API_PORT:-8001}:8000"]
+    volumes:
+      - media:/app/media
+      - ./extracted:/data/extracted:ro   # the question bank and Highway Code text
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    restart: unless-stopped
+
+  # Runs once after the API is healthy: loads questions, course and signs, and indexes the Highway Code.
+  # Safe to re-run; it skips what is already loaded.
+  seed:
+    <<: *backend
+    entrypoint: ["/bin/sh", "-c"]
+    command:
+      - |
+        set -e
+        if [ ! -f /app/media/.seeded ]; then
+          llb import-questions /data/extracted/questions.json
+          touch /app/media/.seeded
+        fi
+        llb import-course --content /app/content --signs /data/extracted/signs
+        HC=$$(sha256sum /data/extracted/highway_code.md | cut -d" " -f1)
+        if [ "$$(cat /app/media/.hc-hash 2>/dev/null)" != "$$HC" ]; then
+          if llb ingest-highway-code /data/extracted/highway_code.md --source "Highway Code"; then
+            echo "$$HC" > /app/media/.hc-hash
+          else
+            echo "Highway Code indexing skipped (add an AI key to .env, then: docker compose run --rm seed)"
+          fi
+        fi
+    volumes:
+      - media:/app/media
+      - ./extracted:/data/extracted:ro
+    depends_on:
+      api: {condition: service_healthy}
+    restart: "no"
+
+  worker:
+    <<: *backend
+    command: ["worker"]
+    healthcheck: {disable: true}   # the image check is for the HTTP API
+    volumes: [media:/app/media]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      api: {condition: service_healthy}
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ./web
+      args:
+        NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_IDS:-}
+        NEXT_PUBLIC_APP_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
+    environment:
+      BACKEND_URL: http://api:8000
+      WEB_PROXY_SECRET: ${WEB_PROXY_SECRET:-dev-only-proxy-secret-change-me}
+    ports: ["${WEB_PORT:-3000}:3000"]
+    depends_on:
+      api: {condition: service_healthy}
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-llm"]
+    volumes: [ollama:/root/.ollama]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:
+  media:
+  ollama:
