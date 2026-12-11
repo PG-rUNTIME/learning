@@ -1,0 +1,952 @@
+{
+ "id": "l1203",
+ "module_id": "m12",
+ "title": "Reservation and secondary signs",
+ "summary": "You will be able to identify reservation lanes, understand how secondary plates modify primary rules, and recognise the specific vehicle classes and traffic light instructions in the Highway Code.",
+ "sections": [
+  "18.2 Road traffic signs-summary of symbols and signs › R301 – Reservation signs",
+  "18.2 Road traffic signs-summary of symbols and signs › (R)560 – Exclusive secondary signs",
+  "18.2 Road traffic signs-summary of symbols and signs › Daytime",
+  "18.2 Road traffic signs-summary of symbols and signs › Nighttime",
+  "18.2 Road traffic signs-summary of symbols and signs › Bus – a motor vehicle designed or adapted to carry more than 16 persons including the driver",
+  "18.2 Road traffic signs-summary of symbols and signs › Taxi – motor car taxi – maximum 9 persons – operate for reward",
+  "18.2 Road traffic signs-summary of symbols and signs › Midi bus – a bus designed or adapted to carry up to 35 persons (more than 16 but not more than 35)",
+  "18.2 Road traffic signs-summary of symbols and signs › Delivery vehicle – a goods vehicle in the process of loading or delivering goods",
+  "18.2 Road traffic signs-summary of symbols and signs › A goods vehicle is a motor vehicle designed or adapted to carry goods. goods is any movable property",
+  "18.2 Road traffic signs-summary of symbols and signs › Goods vehicle with a mass limit",
+  "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign",
+  "18.2 Road traffic signs-summary of symbols and signs › Direction",
+  "18.2 Road traffic signs-summary of symbols and signs › Pay and display",
+  "18.2 Road traffic signs-summary of symbols and signs › Gross vehicle mass or gross combination mass",
+  "18.2 Road traffic signs-summary of symbols and signs › Engine size",
+  "18.2 Road traffic signs-summary of symbols and signs › Local access",
+  "18.2 Road traffic signs-summary of symbols and signs › Distance",
+  "18.2 Road traffic signs-summary of symbols and signs › Number of vehicles",
+  "18.2 Road traffic signs-summary of symbols and signs › Pedal cycle",
+  "18.2 Road traffic signs-summary of symbols and signs › Motor cycle",
+  "18.2 Road traffic signs-summary of symbols and signs › Motor car – a motor vehicle designed or adapted to carry up to 9 persons",
+  "18.2 Road traffic signs-summary of symbols and signs › Axle massload – gross axle massload or gross axle unit massload",
+  "18.2 Road traffic signs-summary of symbols and signs › Construction vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Dangerous goods vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Abnormal vehicle – a vehicle that operates under a permit",
+  "18.2 Road traffic signs-summary of symbols and signs › Rickshaws",
+  "18.2 Road traffic signs-summary of symbols and signs › Tour bus",
+  "18.2 Road traffic signs-summary of symbols and signs › High occupancy vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Emergency vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Police service",
+  "18.2 Road traffic signs-summary of symbols and signs › Vehicle conveying disabled persons",
+  "18.2 Road traffic signs-summary of symbols and signs › Authorised vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Agricultural vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Animal-drawn vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Towed vehicle",
+  "18.2 Road traffic signs-summary of symbols and signs › Tram – a tram operates on rails within a public road",
+  "18.2 Road traffic signs-summary of symbols and signs › Toll road",
+  "18.2 Road traffic signs-summary of symbols and signs › Head lamp",
+  "18.2 Road traffic signs-summary of symbols and signs › Hawkers",
+  "18.2 Road traffic signs-summary of symbols and signs › Height restriction",
+  "18.2 Road traffic signs-summary of symbols and signs › Length restriction",
+  "18.2 Road traffic signs-summary of symbols and signs › Width restriction",
+  "18.2 Road traffic signs-summary of symbols and signs › Noise",
+  "18.2 Road traffic signs-summary of symbols and signs › Hitch-hiking",
+  "18.2 Road traffic signs-summary of symbols and signs › Dual carriage way freeway",
+  "18.2 Road traffic signs-summary of symbols and signs › Single carriage freeway",
+  "18.2 Road traffic signs-summary of symbols and signs › Residential area",
+  "18.2 Road traffic signs-summary of symbols and signs › Specific road traffic signs"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Reservation signs reserve a lane or parking area for the depicted road-user, prohibiting all other road-users from using it.",
+   "anchor": "Reservation signs reserve a lane or a parking area for the road-user depicted",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Reservation signs (page 22)"
+  },
+  {
+   "id": "r2",
+   "rule": "The R301 Bus Reservation sign is blue with white borders and symbols, indicating a road or portion is reserved for buses only.",
+   "anchor": "indicates to the driver of a vehicle that the public road or a portion",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign (page 28)"
+  },
+  {
+   "id": "r3",
+   "rule": "Exclusive secondary signs are only used with primary signs to qualify the meaning of the primary sign.",
+   "anchor": "Exclusive secondary signs are only used with primary signs. An exclusive secondary sign qualifies",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (R)560 – Exclusive secondary signs (page 22)"
+  },
+  {
+   "id": "r4",
+   "rule": "Exclusive secondary symbols are used in all of the regulatory sign classes.",
+   "anchor": "These symbols are used in all the regulatory sign classes.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (R)560 – Exclusive secondary signs (page 22)"
+  },
+  {
+   "id": "r5",
+   "rule": "The TIME secondary sign is a white rectangular plate with a red border containing operational hours.",
+   "anchor": "[Sign: white rectangular plate with a red border containing \"06:00-09:00\"]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (R)560 – Exclusive secondary signs (page 22)"
+  },
+  {
+   "id": "r6",
+   "rule": "The Daytime sign is a white rectangular plate with a red border containing a sun symbol.",
+   "anchor": "[Sign: white rectangular plate with a red border containing a sun symbol]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Daytime (page 22)"
+  },
+  {
+   "id": "r7",
+   "rule": "The Nighttime sign is a white rectangular plate with a red border containing stars and a crescent moon symbol.",
+   "anchor": "[Sign: white rectangular plate with a red border containing stars and a crescent moon symbol]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Nighttime (page 22)"
+  },
+  {
+   "id": "r8",
+   "rule": "A bus is designed or adapted to carry more than 16 persons including the driver. Its sign is a red rounded rectangle.",
+   "anchor": "Bus – a motor vehicle designed or adapted to carry more than 16 persons",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Bus – a motor vehicle designed or adapted to carry more than 16 persons including the driver (page 23)"
+  },
+  {
+   "id": "r9",
+   "rule": "A taxi is a motor car that carries up to 9 persons and operates for reward. Its sign is a red rounded rectangle.",
+   "anchor": "Taxi – motor car taxi – maximum 9 persons – operate for reward",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Taxi – motor car taxi – maximum 9 persons – operate for reward (page 23)"
+  },
+  {
+   "id": "r10",
+   "rule": "A minibus is designed or adapted to carry 10 to 16 persons including the driver. Its sign is a red rounded rectangle.",
+   "anchor": "MINIBUS – A MOTOR VEHICLE DESIGNED OR ADAPTED TO CARRY MORE THAN 9, BUT NOT MORE THAN 16 PERSONS",
+   "section": "MINIBUS – A MOTOR VEHICLE DESIGNED OR ADAPTED TO CARRY MORE THAN 9, BUT NOT MORE THAN 16 PERSONS, INCLUDING THE DRIVER"
+  },
+  {
+   "id": "r11",
+   "rule": "A midi bus is a bus designed or adapted to carry 17 to 35 persons. Its sign is a red rounded rectangle.",
+   "anchor": "Midi bus – a bus designed or adapted to carry up to 35 persons",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Midi bus – a bus designed or adapted to carry up to 35 persons (more than 16 but not more than 35) (page 23)"
+  },
+  {
+   "id": "r12",
+   "rule": "A delivery vehicle is a goods vehicle in the process of loading or delivering goods. Its sign is a red rounded rectangle.",
+   "anchor": "Delivery vehicle – a goods vehicle in the process of loading or delivering goods",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Delivery vehicle – a goods vehicle in the process of loading or delivering goods (page 23)"
+  },
+  {
+   "id": "r13",
+   "rule": "A goods vehicle is a motor vehicle designed to carry goods (any movable property). Its sign is a red rounded rectangle.",
+   "anchor": "A goods vehicle is a motor vehicle designed or adapted to carry goods.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › A goods vehicle is a motor vehicle designed or adapted to carry goods. goods is any movable property (page 23)"
+  },
+  {
+   "id": "r14",
+   "rule": "The Goods vehicle with a mass limit sign is a red rounded rectangle containing a goods vehicle and a mass limit.",
+   "anchor": "[Sign: red rounded rectangle with a goods vehicle and 10t]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Goods vehicle with a mass limit (page 23)"
+  },
+  {
+   "id": "r15",
+   "rule": "Traffic light signal instructions override all other signs, except instructions from a police officer controlling traffic.",
+   "anchor": "instruction conveyed by these devices overrides all others, except those of a police officer",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign (page 28)"
+  },
+  {
+   "id": "r16",
+   "rule": "At traffic light signals, you must STOP on RED, you may GO on GREEN, and you may follow the GREEN ARROW.",
+   "anchor": "Traffic light signals: You STOP on the RED; You may GO on the GREEN.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign (page 28)"
+  },
+  {
+   "id": "r17",
+   "rule": "You should stop on AMBER unless you are too close to the intersection to stop safely, in which case you must clear the intersection.",
+   "anchor": "You should stop on AMBER unless you are too close to the intersection.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign (page 28)"
+  },
+  {
+   "id": "r18",
+   "rule": "When approaching a traffic light signal, ensure you are in the correct lane and be prepared to come to a gentle halt.",
+   "anchor": "make sure you are in the correct traffic lane for the course you wish",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign (page 28)"
+  },
+  {
+   "id": "r19",
+   "rule": "The Direction sign is a white rectangular plate with a red border containing a black arrow.",
+   "anchor": "[Sign: white rectangular plate with a red border containing a left-pointing black arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Direction (page 22)"
+  },
+  {
+   "id": "r20",
+   "rule": "The Pay and display sign is a blue rectangular sign showing a hand inserting a ticket into a meter.",
+   "anchor": "[Sign: blue rectangular sign showing a hand inserting a ticket into a meter]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Pay and display (page 22)"
+  },
+  {
+   "id": "r21",
+   "rule": "The Gross vehicle or combination mass sign is a white rectangular plate with a red border showing a mass limit.",
+   "anchor": "[Sign: white rectangular plate with a red border containing \"16t\"]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Gross vehicle mass or gross combination mass (page 22)"
+  },
+  {
+   "id": "r22",
+   "rule": "The Engine size sign is a white rectangular plate with a red border showing an engine capacity limit.",
+   "anchor": "[Sign: white rectangular plate with a red border containing \"up to 125 cc\"]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Engine size (page 22)"
+  },
+  {
+   "id": "r23",
+   "rule": "The Local access and Number of vehicles signs are represented by a blue square with a vehicle maximum.",
+   "anchor": "[Sign: blue square with 15 MAX]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Local access (page 23)"
+  },
+  {
+   "id": "r24",
+   "rule": "The Distance sign is a white rectangle showing a set distance, such as 'For 5km'.",
+   "anchor": "[Sign: white rectangle with For 5km]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Distance (page 23)"
+  },
+  {
+   "id": "r25",
+   "rule": "The Pedal cycle sign is a red rounded rectangle with a bicycle symbol.",
+   "anchor": "[Sign: red rounded rectangle with a bicycle]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Pedal cycle (page 23)"
+  },
+  {
+   "id": "r26",
+   "rule": "The Motor cycle sign is a red rounded rectangle with a motorcycle symbol.",
+   "anchor": "[Sign: red rounded rectangle with a motorcycle]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Motor cycle (page 23)"
+  },
+  {
+   "id": "r27",
+   "rule": "A motor car is designed or adapted to carry up to 9 persons. Its sign is a red rounded rectangle containing a motor car.",
+   "anchor": "Motor car – a motor vehicle designed or adapted to carry up to 9 persons",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Motor car – a motor vehicle designed or adapted to carry up to 9 persons (page 23)"
+  },
+  {
+   "id": "r28",
+   "rule": "The Axle massload sign is a red circle containing an axle symbol and a mass limit.",
+   "anchor": "[Sign: red circle with 2 t and axle symbol]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Axle massload – gross axle massload or gross axle unit massload (page 23)"
+  },
+  {
+   "id": "r29",
+   "rule": "The Construction vehicle sign is a red rounded rectangle containing a construction vehicle symbol.",
+   "anchor": "[Sign: red rounded rectangle with a construction vehicle]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Construction vehicle (page 23)"
+  },
+  {
+   "id": "r30",
+   "rule": "The Dangerous goods vehicle sign is a red rounded rectangle containing a dangerous goods vehicle symbol.",
+   "anchor": "[Sign: red rounded rectangle with a dangerous goods vehicle symbol]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Dangerous goods vehicle (page 23)"
+  },
+  {
+   "id": "r31",
+   "rule": "An abnormal vehicle is a vehicle that operates under a special permit. Its sign is a red rounded rectangle containing the letters 'A' and 'V'.",
+   "anchor": "Abnormal vehicle – a vehicle that operates under a permit",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Abnormal vehicle – a vehicle that operates under a permit (page 23)"
+  },
+  {
+   "id": "r32",
+   "rule": "The Rickshaws sign is a red rounded rectangle showing a person pulling a rickshaw.",
+   "anchor": "[Sign: red rounded rectangle with a person pulling a rickshaw]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Rickshaws (page 23)"
+  },
+  {
+   "id": "r33",
+   "rule": "The Tour bus sign is a white rectangular sign with a red border showing a bus and the word 'TOUR'.",
+   "anchor": "[Sign: rectangular white sign with red border showing a bus and the word TOUR]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Tour bus (page 24)"
+  },
+  {
+   "id": "r34",
+   "rule": "The High occupancy vehicle sign is a white rectangular sign with a red border showing a diamond containing a number.",
+   "anchor": "[Sign: rectangular white sign with red border showing a diamond containing the number 12]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › High occupancy vehicle (page 24)"
+  },
+  {
+   "id": "r35",
+   "rule": "The Emergency vehicle sign is a white rectangular sign with a red border showing an ambulance, a red circle, and the letter 'A'.",
+   "anchor": "[Sign: rectangular white sign with red border showing an ambulance with a red circle and letter A]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Emergency vehicle (page 24)"
+  },
+  {
+   "id": "r36",
+   "rule": "The Police service sign is a white rectangular sign with a red border showing a yellow circle with the letters 'POL'.",
+   "anchor": "[Sign: rectangular white sign with red border showing a yellow circle with the letters POL]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Police service (page 24)"
+  },
+  {
+   "id": "r37",
+   "rule": "The Vehicle conveying disabled persons sign is a white rectangular sign with a red border showing a wheelchair symbol.",
+   "anchor": "[Sign: rectangular white sign with red border showing a wheelchair symbol]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Vehicle conveying disabled persons (page 24)"
+  },
+  {
+   "id": "r38",
+   "rule": "The Authorised vehicle sign is a white rectangular sign with a red border showing a black oval with the letters 'CD'.",
+   "anchor": "[Sign: rectangular white sign with red border showing a black oval with the letters CD]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Authorised vehicle (page 24)"
+  },
+  {
+   "id": "r39",
+   "rule": "The Agricultural vehicle sign is a white rectangular sign with a red border showing a tractor.",
+   "anchor": "[Sign: rectangular white sign with red border showing a tractor]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Agricultural vehicle (page 24)"
+  },
+  {
+   "id": "r40",
+   "rule": "The Animal-drawn vehicle sign is a white rectangular sign with a red border showing a horse drawing a cart with a person.",
+   "anchor": "[Sign: rectangular white sign with red border showing a horse drawing a cart with a person]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Animal-drawn vehicle (page 24)"
+  },
+  {
+   "id": "r41",
+   "rule": "The Towed vehicle sign is a white rectangular sign with a red border showing a towed trailer.",
+   "anchor": "[Sign: rectangular white sign with red border showing a towed trailer]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Towed vehicle (page 24)"
+  },
+  {
+   "id": "r42",
+   "rule": "A tram operates on rails within a public road. Its sign is a white rectangle with a red border showing a tram.",
+   "anchor": "Tram – a tram operates on rails within a public road",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Tram – a tram operates on rails within a public road (page 24)"
+  },
+  {
+   "id": "r43",
+   "rule": "The Toll road sign is a blue circle with a white letter 'T' inside a white box with a black border.",
+   "anchor": "[Sign: blue circle with a white letter T inside a white box with a black border]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Toll road (page 24)"
+  },
+  {
+   "id": "r44",
+   "rule": "The Head lamp sign is a blue circle showing a headlight emitting light beams.",
+   "anchor": "[Sign: blue circle showing a headlight emitting light beams]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Head lamp (page 24)"
+  },
+  {
+   "id": "r45",
+   "rule": "The Hawkers sign is a white circle with a red border and a diagonal red slash over a person at a market stall.",
+   "anchor": "[Sign: white circle with red border and a diagonal red slash over a person at a market stall]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Hawkers (page 24)"
+  },
+  {
+   "id": "r46",
+   "rule": "The Height restriction sign is a white circle with a red border showing top and bottom triangles and a maximum height.",
+   "anchor": "[Sign: white circle with red border showing top and bottom triangles and the text 4,42]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Height restriction (page 24)"
+  },
+  {
+   "id": "r47",
+   "rule": "The Length restriction sign is a white circle with a red border showing a truck and a maximum length.",
+   "anchor": "[Sign: white circle with red border showing a truck and the text 15 m]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Length restriction (page 24)"
+  },
+  {
+   "id": "r48",
+   "rule": "The Width restriction sign is a white circle with a red border showing left and right triangles and a maximum width.",
+   "anchor": "[Sign: white circle with red border showing left and right triangles and the text 2,1 m]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Width restriction (page 24)"
+  },
+  {
+   "id": "r49",
+   "rule": "The Noise sign is a white circle with a red border and a diagonal red slash over a horn.",
+   "anchor": "[Sign: white circle with red border and a diagonal red slash over a horn]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Noise (page 24)"
+  },
+  {
+   "id": "r50",
+   "rule": "The Hitch-hiking sign is a red circle with a slash over a hand hitch-hiking.",
+   "anchor": "[Sign: red circle with a slash over a hand hitchhiking]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Hitch-hiking (page 25)"
+  },
+  {
+   "id": "r51",
+   "rule": "The Dual carriage way freeway sign is a blue rectangle showing a dual carriage freeway with an overpass bridge.",
+   "anchor": "[Sign: blue rectangle showing dual carriage freeway with an overpass bridge]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Dual carriage way freeway (page 25)"
+  },
+  {
+   "id": "r52",
+   "rule": "The Single carriage freeway sign is a blue rectangle showing a single carriage freeway with an overpass bridge.",
+   "anchor": "[Sign: blue rectangle showing single carriage freeway with an overpass bridge]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Single carriage freeway (page 25)"
+  },
+  {
+   "id": "r53",
+   "rule": "The Residential area sign is a blue rectangle showing a house, car, walking person, and a playing child.",
+   "anchor": "[Sign: blue rectangle showing house, car, walking person, and playing child]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Residential area (page 25)"
+  },
+  {
+   "id": "r54",
+   "rule": "Warning signs are mostly triangular and warn road-users about the road's layout, specific dangers, and regulatory signs ahead.",
+   "anchor": "Most warning signs are triangular in shape and warn road-users about the layout of the road",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Residential area (page 25)"
+  },
+  {
+   "id": "r55",
+   "rule": "Chevron signs are specific warning signs used to warn road-users of junctions.",
+   "anchor": "A few specific signs such as the chevron sign warn users of junctions",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Residential area (page 25)"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Reservation and Secondary Signs",
+   "subheading": "Ever used the wrong lane in town?",
+   "narration": "Have you ever accidentally driven in a lane meant only for kombis or ZUPCO buses? It is an easy mistake to make in busy Harare traffic if you miss the reservation signs. These signs strictly control who can use certain parts of the road. We are going to explore how they work, along with the secondary plates that modify them.",
+   "audio": "lessons/l1203/2b1d128f9bc7.mp3",
+   "duration": 17.45
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r301-bus-reservation-sign",
+   "facts": [
+    "Blue background",
+    "White bus symbol",
+    "Reserved for buses",
+    "Prohibits other users"
+   ],
+   "narration": "Look at the R301 bus reservation sign. It is blue with a white border and bus symbol. The code says it reserves a lane strictly for buses, prohibiting all other road-users.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1203/3e821694a16f.mp3",
+   "duration": 10.63
+  },
+  {
+   "type": "rule",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Reservation signs",
+   "quote": "Reservation signs reserve a lane or a parking area for the road-user depicted on the sign.",
+   "narration": "This means if you are driving a kombi or your private car, you cannot use a lane reserved for ZUPCO buses. The rule is absolute.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1203/b4e7a236b41b.mp3",
+   "duration": 7.99
+  },
+  {
+   "type": "exam",
+   "question_id": "q246",
+   "narration": "Let's check a real VID exam question. It shows the blue rectangular sign with a white bus. Because of the clear colour and symbol, the correct answer is a lane reserved for buses.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l1203/d2dbfbf45c32.mp3",
+   "duration": 9.29
+  },
+  {
+   "type": "compare",
+   "heading": "Exclusive Secondary Signs",
+   "wrong": {
+    "title": "Independent Use",
+    "text": "Can be used on their own."
+   },
+   "right": {
+    "title": "Qualifying Use",
+    "text": "Only used with primary signs to qualify their meaning."
+   },
+   "narration": "Exclusive secondary signs do not stand alone. The code says they are only used with primary signs to qualify their meaning, and appear in all regulatory classes.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l1203/9b7c04f125e7.mp3",
+   "duration": 10.06
+  },
+  {
+   "type": "signs",
+   "heading": "Time Modifiers",
+   "signs": [
+    "time",
+    "daytime",
+    "nighttime"
+   ],
+   "narration": "Secondary plates often show operational hours. A time plate restricts hours explicitly. A sun symbol applies the rule to the daytime, and stars with a moon apply it to nighttime.",
+   "covers": [
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1203/5f21a589f9b5.mp3",
+   "duration": 10.37
+  },
+  {
+   "type": "points",
+   "heading": "Passenger Vehicle Capacities",
+   "items": [
+    {
+     "icon": "car",
+     "text": "Motor car carries up to 9 persons."
+    },
+    {
+     "icon": "bus",
+     "text": "Minibus carries 10 to 16 persons."
+    },
+    {
+     "icon": "bus",
+     "text": "Midi bus carries up to 35 persons."
+    },
+    {
+     "icon": "bus",
+     "text": "Standard bus carries over 16 persons."
+    }
+   ],
+   "narration": "Passenger vehicle signs are red rounded rectangles. A motor car holds up to nine people. A minibus holds ten to sixteen. A midi bus holds up to thirty-five, and a standard bus carries more than sixteen including the driver.",
+   "covers": [
+    "r8",
+    "r10",
+    "r11",
+    "r27"
+   ],
+   "audio": "lessons/l1203/0219d1f87b25.mp3",
+   "duration": 12.82
+  },
+  {
+   "type": "question",
+   "question": "Both a taxi and a motor car can hold up to 9 persons. What makes a taxi different according to the rules?",
+   "options": [
+    "It drives faster",
+    "It operates for reward",
+    "It only drives in the city"
+   ],
+   "answer_index": 1,
+   "narration": "Both a taxi and a motor car can hold up to nine persons. So, what makes a taxi different according to the rules?",
+   "reveal_narration": "The code says a motor car taxi operates for reward. If you are charging passengers, you must obey the specific taxi signs.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1203/ca465070d9f9.mp3",
+   "duration": 6.6,
+   "reveal_audio": "lessons/l1203/dd85cc630e46.mp3",
+   "reveal_duration": 7.37
+  },
+  {
+   "type": "signs",
+   "heading": "Working and Heavy Vehicles",
+   "signs": [
+    "delivery-vehicle-a-goods-vehicle-in-the-process-of-loading-o",
+    "a-goods-vehicle-is-a-motor-vehicle-designed-or-adapted-to-ca",
+    "construction-vehicle",
+    "dangerous-goods-vehicle"
+   ],
+   "narration": "For working vehicles, we have specific signs. You will see plates for delivery vehicles actively loading, general goods vehicles carrying movable property, slow construction vehicles, and trucks moving dangerous goods.",
+   "covers": [
+    "r12",
+    "r13",
+    "r29",
+    "r30"
+   ],
+   "audio": "lessons/l1203/69d34e583ad0.mp3",
+   "duration": 12.05
+  },
+  {
+   "type": "scenario",
+   "preset": "heavy_vehicle",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Large vehicle needs space",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Wait patiently",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you see heavy goods trucks on highways like the Harare-Bulawayo road, remember they face specific restrictions. The code uses mass limits to control these heavy loads.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l1203/20d2ec0c5fa0.mp3",
+   "duration": 9.36
+  },
+  {
+   "type": "number",
+   "value": "16",
+   "unit": "persons",
+   "caption": "Bus carries more than 16 persons",
+   "narration": "When does a passenger vehicle officially become a standard bus? The highway code states a bus is designed to carry more than 16 persons, including the driver. Smaller vehicles use minibus or motor car signs.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1203/0b32b32ebace.mp3",
+   "duration": 11.9
+  },
+  {
+   "type": "sign_focus",
+   "sign": "goods-vehicle-with-a-mass-limit",
+   "facts": [
+    "Red rounded rectangle",
+    "Goods vehicle symbol",
+    "Mass limit indicated",
+    "Applies to specific trucks"
+   ],
+   "narration": "Look for this red sign showing a goods vehicle with a mass limit. The code also uses specific white plates for the total gross vehicle mass, and red circles restricting the axle massload on specific road sections.",
+   "covers": [
+    "r14",
+    "r21",
+    "r28"
+   ],
+   "audio": "lessons/l1203/1d4274d93663.mp3",
+   "duration": 11.74
+  },
+  {
+   "type": "signs",
+   "heading": "Size Restrictions",
+   "signs": [
+    "height-restriction",
+    "width-restriction",
+    "length-restriction"
+   ],
+   "narration": "Watch out for vehicle dimension limits on bridges or tunnels. Height restriction signs show triangles at the top and bottom. Width signs have triangles on the left and right, and length restriction signs display a truck symbol.",
+   "covers": [
+    "r46",
+    "r47",
+    "r48"
+   ],
+   "audio": "lessons/l1203/214ec656c3cc.mp3",
+   "duration": 11.16
+  },
+  {
+   "type": "exam",
+   "question_id": "q243",
+   "narration": "In your VID test, you might see this sign with a truck and 15m. Since it explicitly shows the length of the vehicle in metres, it indicates a length restriction of 15m.",
+   "covers": [
+    "r47"
+   ],
+   "audio": "lessons/l1203/0286efb33cdd.mp3",
+   "duration": 10.66
+  },
+  {
+   "type": "scenario",
+   "preset": "traffic_lights",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Stop on red",
+     "tone": "good"
+    },
+    {
+     "at": 0.6,
+     "text": "Go on green",
+     "tone": "good"
+    }
+   ],
+   "narration": "Let's talk about traffic lights. The code says their instructions override all others, except a police officer controlling traffic. You must stop on red, and you may go on green.",
+   "covers": [
+    "r15",
+    "r16"
+   ],
+   "audio": "lessons/l1203/addc884bf9dd.mp3",
+   "duration": 10.61
+  },
+  {
+   "type": "steps",
+   "heading": "Approaching Traffic Lights",
+   "steps": [
+    "Ensure you are in the correct traffic lane.",
+    "Be prepared to bring your vehicle to a gentle halt."
+   ],
+   "narration": "When approaching a traffic light signal, ensure you are in the correct lane for the course you wish to follow. Always be prepared to bring your vehicle to a gentle halt.",
+   "covers": [
+    "r18"
+   ],
+   "audio": "lessons/l1203/24ecba9394fc.mp3",
+   "duration": 7.9
+  },
+  {
+   "type": "dodont",
+   "heading": "The Amber Light",
+   "do": [
+    "Stop on amber",
+    "Clear the intersection if too close to stop"
+   ],
+   "dont": [
+    "Speed up to beat the red light"
+   ],
+   "narration": "What about the amber light? The code says you should stop on amber. Only keep going if you are too close to the intersection to stop safely, but you must then clear it.",
+   "covers": [
+    "r17"
+   ],
+   "audio": "lessons/l1203/9313acccce58.mp3",
+   "duration": 9.31
+  },
+  {
+   "type": "signs",
+   "heading": "Guidance Plates",
+   "signs": [
+    "direction",
+    "local-access",
+    "distance"
+   ],
+   "narration": "Other helpful secondary plates include a black arrow showing direction, a blue square limiting local access by the maximum number of vehicles, and a white plate showing a set distance like 'For 5km'.",
+   "covers": [
+    "r19",
+    "r23",
+    "r24"
+   ],
+   "audio": "lessons/l1203/2ec176ed055e.mp3",
+   "duration": 12.26
+  },
+  {
+   "type": "points",
+   "heading": "Special Service Vehicles",
+   "items": [
+    {
+     "icon": "police",
+     "text": "Emergency vehicles (Red circle and 'A')"
+    },
+    {
+     "icon": "police",
+     "text": "Police service (Yellow circle and 'POL')"
+    },
+    {
+     "icon": "pedestrian",
+     "text": "Disabled persons (Wheelchair symbol)"
+    },
+    {
+     "icon": "car",
+     "text": "Authorised vehicles (Black oval and 'CD')"
+    }
+   ],
+   "narration": "You will also see white plates with red borders for special vehicles. These include emergency ambulances, police service cars, vehicles conveying disabled persons, and diplomatic authorised vehicles marked 'CD'.",
+   "covers": [
+    "r35",
+    "r36",
+    "r37",
+    "r38"
+   ],
+   "audio": "lessons/l1203/f6647b924d52.mp3",
+   "duration": 12.46
+  },
+  {
+   "type": "signs",
+   "heading": "Parking and Roads",
+   "signs": [
+    "pay-and-display",
+    "engine-size",
+    "toll-road",
+    "head-lamp"
+   ],
+   "narration": "In town, a hand inserting a ticket means pay and display parking. On the road, look for engine size limits, toll road markers with a 'T', and blue circles reminding you to use head lamps.",
+   "covers": [
+    "r20",
+    "r22",
+    "r43",
+    "r44"
+   ],
+   "audio": "lessons/l1203/73dd1bdcde13.mp3",
+   "duration": 10.15
+  },
+  {
+   "type": "question",
+   "question": "What does a red rounded rectangle showing the letters 'A' and 'V' mean?",
+   "options": [
+    "Agricultural Vehicle",
+    "Abnormal Vehicle",
+    "Authorised Vehicle"
+   ],
+   "answer_index": 1,
+   "narration": "What does a red rounded rectangle showing the letters 'A' and 'V' mean?",
+   "reveal_narration": "It stands for an Abnormal Vehicle. The highway code says an abnormal vehicle is one that operates under a special permit.",
+   "covers": [
+    "r31"
+   ],
+   "audio": "lessons/l1203/7a2be81cc3d9.mp3",
+   "duration": 3.94,
+   "reveal_audio": "lessons/l1203/9b31ebc2c0d7.mp3",
+   "reveal_duration": 6.62
+  },
+  {
+   "type": "signs",
+   "heading": "Specific Transport Lanes",
+   "signs": [
+    "pedal-cycle",
+    "motor-cycle",
+    "tour-bus",
+    "high-occupancy-vehicle"
+   ],
+   "narration": "Specific lanes might be reserved just for pedal cycles, motorcycles, or even a tour bus. You might also spot a diamond sign denoting a high occupancy vehicle.",
+   "covers": [
+    "r25",
+    "r26",
+    "r33",
+    "r34"
+   ],
+   "audio": "lessons/l1203/721ebc1c9338.mp3",
+   "duration": 9.12
+  },
+  {
+   "type": "rule",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Tram – a tram operates on rails within a public road",
+   "quote": "a tram operates on rails within a public road",
+   "narration": "While rare in many areas, the highway code still covers them. A tram operates on rails directly within a public road. A white rectangular sign with a tram indicates their specific rules.",
+   "covers": [
+    "r42"
+   ],
+   "audio": "lessons/l1203/fd703fff45a3.mp3",
+   "duration": 10.9
+  },
+  {
+   "type": "signs",
+   "heading": "Rural Road Users",
+   "signs": [
+    "rickshaws",
+    "agricultural-vehicle",
+    "animal-drawn-vehicle",
+    "towed-vehicle"
+   ],
+   "narration": "On rural and peri-urban roads, be prepared to share space. The code has specific secondary signs for rickshaws, agricultural tractors, animal-drawn carts, and towed vehicles.",
+   "covers": [
+    "r32",
+    "r39",
+    "r40",
+    "r41"
+   ],
+   "audio": "lessons/l1203/6ae861b68d69.mp3",
+   "duration": 10.73
+  },
+  {
+   "type": "compare",
+   "heading": "Warning Signs",
+   "wrong": {
+    "title": "All Warning Signs",
+    "text": "Triangular in shape, warning of layout and dangers."
+   },
+   "right": {
+    "title": "Chevron Signs",
+    "text": "Warn users of junctions, etc."
+   },
+   "narration": "While most warning signs are triangular, warning you about road layout and specific dangers, a few specific signs such as the chevron sign warn users of junctions, etc.",
+   "covers": [
+    "r54",
+    "r55"
+   ],
+   "audio": "lessons/l1203/c26da62daf40.mp3",
+   "duration": 10.1
+  },
+  {
+   "type": "signs",
+   "heading": "Community Restrictions",
+   "signs": [
+    "hawkers",
+    "noise",
+    "hitch-hiking",
+    "residential-area"
+   ],
+   "narration": "To keep order, you will see circles prohibiting hawkers at stalls, horn noise, and hitch-hiking. A blue rectangle showing people and a house indicates a busy residential area.",
+   "covers": [
+    "r45",
+    "r49",
+    "r50",
+    "r53"
+   ],
+   "audio": "lessons/l1203/7f80e0b37ee7.mp3",
+   "duration": 10.68
+  },
+  {
+   "type": "exam",
+   "question_id": "q226",
+   "narration": "Here is a final test question showing a blue sign indicating a dual carriage freeway with an overpass bridge. The single carriage freeway version looks similar, but indicates a single carriage freeway with an overpass bridge.",
+   "covers": [
+    "r51",
+    "r52"
+   ],
+   "audio": "lessons/l1203/a40f44418445.mp3",
+   "duration": 11.93
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Reservation signs lock out other users.",
+    "Secondary plates qualify primary rules.",
+    "Traffic lights override normal signs.",
+    "Warning signs are mostly triangular."
+   ],
+   "narration": "That covers it! Remember, reservation signs firmly lock out other users. Exclusive secondary signs strictly qualify the primary rules above them. Traffic lights override standard signs. Finally, always check symbols carefully to know who a rule applies to.",
+   "covers": [
+    "r1",
+    "r3",
+    "r15",
+    "r54"
+   ],
+   "audio": "lessons/l1203/bd95f0e3cb1e.mp3",
+   "duration": 15.29
+  }
+ ],
+ "checks": [
+  {
+   "question": "Which instruction overrides all other traffic signs according to the Highway Code?",
+   "options": [
+    "A stop sign",
+    "A traffic light signal",
+    "A bus reservation sign"
+   ],
+   "answer_index": 1,
+   "why": "Traffic light signal instructions override all others, except those of a police officer controlling traffic.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R301 – Bus reservation sign"
+  },
+  {
+   "question": "What is the true function of an exclusive secondary sign?",
+   "options": [
+    "It cancels the primary sign",
+    "It qualifies the meaning of the primary sign",
+    "It only applies to buses"
+   ],
+   "answer_index": 1,
+   "why": "Exclusive secondary signs are only used with primary signs to qualify the meaning of the primary sign.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (R)560 – Exclusive secondary signs"
+  },
+  {
+   "question": "According to the code, what is the maximum number of persons a motor car is designed to carry?",
+   "options": [
+    "Up to 7 persons",
+    "Up to 9 persons",
+    "Up to 16 persons"
+   ],
+   "answer_index": 1,
+   "why": "A motor car is a motor vehicle designed or adapted to carry up to 9 persons.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Motor car – a motor vehicle designed or adapted to carry up to 9 persons"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does a blue rectangular sign with a white bus and a white letter 'R' mean?",
+   "back": "The road or a portion of it is reserved for buses only.",
+   "sign": "r301-bus-reservation-sign"
+  },
+  {
+   "front": "What does a red circle with '2 t' and an axle symbol indicate?",
+   "back": "It restricts the axle massload on that road section.",
+   "sign": "axle-massload-gross-axle-massload-or-gross-axle-unit-massloa"
+  },
+  {
+   "front": "What action should you take when approaching a traffic light showing amber?",
+   "back": "Stop, unless you are too close to the intersection to do so safely, then clear the intersection."
+  },
+  {
+   "front": "What defines a taxi according to the vehicle symbol rules?",
+   "back": "A motor car carrying a maximum of 9 persons that operates for reward.",
+   "sign": "taxi-motor-car-taxi-maximum-9-persons-operate-for-reward"
+  },
+  {
+   "front": "What does a red rounded rectangle with the letters 'A' and 'V' mean?",
+   "back": "Abnormal vehicle - a vehicle that operates under a special permit.",
+   "sign": "abnormal-vehicle-a-vehicle-that-operates-under-a-permit"
+  },
+  {
+   "front": "What does a white circle with a red border showing a truck and '15 m' indicate?",
+   "back": "A length restriction of 15 metres.",
+   "sign": "length-restriction"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

@@ -1,0 +1,326 @@
+{
+ "id": "l0303",
+ "module_id": "m03",
+ "title": "Traffic circles and box junctions",
+ "summary": "You will know exactly when it is safe and legal to enter box junctions and busy traffic circles.",
+ "sections": [
+  "2.7 Road junctions › Box Junctions",
+  "2.7 Road junctions › Traffic circles"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "You must not enter a box junction until your intended exit road or lane is clear.",
+   "anchor": "you MUST NOT enter the box until your exit road or lane, is clear.",
+   "section": "2.7 Road junctions › Box Junctions"
+  },
+  {
+   "id": "r2",
+   "rule": "You must always give precedence to traffic already circulating in a traffic circle, as they have absolute priority.",
+   "anchor": "you must always give precedence to such traffic. It has absolute priority.",
+   "section": "2.7 Road junctions › Traffic circles"
+  },
+  {
+   "id": "r3",
+   "rule": "You are not required to wait for all circulating traffic to leave the intersection before you can enter a traffic circle.",
+   "anchor": "before entering the traffic circle you must necessarily wait for all the circulating traffic",
+   "section": "2.7 Road junctions › Traffic circles"
+  },
+  {
+   "id": "r4",
+   "rule": "You may enter ahead of circulating vehicles if you have enough room to do so without interfering, getting in their way, or causing them to brake.",
+   "anchor": "provided that you can do so without getting in their way, or causing any",
+   "section": "2.7 Road junctions › Traffic circles"
+  },
+  {
+   "id": "r5",
+   "rule": "Drivers must maintain a high degree of alertness and consideration for others due to the complex weaving movements required in traffic circles.",
+   "anchor": "a high degree of alertness and consideration for other drivers in the circle is required",
+   "section": "2.7 Road junctions › Traffic circles"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Traffic Circles and Box Junctions",
+   "subheading": "Never get trapped in the middle of a junction.",
+   "narration": "Ever been trapped in the middle of a Harare intersection because the traffic ahead stopped? Box junctions and busy traffic circles have strict rules to keep vehicles moving.",
+   "covers": [],
+   "audio": "lessons/l0303/13e7d0254b9d.mp3",
+   "duration": 8.78
+  },
+  {
+   "type": "scenario",
+   "preset": "box_junction",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Wait outside the box",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Move only when exit clears",
+     "tone": "good"
+    }
+   ],
+   "narration": "Watch how vehicles approach this box junction. The code says you must not enter the box until your intended exit road or lane is clear. If a ZUPCO bus is blocking your way out, you must wait.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0303/2772b0ba4701.mp3",
+   "duration": 11.42
+  },
+  {
+   "type": "rule",
+   "quote": "At box junctions, you MUST NOT enter the box until your exit road or lane, is clear.",
+   "section": "2.7 Road junctions › Box Junctions",
+   "narration": "This rule prevents complete gridlock at busy city crossroads. Even if your traffic light is green, entering when you cannot exit just blocks drivers trying to cross from the other sides.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0303/2a59e6ebaea8.mp3",
+   "duration": 9.5
+  },
+  {
+   "type": "question",
+   "question": "A kombi is stopped just past a box junction, blocking your lane. Your traffic light turns green. What should you do?",
+   "options": [
+    "Enter the box junction",
+    "Wait before entering",
+    "Squeeze in behind the kombi"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine it is rush hour in Bulawayo. Your light goes green, but the traffic ahead has nowhere to go. Do you move into the box junction anyway?",
+   "reveal_narration": "You must wait outside the box. The code states you must not enter the box until your exit lane is clear. Moving in now only blocks the junction for everyone else.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0303/9b021bd89f03.mp3",
+   "duration": 7.66,
+   "reveal_audio": "lessons/l0303/b1435dd8c5b8.mp3",
+   "reveal_duration": 9.24
+  },
+  {
+   "type": "scenario",
+   "preset": "traffic_circle",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Circulating traffic has priority",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Enter when safe",
+     "tone": "good"
+    }
+   ],
+   "narration": "Now imagine approaching a busy traffic circle. The Highway Code says you must always give precedence to traffic that is already circulating. They have absolute priority over vehicles trying to enter.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0303/f61c779d7fd2.mp3",
+   "duration": 9.86
+  },
+  {
+   "type": "points",
+   "heading": "Surviving Traffic Circles",
+   "items": [
+    {
+     "icon": "road",
+     "text": "Traffic weaves to find exit points"
+    },
+    {
+     "icon": "eye",
+     "text": "Maintain a high degree of alertness"
+    },
+    {
+     "icon": "hand",
+     "text": "Show consideration for other drivers"
+    }
+   ],
+   "narration": "Movement in a traffic circle is complex. Because drivers are weaving to make their way to their intended exit points, the code makes a high degree of alertness and consideration for other drivers imperative.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l0303/fc3235983252.mp3",
+   "duration": 10.73
+  },
+  {
+   "type": "exam",
+   "question_id": "q286",
+   "narration": "Look at this VID exam picture. You need to identify who has the right of way. Car B and D are the ones circulating, giving them absolute priority. The code states that Car A is trying to enter and must not do so as it will interfere with Car B.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0303/fd12d28ec9e4.mp3",
+   "duration": 14.5
+  },
+  {
+   "type": "dodont",
+   "heading": "When to Enter the Circle",
+   "do": [
+    "Give precedence to circulating traffic",
+    "Enter if you have sufficient room"
+   ],
+   "dont": [
+    "Wait for all traffic to exit",
+    "Cause a circulating driver to brake"
+   ],
+   "narration": "You are not required to wait for all circulating traffic to leave the intersection before entering. You may enter ahead of vehicles already in the circle, as long as you have enough room.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l0303/42e52f3cf974.mp3",
+   "duration": 9.82
+  },
+  {
+   "type": "compare",
+   "heading": "Entering Ahead of Others",
+   "wrong": {
+    "title": "Interfering",
+    "text": "Entering and forcing circulating drivers to brake to take avoiding action."
+   },
+   "right": {
+    "title": "Safe Entry",
+    "text": "Entering without getting in the way of circulating traffic."
+   },
+   "narration": "You can enter the circle ahead of circulating vehicles provided you do so without getting in their way. If your move causes any of those drivers to brake to take avoiding action, you broke the rules.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0303/2253a1f3f0fd.mp3",
+   "duration": 10.3
+  },
+  {
+   "type": "question",
+   "question": "What must you ensure if you enter a traffic circle ahead of a circulating vehicle?",
+   "options": [
+    "They flash their headlights to let you in",
+    "You do not cause them to brake",
+    "You beep your horn to warn them"
+   ],
+   "answer_index": 1,
+   "narration": "You see a gap in the traffic circle. A delivery truck is circulating, but you think you can make it. What must you guarantee before you move?",
+   "reveal_narration": "You must guarantee you do not cause them to brake. The code says you may enter provided you do not interfere, get in their way, or cause them to take avoiding action.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0303/12022ec8ed00.mp3",
+   "duration": 6.77,
+   "reveal_audio": "lessons/l0303/f16af7f3c6fa.mp3",
+   "reveal_duration": 10.08
+  },
+  {
+   "type": "exam",
+   "question_id": "q003",
+   "narration": "In this actual VID test question, you are asked which car should stop. The answer is Car A. The Highway Code text specifies that Car A is the vehicle trying to enter and must not enter because it would interfere with Car B.",
+   "covers": [
+    "r2",
+    "r4"
+   ],
+   "audio": "lessons/l0303/08d21fb66ca1.mp3",
+   "duration": 13.06
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Wait outside blocked box junctions",
+    "Circulating traffic has absolute priority",
+    "You do not have to wait for an empty circle",
+    "Never cause circulating vehicles to brake",
+    "Stay highly alert for weaving drivers"
+   ],
+   "narration": "The key to mastering busy junctions is patience and spacing. Keep box junctions clear until your exit is ready. Give circulating traffic absolute priority, but enter smoothly when you have the space to do so without interfering.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l0303/9e2c63118acd.mp3",
+   "duration": 11.64
+  }
+ ],
+ "checks": [
+  {
+   "question": "When are you allowed to enter a box junction?",
+   "options": [
+    "When the traffic light turns green",
+    "When your exit road or lane is clear",
+    "When you are turning left"
+   ],
+   "answer_index": 1,
+   "why": "The Highway Code explicitly states you must not enter the box until your exit road or lane is clear.",
+   "section": "2.7 Road junctions › Box Junctions"
+  },
+  {
+   "question": "Which vehicles have absolute priority at a traffic circle?",
+   "options": [
+    "Vehicles trying to enter the circle",
+    "Vehicles that are turning left",
+    "Traffic that is already circulating"
+   ],
+   "answer_index": 2,
+   "why": "The code says you must always give precedence to traffic already circulating, as it has absolute priority.",
+   "section": "2.7 Road junctions › Traffic circles"
+  },
+  {
+   "question": "Must you wait for all circulating traffic to exit the intersection before entering a traffic circle?",
+   "options": [
+    "Yes, always",
+    "No, you may enter ahead if you have room",
+    "No, but only if you beep your horn"
+   ],
+   "answer_index": 1,
+   "why": "You do not need to wait for all traffic to exit. You may enter ahead of circulating vehicles if you have room without interfering.",
+   "section": "2.7 Road junctions › Traffic circles"
+  },
+  {
+   "question": "Why is a high degree of alertness required in traffic circles?",
+   "options": [
+    "Because speed limits are always higher there",
+    "Because drivers perform complex weaving movements to exit",
+    "Because pedestrians always cross through the center"
+   ],
+   "answer_index": 1,
+   "why": "The code mentions movement in a traffic circle entails a certain degree of weaving to enable drivers to exit, making alertness imperative.",
+   "section": "2.7 Road junctions › Traffic circles"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What must you check before entering a box junction?",
+   "back": "Your exit road or lane must be clear."
+  },
+  {
+   "front": "Who has absolute priority at a traffic circle?",
+   "back": "Traffic that is already circulating in the circle."
+  },
+  {
+   "front": "Do you need to wait for a traffic circle to be completely empty before entering?",
+   "back": "No, you can enter if you have room to do so without interfering."
+  },
+  {
+   "front": "What happens if entering a circle causes a circulating driver to brake?",
+   "back": "You have broken the rule; you must enter without causing them to take avoiding action."
+  },
+  {
+   "front": "Why is high alertness required in a traffic circle?",
+   "back": "Because of the complex weaving movements drivers make to reach their exits."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

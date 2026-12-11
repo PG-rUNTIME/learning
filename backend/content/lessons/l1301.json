@@ -1,0 +1,648 @@
+{
+ "id": "l1301",
+ "module_id": "m13",
+ "title": "Road markings",
+ "summary": "You will correctly identify, obey, and understand the consequences of ignoring longitudinal lines, transverse lines, pedestrian crossings, and parking markings on Zimbabwe's roads.",
+ "sections": [
+  "18.3 Road markings",
+  "18.3 Road markings › Other Road Markings"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Road markings include prohibition lines, pedestrian crossings, parking lines, and other painted directions or warnings on the road.",
+   "anchor": "Any prohibition lines, pedestrian crossings, parking lines and other directions or warnings painted",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r2",
+   "rule": "Longitudinal lines demarcate the road centre line, traffic lanes, or indicate the course vehicles should take.",
+   "anchor": "demarcate the road centre line, or traffic lanes, or to indicate the course",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r3",
+   "rule": "Longitudinal lines are usually white and must not be straddled by vehicles.",
+   "anchor": "They are usually white and may not be straddled.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r4",
+   "rule": "You may cross a broken or dotted line only if you are completely satisfied it is safe to do so.",
+   "anchor": "you may cross it, but only if you are quite satisfied that it is safe",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r5",
+   "rule": "It is an offence to cross a broken line into the face of oncoming traffic.",
+   "anchor": "The driver is wrong for crossing line in face of oncoming traffic.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r6",
+   "rule": "Continuous white lines on hills or bends prevent collisions by confining vehicles to their proper sides where sight distance is insufficient.",
+   "anchor": "confines approaching vehicles to their proper sides, preventing collision where sight distance is insufficient",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r7",
+   "rule": "You are strictly prohibited from crossing a continuous line; doing so is a punishable offence.",
+   "anchor": "If the line is continuous, you are prohibited from crossing it",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r8",
+   "rule": "When a broken line is combined with a continuous line, the line on your side of the road governs your behaviour.",
+   "anchor": "the line on your side of the road is the one that governs your behaviour",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r9",
+   "rule": "You must not cross or drive to the right of double continuous lines, or double lines separated by a broken line.",
+   "anchor": "directs that no vehicle shall either cross these lines or be driven to the right of them.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r10",
+   "rule": "Do not cross a continuous transverse line until you have complied with the controlling traffic sign or signal.",
+   "anchor": "you must not cross that line until you have complied with the instruction of the traffic sign",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r11",
+   "rule": "At traffic lights, you must not cross the stop line unless you are obeying the light signal's instructions.",
+   "anchor": "you may not cross the \"stop\" line unless by doing so you obey the traffic light",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r12",
+   "rule": "A stop sign requires you to stop immediately before continuing into the road directly ahead.",
+   "anchor": "A \"stop\" sign requires you to stop immediately before continuing into the road",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r13",
+   "rule": "If a stop sign is used in conjunction with a stop line, you must stop immediately behind the line.",
+   "anchor": "If it is used in conjunction with a \"stop\" line, you must stop immediately behind the line.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r14",
+   "rule": "At traffic light-controlled intersections, respect pedestrian crossings and give pedestrians a chance to cross safely.",
+   "anchor": "respect them and give the pedestrian a chance to cross the road safely.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r15",
+   "rule": "A vehicle turning left or right must yield the right of way to any pedestrian within a crossing.",
+   "anchor": "A vehicle turning left or right must yield right of way to any pedestrian within a crossing.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r16",
+   "rule": "Pedestrian crossings away from intersections are zebra crossings, marked by alternating wide black and white stripes.",
+   "anchor": "they are of the zebra variety i.e. alternate wide stripes of black and white",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r17",
+   "rule": "At uncontrolled zebra crossings, drivers must concede the right of way to pedestrians.",
+   "anchor": "the driver must concede right of way to the pedestrian unless",
+   "section": "18.3 Road markings"
+  },
+  {
+   "id": "r18",
+   "rule": "Yellow road arrows are regulatory markings, while white road arrows are informative markings.",
+   "anchor": "Yellow arrows - Regulatory\n\nWhite arrows - Informative",
+   "section": "18.3 Road markings › Other Road Markings"
+  },
+  {
+   "id": "r19",
+   "rule": "You must obey direction arrows shown on the road surface between longitudinal lines.",
+   "anchor": "Where direction arrows are shown on the road surface between longitudinal lines",
+   "section": "18.3 Road markings › Other Road Markings"
+  },
+  {
+   "id": "r20",
+   "rule": "Parking areas or bays are frequently demarcated by white pavement or kerb markings.",
+   "anchor": "Parking areas or bays are often demarcated by white pavement or kerb markings.",
+   "section": "18.3 Road markings › Other Road Markings"
+  },
+  {
+   "id": "r21",
+   "rule": "Yellow markings signify that an area is subject to a parking or stopping prohibition or restriction.",
+   "anchor": "the colour yellow is used, it signifies that the area is subject to a parking or stopping prohibition",
+   "section": "18.3 Road markings › Other Road Markings"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Road Markings",
+   "subheading": "Paint on the road saves lives every single day.",
+   "narration": "Paint on the road isn't just decoration. Whether you are driving a kombi in Harare or crossing a rural road, these lines and warnings keep traffic flowing safely. The Highway Code says they contribute substantially to orderly road use.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1301/1ba8e162be9b.mp3",
+   "duration": 13.01
+  },
+  {
+   "type": "points",
+   "heading": "Types of Road Markings",
+   "items": [
+    {
+     "icon": "road",
+     "text": "Prohibition lines"
+    },
+    {
+     "icon": "pedestrian",
+     "text": "Pedestrian crossings"
+    },
+    {
+     "icon": "parking",
+     "text": "Parking lines"
+    },
+    {
+     "icon": "info",
+     "text": "Other directions or warnings"
+    }
+   ],
+   "narration": "Road markings give you vital instructions right under your tyres. Longitudinal lines run along the road. The code says they demarcate the road centre line, mark out traffic lanes, or indicate the exact course vehicles should take.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l1301/059848ef6104.mp3",
+   "duration": 12.26
+  },
+  {
+   "type": "scenario",
+   "preset": "keep_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Lines guide your path",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Do not straddle the lines",
+     "tone": "bad"
+    }
+   ],
+   "narration": "Watch this vehicle staying clearly within its lane. The code states that longitudinal lines are usually white and may not be straddled. You must drive your vehicle between the lines, never with a wheel on either side.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1301/ca2d14115f89.mp3",
+   "duration": 12.38
+  },
+  {
+   "type": "rule",
+   "quote": "If the line is a broken (dotted) line, it is there to guide you and you may cross it, but only if you are quite satisfied that it is safe to do so.",
+   "section": "18.3 Road markings",
+   "narration": "A broken white line means you can change lanes or overtake. But the code strictly warns that you may cross it, but only if you are quite satisfied that it is safe to do so.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1301/e073047307c9.mp3",
+   "duration": 9.31
+  },
+  {
+   "type": "compare",
+   "heading": "Crossing Broken Lines",
+   "wrong": {
+    "title": "Reckless Crossing",
+    "text": "Crossing into the face of oncoming traffic when overtaking."
+   },
+   "right": {
+    "title": "Safe Crossing",
+    "text": "Only crossing when the road ahead is entirely clear and safe."
+   },
+   "narration": "Even if the line is broken, you cannot just swerve whenever you want. The code makes it clear that crossing a broken line into the face of oncoming traffic is wrong.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1301/b975c82982be.mp3",
+   "duration": 9.41
+  },
+  {
+   "type": "scenario",
+   "preset": "no_overtaking_bend",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Approaching blind bend",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Stay in your lane",
+     "tone": "good"
+    }
+   ],
+   "narration": "Here, a continuous white line prevents overtaking on a sharp bend. The code explains this confines approaching vehicles to their proper sides, preventing collisions where sight distance is insufficient for avoiding action.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l1301/9477be78d0e8.mp3",
+   "duration": 11.54
+  },
+  {
+   "type": "dodont",
+   "heading": "Continuous White Lines",
+   "do": [
+    "Stay strictly inside your lane",
+    "Follow the course of the road safely"
+   ],
+   "dont": [
+    "Do not cross a continuous line",
+    "Do not straddle the solid line"
+   ],
+   "narration": "Never ignore a solid line. The code strictly prohibits you from crossing a continuous white line. Doing so is an act of criminal folly and a punishable offence, putting everyone on the road in serious danger.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l1301/e986f61d2fe2.mp3",
+   "duration": 12.77
+  },
+  {
+   "type": "question",
+   "question": "You are driving and see a broken line combined with a continuous line. Which one do you obey?",
+   "options": [
+    "The line closest to the centre.",
+    "The line on your side of the road.",
+    "Whichever line is safest."
+   ],
+   "answer_index": 1,
+   "narration": "Sometimes you will see a broken line running side-by-side with a continuous line. Which instruction applies to you as a driver? Have a think about which line governs your behaviour.",
+   "reveal_narration": "The correct answer is the line on your side! The code states that the line on your side of the road governs your behaviour, just as if it were on its own.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1301/69fc66f59baa.mp3",
+   "duration": 9.6,
+   "reveal_audio": "lessons/l1301/17b48a4ddf66.mp3",
+   "reveal_duration": 8.42
+  },
+  {
+   "type": "exam",
+   "question_id": "q327",
+   "narration": "Consider this VID exam question about double continuous lines, or double lines separated by a broken line. The code directs that no vehicle shall either cross these lines or be driven to the right of them. The right answer is that no vehicle may at any time be driven on the right hand side of this line.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1301/27e300b1abcc.mp3",
+   "duration": 15.79
+  },
+  {
+   "type": "sign_focus",
+   "sign": "s1-traffic-light-signal",
+   "facts": [
+    "Traffic Light Signal",
+    "Controls intersections",
+    "Stop behind the line on red"
+   ],
+   "narration": "Traffic lights are often accompanied by a transverse 'Stop' line painted across your lane. At traffic lights, the code dictates that you may not cross the stop line unless by doing so you obey the signal's instructions.",
+   "covers": [
+    "r11"
+   ],
+   "audio": "lessons/l1301/524a8a15e49d.mp3",
+   "duration": 12.34
+  },
+  {
+   "type": "points",
+   "heading": "Transverse Lines",
+   "items": [
+    {
+     "icon": "road",
+     "text": "Lines painted across your lane"
+    },
+    {
+     "icon": "x",
+     "text": "Do not cross until you comply"
+    },
+    {
+     "icon": "sign",
+     "text": "Often used with signs or lights"
+    }
+   ],
+   "narration": "Transverse lines are the continuous lines that cross your traffic lane. The code states you must not cross that line until you have complied with the traffic sign or signal controlling your action at that point.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l1301/76096410a059.mp3",
+   "duration": 10.2
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r1-stop-sign",
+   "facts": [
+    "Stop Sign",
+    "Immediate stop required",
+    "Used with stop line"
+   ],
+   "narration": "When you see a stop sign, the rule is absolute. The code requires you to stop immediately before continuing into the road directly ahead. You must come to a complete halt, not just a rolling slow-down.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l1301/0843144c5b55.mp3",
+   "duration": 11.06
+  },
+  {
+   "type": "scenario",
+   "preset": "stop_sign",
+   "weather": "day",
+   "rotated": true,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Approaching stop line",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Complete stop immediately behind line",
+     "tone": "good"
+    }
+   ],
+   "narration": "Watch this vehicle stopping exactly where it should. If a stop sign is used in conjunction with a stop line on the road, the code states you must stop immediately behind the line.",
+   "covers": [
+    "r13"
+   ],
+   "audio": "lessons/l1301/60eaf805532e.mp3",
+   "duration": 9.24
+  },
+  {
+   "type": "question",
+   "question": "How should you treat pedestrian crossings located at traffic light-controlled intersections?",
+   "options": [
+    "Sound your horn and proceed.",
+    "Respect them and give pedestrians a chance.",
+    "Cross quickly before pedestrians step out."
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you are at a busy intersection in Bulawayo. The traffic light turns green, but there are people at the pedestrian crossing. What does the code require you to do?",
+   "reveal_narration": "You must choose the middle option. The code explicitly says that at traffic light-controlled intersections, you must respect pedestrian crossings and give the pedestrian a chance to cross safely.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l1301/2357e20dcc2b.mp3",
+   "duration": 8.57,
+   "reveal_audio": "lessons/l1301/5af071a31af8.mp3",
+   "reveal_duration": 9.98
+  },
+  {
+   "type": "scenario",
+   "preset": "turn_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Signalling left",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Yield to pedestrians in crossing",
+     "tone": "good"
+    }
+   ],
+   "narration": "Here is a vehicle making a left turn. The code instructs that a vehicle turning left or right must yield the right of way to any pedestrian within a crossing. Always look out for people stepping into the road.",
+   "covers": [
+    "r15"
+   ],
+   "audio": "lessons/l1301/532761d6350b.mp3",
+   "duration": 10.27
+  },
+  {
+   "type": "points",
+   "heading": "Crossings Away from Intersections",
+   "items": [
+    {
+     "icon": "pedestrian",
+     "text": "Located away from road intersections"
+    },
+    {
+     "icon": "road",
+     "text": "Are of the zebra variety"
+    },
+    {
+     "icon": "info",
+     "text": "Alternate wide stripes of black and white"
+    }
+   ],
+   "narration": "Not all crossings are at intersections. The code notes that pedestrian crossings provided at positions other than road intersections are of the zebra variety. These are marked by alternate wide stripes of black and white.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l1301/461a5174526b.mp3",
+   "duration": 11.11
+  },
+  {
+   "type": "scenario",
+   "preset": "pedestrian_crossing",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Advance warning sign ahead",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Concede right of way",
+     "tone": "good"
+    }
+   ],
+   "narration": "Approaching a zebra crossing, advance warning signs alert you to slow down. The code declares the driver must concede right of way to the pedestrian unless traffic at the crossing is controlled by a light or police officer.",
+   "covers": [
+    "r17"
+   ],
+   "audio": "lessons/l1301/ed7c4bb3a6a8.mp3",
+   "duration": 12.07
+  },
+  {
+   "type": "points",
+   "heading": "Arrows on the Road",
+   "items": [
+    {
+     "icon": "sign",
+     "text": "Yellow arrows are regulatory"
+    },
+    {
+     "icon": "info",
+     "text": "White arrows are informative"
+    },
+    {
+     "icon": "road",
+     "text": "Indicate traffic course to follow"
+    }
+   ],
+   "narration": "You will often see arrows painted in the traffic lanes to indicate the course to follow. The code specifies that yellow arrows are regulatory, meaning you must obey them, while white arrows are informative.",
+   "covers": [
+    "r18"
+   ],
+   "audio": "lessons/l1301/0abfeb97a5a2.mp3",
+   "duration": 10.54
+  },
+  {
+   "type": "exam",
+   "question_id": "q034",
+   "narration": "Here is a real VID test question. When you see direction arrows shown on the road surface between longitudinal lines, what is their effect? The code says the instructions of the arrows must be obeyed, meaning they have a regulatory effect.",
+   "covers": [
+    "r19"
+   ],
+   "audio": "lessons/l1301/81c935a5693c.mp3",
+   "duration": 13.87
+  },
+  {
+   "type": "dodont",
+   "heading": "White Parking Markings",
+   "do": [
+    "Look for white pavement markings",
+    "Park carefully inside the bays"
+   ],
+   "dont": [
+    "Do not block traffic lanes",
+    "Do not ignore kerb markings"
+   ],
+   "narration": "Finding a parking spot in town means looking closely at the kerb. The code tells us that parking areas or bays are often demarcated by white pavement or kerb markings.",
+   "covers": [
+    "r20"
+   ],
+   "audio": "lessons/l1301/2b7c153b6738.mp3",
+   "duration": 8.98
+  },
+  {
+   "type": "scenario",
+   "preset": "bus_stop",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Approaching ZUPCO bus stop",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Yellow markings restrict parking",
+     "tone": "info"
+    }
+   ],
+   "narration": "See this bus stop? Notice the yellow lines. The code states that when the colour yellow is used, it signifies the area is subject to a parking or stopping prohibition or restriction, often associated with unloading zones, fire hydrants, or bus stops.",
+   "covers": [
+    "r21"
+   ],
+   "audio": "lessons/l1301/4de38db6a37c.mp3",
+   "duration": 15.14
+  },
+  {
+   "type": "rule",
+   "quote": "Not only is it inconsiderate and selfish to ignore such markings; it could spell danger for persons and property, and moreover, it makes you liable to prosecution.",
+   "section": "18.3 Road markings › Other Road Markings",
+   "narration": "You might be tempted to quickly drop someone off on a yellow line. But the code warns that ignoring such markings is selfish, causes danger, and makes you liable to prosecution.",
+   "covers": [
+    "r21"
+   ],
+   "audio": "lessons/l1301/a2f1c7f82d15.mp3",
+   "duration": 9.94
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Longitudinal lines guide traffic",
+    "Continuous lines cannot be crossed",
+    "Obey stop lines and signs",
+    "Yield to pedestrians at crossings",
+    "Yellow markings mean parking restrictions"
+   ],
+   "narration": "Remember these vital rules. Never straddle lane lines, and never cross a solid white line. Always stop completely at stop lines, yield to pedestrians at zebra crossings, and obey parking or stopping prohibitions or restrictions on yellow markings. These rules keep everyone moving safely.",
+   "covers": [
+    "r2",
+    "r3",
+    "r7",
+    "r13",
+    "r17",
+    "r21"
+   ],
+   "audio": "lessons/l1301/e5b833274177.mp3",
+   "duration": 14.76
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the penalty for crossing a continuous white line?",
+   "options": [
+    "A warning from traffic officers.",
+    "It is criminal folly and a punishable offence.",
+    "A small fine if there is oncoming traffic."
+   ],
+   "answer_index": 1,
+   "why": "The code strictly warns that doing so is an act of criminal folly and a punishable offence.",
+   "section": "18.3 Road markings"
+  },
+  {
+   "question": "What do yellow road markings at the kerb signify?",
+   "options": [
+    "The area is safe for long-term parking.",
+    "The area is an informative parking bay.",
+    "A parking or stopping prohibition or restriction."
+   ],
+   "answer_index": 2,
+   "why": "When the colour yellow is used, it signifies that the area is subject to a parking or stopping prohibition or restriction.",
+   "section": "18.3 Road markings › Other Road Markings"
+  },
+  {
+   "question": "If a stop sign is used in conjunction with a stop line on the road, where must you stop?",
+   "options": [
+    "Just past the stop line to see clearly.",
+    "Immediately behind the stop line.",
+    "Next to the stop sign post."
+   ],
+   "answer_index": 1,
+   "why": "The code states that if it is used in conjunction with a 'stop' line, you must stop immediately behind the line.",
+   "section": "18.3 Road markings"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What do longitudinal lines demarcate?",
+   "back": "The road centre line, traffic lanes, or course vehicles should take."
+  },
+  {
+   "front": "What is the rule regarding continuous white lines?",
+   "back": "You are prohibited from crossing them; doing so is a punishable offence."
+  },
+  {
+   "front": "What do yellow road arrows indicate?",
+   "back": "They are regulatory markings and must be obeyed."
+  },
+  {
+   "front": "What do white road arrows indicate?",
+   "back": "They are informative markings."
+  },
+  {
+   "front": "How are zebra crossings marked on the road surface?",
+   "back": "Alternate wide stripes of black and white."
+  },
+  {
+   "front": "What does a yellow marking near the kerb or pavement signify?",
+   "back": "A parking or stopping prohibition or restriction."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

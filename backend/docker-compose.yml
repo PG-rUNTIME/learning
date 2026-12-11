@@ -1,0 +1,90 @@
+# Local / single-server deployment.
+#   cp .env.example .env    # then fill in keys
+#   docker compose up -d --build
+#   docker compose exec api llb import-questions /data/extracted/questions.json
+#   open http://localhost:3000 and sign in with Google (web app in ../web)
+#
+# Add the local-model server with:  docker compose --profile local-llm up -d
+
+services:
+  db:
+    image: pgvector/pgvector:pg16
+    environment:
+      POSTGRES_USER: llb
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-llb-dev-password}
+      POSTGRES_DB: llb
+    volumes: [pgdata:/var/lib/postgresql/data]
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U llb -d llb"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  redis:
+    image: redis:7-alpine
+    command: ["redis-server", "--appendonly", "yes"]
+    volumes: [redisdata:/data]
+    healthcheck:
+      test: ["CMD", "redis-cli", "ping"]
+      interval: 5s
+      retries: 20
+    restart: unless-stopped
+
+  api:
+    build: .
+    command: ["api"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://llb:${POSTGRES_PASSWORD:-llb-dev-password}@db:5432/llb
+      REDIS_URL: redis://redis:6379/0
+      MEDIA_DIR: /app/media
+      WEB_PROXY_SECRET: ${WEB_PROXY_SECRET:?Set WEB_PROXY_SECRET in .env (run openssl rand -hex 32)}
+    ports: ["8001:8000"]
+    volumes:
+      - media:/app/media
+      - ../extracted:/data/extracted:ro   # the question bank extracted from VID.pdf
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+    restart: unless-stopped
+
+  worker:
+    build: .
+    command: ["worker"]
+    env_file: .env
+    environment:
+      DATABASE_URL: postgresql+asyncpg://llb:${POSTGRES_PASSWORD:-llb-dev-password}@db:5432/llb
+      REDIS_URL: redis://redis:6379/0
+      MEDIA_DIR: /app/media
+    volumes: [media:/app/media]
+    depends_on:
+      db: {condition: service_healthy}
+      redis: {condition: service_healthy}
+      api: {condition: service_started}
+    restart: unless-stopped
+
+  web:
+    build:
+      context: ../web
+      args:
+        NEXT_PUBLIC_GOOGLE_CLIENT_ID: ${GOOGLE_CLIENT_IDS:-}
+        NEXT_PUBLIC_APP_URL: ${WEB_PUBLIC_URL:-http://localhost:3000}
+    environment:
+      BACKEND_URL: http://api:8000
+      WEB_PROXY_SECRET: ${WEB_PROXY_SECRET:?Set WEB_PROXY_SECRET in .env (run openssl rand -hex 32)}
+    ports: ["3000:3000"]
+    depends_on:
+      api: {condition: service_started}
+    restart: unless-stopped
+
+  ollama:
+    image: ollama/ollama:latest
+    profiles: ["local-llm"]
+    volumes: [ollama:/root/.ollama]
+    restart: unless-stopped
+
+volumes:
+  pgdata:
+  redisdata:
+  media:
+  ollama:

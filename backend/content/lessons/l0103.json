@@ -1,0 +1,1265 @@
+{
+ "id": "l0103",
+ "module_id": "m01",
+ "title": "Rules for drivers and learner drivers",
+ "summary": "You will know the legal requirements, road positioning, overtaking rules, and specific intersection procedures to safely operate a vehicle in Zimbabwe.",
+ "sections": [
+  "3.1 Licences and insurance",
+  "7. Rules for drivers"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "You must hold a valid Zimbabwean or recognized driver's licence to drive.",
+   "anchor": "You must have a valid Zimbabwean or other recognised driver's licence.",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r2",
+   "rule": "A learner's licence permits you to drive on public roads to gain experience.",
+   "anchor": "learner driver's licence, which allows you to drive on public roads to gain experience",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r3",
+   "rule": "You must pass a test on road rules, signs, and signals before getting a learner's licence.",
+   "anchor": "learner's licence is only issued after you have passed a test",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r4",
+   "rule": "Learner drivers must always be accompanied by a fully-licensed driver, except on single-seat vehicles.",
+   "anchor": "fully-licensed driver must always accompany you, except on certain motor vehicles",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r5",
+   "rule": "You must not carry a passenger on an auto-cycle or a motorcycle.",
+   "anchor": "YOU MAY/NOT CARRY A PASSENGER ON AN AUTO-CYCLE OR A MOTOR CYCLE.",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r6",
+   "rule": "Newly fully-licensed drivers must continue being careful while gaining experience.",
+   "anchor": "being particularly careful while you are gaining experience.",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r7",
+   "rule": "Your vehicle must be properly registered and licensed.",
+   "anchor": "Your vehicle must be registered and licensed.",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r8",
+   "rule": "Your vehicle must be covered by third-party insurance for death and injury.",
+   "anchor": "covered by insurance against death and injury to third parties.",
+   "section": "3.1 Licences and insurance (page 12)"
+  },
+  {
+   "id": "r9",
+   "rule": "You must be at least 16 years old to obtain a Zimbabwean Driver's Licence.",
+   "anchor": "You MUST be at least 16 years of age to obtain",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r10",
+   "rule": "Public Service Vehicle (PSV) drivers must ensure they meet additional requirements.",
+   "anchor": "If you want to drive a PSV, you MUST make sure",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r11",
+   "rule": "Vehicles driven on a learner's licence must display legally prescribed visible L-Plates.",
+   "anchor": "your vehicle MUST display a visible L-Plate of the dimensions and colours",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r12",
+   "rule": "You must ensure your vehicle is roadworthy.",
+   "anchor": "Ensure that your vehicle is roadworthy.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r13",
+   "rule": "Do not drive if you feel physically or mentally unfit.",
+   "anchor": "Do not drive if you feel physically and/or mentally unfit.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r14",
+   "rule": "Do not drive under the influence of alcohol or other drugs that impair judgement.",
+   "anchor": "Do not drive under the influence of alcohol and/or any other",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r15",
+   "rule": "Check around and under your vehicle for obstructions, children, or animals before moving.",
+   "anchor": "look around and under it for any obstruction, particularly children",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r16",
+   "rule": "You must always obey all road rules and regulations.",
+   "anchor": "You MUST always obey all road rules and regulations.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r17",
+   "rule": "Wear your seatbelt at all times and ensure your passengers wear theirs if available.",
+   "anchor": "MUST always wear your seatbelt at all times, and you should",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r18",
+   "rule": "Do not enter the road until it is clear of traffic and safe.",
+   "anchor": "Do not drive on to the road until it is clear",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r19",
+   "rule": "Always drive on the left side of the road.",
+   "anchor": "Drive on the LEFT side of the road.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r20",
+   "rule": "Never drive on the wrong side of the road unless directed by authorities or controls.",
+   "anchor": "Never drive on the wrong side of the road unless the",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r21",
+   "rule": "You must not cut corners.",
+   "anchor": "Do not cut corners. - Do not cross",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r22",
+   "rule": "You must not cross continuous lines on the road.",
+   "anchor": "Do not cross continuous lines.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r23",
+   "rule": "Keep well to the left when approaching blind rises.",
+   "anchor": "Keep well left on blind rises.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r24",
+   "rule": "When meeting oncoming vehicles, slow down and keep well to your side of the road.",
+   "anchor": "When meeting oncoming vehicles, slow down and keep well to your",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r25",
+   "rule": "On strip roads, your right-hand wheels should stay on the left-hand strip.",
+   "anchor": "On strip roads, your right-hand wheels should be on the left-hand",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r26",
+   "rule": "On narrow mat roads, keep your left-hand wheels on the left-hand gravelled shoulder.",
+   "anchor": "On narrow mat roads, your left-hand wheels should be on the",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r27",
+   "rule": "Maintain a safe following distance by using the 2-second rule.",
+   "anchor": "maintain a safe following distance by using the 2-second rule",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r28",
+   "rule": "Look out for hand, mechanical, or light signals indicating the driver ahead is changing speed or direction.",
+   "anchor": "keep a sharp lookout for any hand, mechanical or light signals",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r29",
+   "rule": "Choose the proper lane for your route and stay in it until necessary to move.",
+   "anchor": "choose the proper lane for your route and stay in it",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r30",
+   "rule": "The correct changing lane drill is Mirror - Blind Spot - Signal - Manoeuvre.",
+   "anchor": "The changing lane drill is Mirror - Blind Spot - Signal - Manoeuvre.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r31",
+   "rule": "On multi-lane roads, keep left and move right only to overtake or turn right.",
+   "anchor": "keep left and move to the right only when overtaking or",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r32",
+   "rule": "When being overtaken, move carefully to the left and maintain a constant speed.",
+   "anchor": "give them the opportunity to do so by moving carefully over",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r33",
+   "rule": "Decide your intentions ahead of road junctions early enough to take the correct position.",
+   "anchor": "decide what you intend to do at the junction ahead in",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r34",
+   "rule": "Do not enter a junction unless you are satisfied it is safe to do so.",
+   "anchor": "Do not enter a junction unless you are satisfied that it",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r35",
+   "rule": "At 3-way or 4-way stops, wait until every vehicle that stopped before you has cleared.",
+   "anchor": "STOP until every vehicle that has stopped at the junction before",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r36",
+   "rule": "At a stop-controlled junction, the vehicle that stopped first must proceed first.",
+   "anchor": "The vehicle that stopped first MUST proceed first.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r37",
+   "rule": "At uncontrolled intersections, you must give precedence to vehicles approaching from your right.",
+   "anchor": "At uncontrolled intersections, you MUST give precedence to vehicles approaching you",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r38",
+   "rule": "Traffic light instructions override all other signals except those of a police officer.",
+   "anchor": "instruction conveyed by these devices overrides all others, except those of",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r39",
+   "rule": "At a traffic light, you must stop on Red and Amber and may go on Green.",
+   "anchor": "You MUST STOP on the RED and AMBER and may GO",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r40",
+   "rule": "You must not turn right in front of oncoming traffic.",
+   "anchor": "You MUST NOT turn RIGHT in front of oncoming traffic.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r41",
+   "rule": "You must not overtake at a junction.",
+   "anchor": "You MUST NOT overtake at a junction.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r42",
+   "rule": "Use the intersection defensive driving technique: Know, Slow, Show and Go.",
+   "anchor": "Exercise the intersection defensive driving technique: Know, Slow, Show and Go.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r43",
+   "rule": "Approach every intersection with extreme caution, knowing there is no assumed right of way.",
+   "anchor": "Approach every intersection with extreme caution, knowing that there is no",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r44",
+   "rule": "At a traffic circle, you must give precedence to traffic already circulating inside it.",
+   "anchor": "At a traffic circle, you must give precedence to traffic already",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r45",
+   "rule": "In a traffic circle, signal left just after you pass the exit before your intended turn.",
+   "anchor": "In a traffic circle, signal left just after you pass the",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r46",
+   "rule": "If overtaking, do so on the right only when it is safe to do so.",
+   "anchor": "If you have a good reason to overtake, do so on",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r47",
+   "rule": "You may overtake on the left if the road has multiple lanes or the driver ahead signals right.",
+   "anchor": "if a driver ahead has signalled that he or she is",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r48",
+   "rule": "Do not overtake on the road shoulders.",
+   "anchor": "Do not overtake on the road shoulders.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r49",
+   "rule": "Do not jump lanes. Make sure the road is clear before switching.",
+   "anchor": "Do not \"jump\" lanes. Make sure the road is clear.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r50",
+   "rule": "Before overtaking, warn the driver ahead that you want to pass them.",
+   "anchor": "you have warned the driver ahead that you want to pass",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r51",
+   "rule": "Ensure you can overtake safely without resorting to excessive speeds or causing danger.",
+   "anchor": "successfully overtake without resorting to excessive speed and causing danger to",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r52",
+   "rule": "You must not assume that the driver ahead of you will slow down to let you pass.",
+   "anchor": "You must not assume that the driver ahead will slow down.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r53",
+   "rule": "When overtaking, move gradually into the proper position well before actually starting to pass.",
+   "anchor": "move gradually into the proper position well before actually starting to",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r54",
+   "rule": "You must not overtake in the face of oncoming traffic.",
+   "anchor": "You MUST NOT overtake: (i) in face of oncoming traffic;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r55",
+   "rule": "You must not overtake where road markings or traffic controls forbid it.",
+   "anchor": "where road markings or some other traffic control forbids it;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r56",
+   "rule": "You must not overtake when approaching blind curves, blind rises, or blind corners.",
+   "anchor": "when approaching blind curves, blind rises or blind corners;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r57",
+   "rule": "You must not overtake a vehicle that stopped or slowed down for pedestrians or traffic.",
+   "anchor": "another vehicle that has slowed down or stopped to let pedestrians",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r58",
+   "rule": "You must not overtake near traffic flow restrictions like bridges, flyovers, and tunnels.",
+   "anchor": "on or approaching restrictions to traffic flow such as bridges, flyovers",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r59",
+   "rule": "You must not overtake on or approaching railroad level crossings.",
+   "anchor": "on or approaching railroad level crossings;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r60",
+   "rule": "You must not overtake where the road narrows or at pedestrian crossings.",
+   "anchor": "where the road narrows; (ix) at pedestrian crossings;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r61",
+   "rule": "Speed limits in Zimbabwe are expressed in kilometres per hour (km/h).",
+   "anchor": "Speed limits in Zimbabwe are expressed in kilometres per hour",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r62",
+   "rule": "Speed limits are maximum legal speeds but may not always be safe; reduce speed for conditions.",
+   "anchor": "Speed limits are the maximum speeds allowed by law but are",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r63",
+   "rule": "Avoid reversing your vehicle as much as possible.",
+   "anchor": "Avoid reversing as much as possible.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r64",
+   "rule": "Choose an appropriate place to manoeuvre and do not reverse into a busy road.",
+   "anchor": "choose an appropriate place to manoeuvre. Do not reverse into a",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r65",
+   "rule": "Before reversing, check mirrors, blind spots, pedestrians, cyclists, and any road obstructions.",
+   "anchor": "check for pedestrians, cyclists and other road users or obstructions in",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r66",
+   "rule": "Reverse slowly while checking around and looking mainly through the rear window.",
+   "anchor": "reverse slowly while: (i) checking all around you; (ii) looking mainly",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r67",
+   "rule": "When reversing, remember that the front of your vehicle will swing out.",
+   "anchor": "being aware that the front of your vehicle will swing out",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r68",
+   "rule": "Get someone reliable to direct you while reversing if necessary.",
+   "anchor": "Get someone reliable to direct you if necessary.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r69",
+   "rule": "Observe all road signals, signs, control devices, and road user hand signals.",
+   "anchor": "Observe all road signals, signs and other traffic control devices.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r70",
+   "rule": "When turning left or right, yield precedence to pedestrians in demarcated crossings.",
+   "anchor": "A vehicle turning LEFT or RIGHT MUST yield precedence to any",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r71",
+   "rule": "At zebra crossings, stop and give precedence to any pedestrian crossing or intending to cross.",
+   "anchor": "At such crossings, STOP and give precedence to any pedestrian crossing",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r72",
+   "rule": "You must not hold any communication device while driving.",
+   "anchor": "You MUST NOT hold any communication device while driving.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r73",
+   "rule": "You must not tow a vehicle with a net mass exceeding that of the towing vehicle.",
+   "anchor": "MUST NOT tow a vehicle with a net mass exceeding the",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r74",
+   "rule": "The distance between a towing vehicle and towed vehicle must not exceed 4 metres.",
+   "anchor": "and the distance between the two vehicles MUST NOT exceed 4",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r75",
+   "rule": "You should only blow your horn for safety purposes.",
+   "anchor": "You should only blow your horn for safety purposes.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r76",
+   "rule": "You must not push a vehicle using another vehicle.",
+   "anchor": "You MUST NOT push a vehicle using another vehicle.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r77",
+   "rule": "Avoid night driving as much as possible.",
+   "anchor": "Avoid night driving as much as possible.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r78",
+   "rule": "You must keep your headlights on between 5.30pm and 6.30am.",
+   "anchor": "You MUST have your headlights on between 5.30pm and 6.30am.",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r79",
+   "rule": "Do not use anything that obscures your vision at night unless prescribed for night vision.",
+   "anchor": "Do not use anything that obscures your vision at night unless",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r80",
+   "rule": "If dazzled by oncoming headlights, cast your eyes slightly left and slow down or stop.",
+   "anchor": "If dazzled by headlights of oncoming vehicles, cast your eyes slightly",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r81",
+   "rule": "Flick your lights up and down once to remind an oncoming driver to dip theirs.",
+   "anchor": "dip their lights by quickly flicking your own lights up and",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r82",
+   "rule": "Reduce speed at night to ensure you can stop within the distance illuminated by headlamps.",
+   "anchor": "Reduce speed so as to be able to stop well within",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r83",
+   "rule": "Keep clear of a single headlight as it might be a cycle or a motor vehicle.",
+   "anchor": "A single headlight might be a cycle, but it could also",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r84",
+   "rule": "Keep well clear of a vehicle pulling a trailer until the whole train has passed.",
+   "anchor": "A vehicle might be pulling a trailer, so keep well clear",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r85",
+   "rule": "Dip your lights before they shine into the eyes of oncoming drivers.",
+   "anchor": "Dip your lights before they shine into the eyes of oncoming",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r86",
+   "rule": "Always dip your lights for oncoming traffic, leading vehicles, traffic officers, and lit streets.",
+   "anchor": "Always dip your lights: - for oncoming traffic; - for the",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r87",
+   "rule": "If stopping on an open road at night, pull far left and use park lights.",
+   "anchor": "pull off as far to the left as you can and",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r88",
+   "rule": "Avoid long night journeys due to fatigue, and pull off to rest if sleepy.",
+   "anchor": "If you begin to feel sleepy, you should pull off the",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r89",
+   "rule": "Avoid driving in adverse weather conditions if possible.",
+   "anchor": "Avoid driving in adverse weather conditions, if possible;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r90",
+   "rule": "Use headlights when and where visibility is limited.",
+   "anchor": "Use headlights when and where visibility is limited;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r91",
+   "rule": "Use fog lights when available and switch them off when visibility improves.",
+   "anchor": "use fog lights and switch them off when visibility improves;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r92",
+   "rule": "Keep a longer following distance than normal during adverse weather conditions.",
+   "anchor": "Keep a longer following distance than that required for normal conditions;",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r93",
+   "rule": "Use sun visors and sunglasses in sun-glare, and slow down or stop if dazzled.",
+   "anchor": "use sun visors and sunglasses. If dazzled by bright sunlight, slow",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r94",
+   "rule": "Do not overload the vehicle or carry too many passengers to maintain proper driver control.",
+   "anchor": "not carrying too many passengers, to avoid cramping the driver and",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r95",
+   "rule": "Do not allow anyone to ride on bumpers, bonnets, mudguards, sides, or outside seats.",
+   "anchor": "allow anyone to ride on bumpers, bonnets, mudguards, sides or any",
+   "section": "7. Rules for drivers (page 15)"
+  },
+  {
+   "id": "r96",
+   "rule": "If permitted to carry passengers in open goods vehicles, ensure they sit and stay controlled.",
+   "anchor": "they are under strict control and remain seated while the vehicle",
+   "section": "7. Rules for drivers (page 15)"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Rules for Drivers",
+   "subheading": "A Harare kombi driver wasn't born an expert.",
+   "narration": "Driving on Zimbabwean public roads requires a valid driver's licence. The code says you must be at least sixteen years old to get one. If you plan to drive a public service vehicle like a ZUPCO bus, you must make sure you meet certain additional requirements.",
+   "covers": [
+    "r1",
+    "r9",
+    "r10"
+   ],
+   "audio": "lessons/l0103/7c97ce79dcd6.mp3",
+   "duration": 13.56
+  },
+  {
+   "type": "exam",
+   "question_id": "q051",
+   "narration": "Look at this real VID question about what you need before driving. The code says your vehicle must be properly registered and licensed. You also must be covered by insurance against death and injury to third parties. Finally, ensure your vehicle is roadworthy. The correct answer lists the registration book, insurance, and vehicle licence.",
+   "covers": [
+    "r7",
+    "r8",
+    "r12"
+   ],
+   "audio": "lessons/l0103/88f66d7a42bf.mp3",
+   "duration": 16.34
+  },
+  {
+   "type": "points",
+   "heading": "Learner's Licences",
+   "items": [
+    {
+     "icon": "licence",
+     "text": "Pass a test on road rules and signs first."
+    },
+    {
+     "icon": "sign",
+     "text": "Display legally prescribed visible L-Plates."
+    },
+    {
+     "icon": "car",
+     "text": "A fully-licensed driver must always accompany you."
+    },
+    {
+     "icon": "motorbike",
+     "text": "No passengers allowed on auto-cycles or motorcycles."
+    }
+   ],
+   "narration": "A learner's licence allows you to drive on public roads to gain experience. Before getting one, you must pass a test on road rules, traffic signs, and signals. Unless you are on a single-seat vehicle, a fully-licensed driver must always accompany you.",
+   "covers": [
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r11"
+   ],
+   "audio": "lessons/l0103/358b7a1e0ed4.mp3",
+   "duration": 13.66
+  },
+  {
+   "type": "rule",
+   "quote": "Apply yourself, therefore, to the task of becoming an accomplished driver, being particularly careful while you are gaining experience.",
+   "section": "3.1 Licences and insurance",
+   "narration": "Even when you tear off those L-Plates, learning never stops. Newly fully-licensed drivers must continue being careful while gaining real-world experience.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0103/c003f9f4ca65.mp3",
+   "duration": 8.62
+  },
+  {
+   "type": "dodont",
+   "heading": "Fitness and Focus",
+   "do": [
+    "Obey all road rules and regulations.",
+    "Wear your seatbelt at all times."
+   ],
+   "dont": [
+    "Drive feeling physically or mentally unfit.",
+    "Drive under the influence of alcohol.",
+    "Hold any communication device while driving."
+   ],
+   "narration": "Always obey all road rules and regulations, and wear your seatbelt. The code explicitly says do not drive if you feel physically or mentally unfit, or under the influence of alcohol or drugs. Also, never hold a phone or communication device while driving.",
+   "covers": [
+    "r13",
+    "r14",
+    "r16",
+    "r17",
+    "r72"
+   ],
+   "audio": "lessons/l0103/0e066c43b708.mp3",
+   "duration": 15.26
+  },
+  {
+   "type": "scenario",
+   "preset": "animals",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Look around and under the car.",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Wait for traffic to clear.",
+     "tone": "good"
+    }
+   ],
+   "narration": "Before moving your vehicle, look around and under it for obstructions, particularly children or stray pets. Once checked, do not enter the road until it is clear of traffic or you are certain you can pull out safely.",
+   "covers": [
+    "r15",
+    "r18"
+   ],
+   "audio": "lessons/l0103/b36ea4565c19.mp3",
+   "duration": 11.81
+  },
+  {
+   "type": "rule",
+   "quote": "Speed limits are the maximum speeds allowed by law but are not necessarily safe speeds at all times.",
+   "section": "7. Rules for drivers",
+   "narration": "Speed limits in Zimbabwe are expressed in kilometres per hour. Remember, they are just the maximum allowed by law. For safety reasons, you must reduce your speed to suit the weather, lighting, traffic, and your ability to control the car.",
+   "covers": [
+    "r61",
+    "r62"
+   ],
+   "audio": "lessons/l0103/8400890654cf.mp3",
+   "duration": 12.26
+  },
+  {
+   "type": "scenario",
+   "preset": "keep_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Always drive on the left.",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Do not cross continuous lines.",
+     "tone": "bad"
+    }
+   ],
+   "narration": "You must drive on the left side of the road. Never drive on the wrong side unless specifically required by police or road markings. The code states you must not cut corners, cross continuous lines, or stray from the left on blind rises.",
+   "covers": [
+    "r19",
+    "r20",
+    "r21",
+    "r22",
+    "r23"
+   ],
+   "audio": "lessons/l0103/29a213ba7317.mp3",
+   "duration": 13.78
+  },
+  {
+   "type": "compare",
+   "heading": "Narrow Roads",
+   "wrong": {
+    "title": "Narrow Mat Roads",
+    "text": "Keep your left-hand wheels on the left-hand gravelled shoulder of the road."
+   },
+   "right": {
+    "title": "Strip Roads",
+    "text": "Keep your right-hand wheels on the left-hand strip."
+   },
+   "narration": "When meeting oncoming vehicles, especially on narrow rural roads, slow down and keep left. On strip roads, place your right-hand wheels on the left-hand strip. On narrow mat roads, push your left-hand wheels onto the left-hand gravelled shoulder.",
+   "covers": [
+    "r24",
+    "r25",
+    "r26"
+   ],
+   "audio": "lessons/l0103/d969810e66a7.mp3",
+   "duration": 15.29
+  },
+  {
+   "type": "steps",
+   "heading": "Changing Lanes Properly",
+   "steps": [
+    "Choose the proper lane for your route early.",
+    "Check mirrors and blind spots.",
+    "Give appropriate signals.",
+    "Manoeuvre only when safe to do so."
+   ],
+   "narration": "On roads with two or more lanes, keep left and move right only to overtake or turn right. The correct lane changing drill is Mirror, Blind Spot, Signal, Manoeuvre. Ensure your signal is understood and you do not inconvenience other traffic.",
+   "covers": [
+    "r29",
+    "r30",
+    "r31"
+   ],
+   "audio": "lessons/l0103/a40282429fdc.mp3",
+   "duration": 14.57
+  },
+  {
+   "type": "scenario",
+   "preset": "following_distance",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Use the 2-second rule.",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Look out for hand or light signals.",
+     "tone": "info"
+    }
+   ],
+   "narration": "When travelling behind other vehicles, maintain a safe following distance using the 2-second rule. Keep a sharp lookout for signals indicating the driver ahead is slowing down or turning. If someone is overtaking you, move carefully left and maintain a constant speed.",
+   "covers": [
+    "r27",
+    "r28",
+    "r32"
+   ],
+   "audio": "lessons/l0103/eceba9bcac6c.mp3",
+   "duration": 16.32
+  },
+  {
+   "type": "question",
+   "question": "Can you overtake a vehicle on the left side?",
+   "options": [
+    "Yes, whenever the left lane is empty.",
+    "No, overtaking on the left is always illegal.",
+    "Yes, on multi-lane roads or if they signal right."
+   ],
+   "answer_index": 2,
+   "narration": "When you want to pass a slow truck, is it ever legal to pass on the left? Think about what the code says.",
+   "reveal_narration": "The code says if you overtake, do so on the right only when safe. However, you may overtake on the left if the road has multiple lanes or the driver ahead signals right. Never overtake on the road shoulders, and do not jump lanes without making sure the road is clear. Before passing, warn the driver ahead.",
+   "covers": [
+    "r46",
+    "r47",
+    "r48",
+    "r49",
+    "r50"
+   ],
+   "audio": "lessons/l0103/f4018efdd924.mp3",
+   "duration": 5.45,
+   "reveal_audio": "lessons/l0103/48adf2886f0d.mp3",
+   "reveal_duration": 18.36
+  },
+  {
+   "type": "points",
+   "heading": "Safe Overtaking Steps",
+   "items": [
+    {
+     "icon": "check",
+     "text": "Ensure passing without resorting to excessive speeds."
+    },
+    {
+     "icon": "car",
+     "text": "Move gradually into position well before passing."
+    },
+    {
+     "icon": "warning",
+     "text": "Do not assume the driver ahead will slow down."
+    },
+    {
+     "icon": "x",
+     "text": "Never overtake in the face of oncoming traffic."
+    }
+   ],
+   "narration": "Ensure you can overtake safely without excessive speeds or causing danger. Move gradually into position well before passing. Remember, you must not assume the driver ahead of you will slow down to let you pass, and never overtake in the face of oncoming traffic.",
+   "covers": [
+    "r51",
+    "r52",
+    "r53",
+    "r54"
+   ],
+   "audio": "lessons/l0103/c3bd1085d0da.mp3",
+   "duration": 14.95
+  },
+  {
+   "type": "dodont",
+   "heading": "Where Overtaking is Illegal",
+   "do": [
+    "Check for road markings forbidding passing.",
+    "Stay behind when visibility is bad."
+   ],
+   "dont": [
+    "Overtake on blind curves or blind rises.",
+    "Pass vehicles stopped for pedestrians.",
+    "Overtake near bridges, tunnels, or flyovers.",
+    "Pass at railroad crossings or junctions."
+   ],
+   "narration": "The code strictly forbids overtaking where markings prohibit it, or when approaching blind curves and rises. You must not overtake near traffic restrictions like bridges, tunnels, railroad crossings, or where the road narrows. Also, never pass a vehicle that stopped for pedestrians.",
+   "covers": [
+    "r55",
+    "r56",
+    "r57",
+    "r58",
+    "r59",
+    "r60"
+   ],
+   "audio": "lessons/l0103/856ee550c5bf.mp3",
+   "duration": 15.67
+  },
+  {
+   "type": "steps",
+   "heading": "Intersection Defensive Driving",
+   "steps": [
+    "Decide your intentions early.",
+    "Know there is no right of way.",
+    "Slow down as you approach.",
+    "Show your intention and Go when safe."
+   ],
+   "narration": "Decide what you intend to do at junctions early enough to position yourself. Approach every intersection with extreme caution. The code demands the defensive driving technique: Know, Slow, Show, and Go. Do not enter unless you are fully satisfied it is safe.",
+   "covers": [
+    "r33",
+    "r34",
+    "r42",
+    "r43"
+   ],
+   "audio": "lessons/l0103/beb3dc905dd4.mp3",
+   "duration": 15.84
+  },
+  {
+   "type": "scenario",
+   "preset": "crossroads_yield_right",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Give precedence to the right.",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Never overtake at a junction.",
+     "tone": "bad"
+    }
+   ],
+   "narration": "At uncontrolled intersections, you must give precedence to vehicles approaching you from the right. The code insists you must not turn right in front of oncoming traffic, and you must never overtake at a junction.",
+   "covers": [
+    "r37",
+    "r40",
+    "r41"
+   ],
+   "audio": "lessons/l0103/9a5bfda17b51.mp3",
+   "duration": 11.45
+  },
+  {
+   "type": "compare",
+   "heading": "Stop-Controlled Junctions",
+   "wrong": {
+    "title": "Following the Leader",
+    "text": "Entering the junction immediately after the car in front of you goes."
+   },
+   "right": {
+    "title": "First in, First out",
+    "text": "The vehicle that stopped first at the line must proceed first."
+   },
+   "narration": "At a 3-way or 4-way stop-controlled junction, wait until every vehicle that stopped before you has cleared. Only then can you proceed. The rule is absolute: the vehicle that stopped first must proceed first.",
+   "covers": [
+    "r35",
+    "r36"
+   ],
+   "audio": "lessons/l0103/8dfc8bc6b2a9.mp3",
+   "duration": 11.71
+  },
+  {
+   "type": "sign_focus",
+   "sign": "s1-traffic-light-signal",
+   "facts": [
+    "Overrides all other signs.",
+    "Stop on Red.",
+    "Stop on Amber.",
+    "You may Go on Green."
+   ],
+   "narration": "Traffic light signals override all other road rules, except directions from a police officer. The code states you must stop on Red and Amber, and you may go on Green.",
+   "covers": [
+    "r38",
+    "r39"
+   ],
+   "audio": "lessons/l0103/b522796dc73b.mp3",
+   "duration": 10.61
+  },
+  {
+   "type": "scenario",
+   "preset": "traffic_circle",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Give precedence to circulating traffic.",
+     "tone": "good"
+    },
+    {
+     "at": 0.6,
+     "text": "Signal left just past the previous exit.",
+     "tone": "info"
+    }
+   ],
+   "narration": "At a traffic circle, you must give precedence to traffic already circulating inside it. Always signal left just after you pass the exit before the one you want to turn into. Exercise high alertness for drivers in the circle.",
+   "covers": [
+    "r44",
+    "r45"
+   ],
+   "audio": "lessons/l0103/97ec4eade6a3.mp3",
+   "duration": 12.96
+  },
+  {
+   "type": "dodont",
+   "heading": "Reversing Rules",
+   "do": [
+    "Check blind spots and mirrors.",
+    "Look mainly through the rear window.",
+    "Get a reliable person to direct you."
+   ],
+   "dont": [
+    "Reverse into a busy road.",
+    "Forget the front swings out.",
+    "Reverse unnecessarily."
+   ],
+   "narration": "Avoid reversing as much as possible. If you have to, choose a safe place and never reverse into a busy road. Check your mirrors, blind spots, and pedestrians. Reverse slowly, looking mainly through the rear window, and remember the front of your vehicle will swing out.",
+   "covers": [
+    "r63",
+    "r64",
+    "r65",
+    "r66",
+    "r67",
+    "r68"
+   ],
+   "audio": "lessons/l0103/2972c09b36be.mp3",
+   "duration": 14.59
+  },
+  {
+   "type": "scenario",
+   "preset": "pedestrian_crossing",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Observe all road and hand signals.",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Stop at zebra crossings.",
+     "tone": "good"
+    }
+   ],
+   "narration": "Observe all road signals, signs, and hand signals. When turning left or right, yield to any pedestrian in demarcated crossings. At zebra crossings, you must stop and give precedence to pedestrians crossing or intending to cross.",
+   "covers": [
+    "r69",
+    "r70",
+    "r71"
+   ],
+   "audio": "lessons/l0103/b7269a5aa36f.mp3",
+   "duration": 13.2
+  },
+  {
+   "type": "number",
+   "value": "4",
+   "unit": "metres",
+   "caption": "Maximum distance when towing.",
+   "narration": "You must not tow a vehicle heavier than your own, and the distance between them must not exceed four metres. The code forbids pushing a vehicle with another vehicle. Finally, your horn is not a toy; only blow it for safety purposes.",
+   "covers": [
+    "r73",
+    "r74",
+    "r75",
+    "r76"
+   ],
+   "audio": "lessons/l0103/580afd7de9de.mp3",
+   "duration": 13.8
+  },
+  {
+   "type": "exam",
+   "question_id": "q321",
+   "narration": "Here is a real test question about night driving. The code advises avoiding night driving as much as possible, and bad weather if possible. However, if you do, headlights must be on between 5:30 PM and 6:30 AM. When approaching lit streets or oncoming traffic, always dip your lights. So, in well-lit areas, drive with headlamps on low beam.",
+   "covers": [
+    "r77",
+    "r78",
+    "r86",
+    "r89"
+   ],
+   "audio": "lessons/l0103/d08c2738bc2e.mp3",
+   "duration": 21.17
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Cast eyes left if dazzled.",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Reduce speed to stopping distance.",
+     "tone": "good"
+    }
+   ],
+   "narration": "At night, do not use anything that obscures your vision. If dazzled by oncoming headlights, cast your eyes slightly left and slow down. You can remind the oncoming driver to dip by flicking your lights once. Reduce speed so you can stop within your headlamp distance.",
+   "covers": [
+    "r79",
+    "r80",
+    "r81",
+    "r82",
+    "r85"
+   ],
+   "audio": "lessons/l0103/5a97f3a5a5d9.mp3",
+   "duration": 14.11
+  },
+  {
+   "type": "points",
+   "heading": "Night Driving Hazards",
+   "items": [
+    {
+     "icon": "motorbike",
+     "text": "Keep clear of single headlights; it might be a car."
+    },
+    {
+     "icon": "truck",
+     "text": "Keep clear of trailers until the whole train passes."
+    },
+    {
+     "icon": "parking",
+     "text": "Pull far off the road with park lights if stopping."
+    },
+    {
+     "icon": "clock",
+     "text": "Pull off and rest if you begin feeling sleepy."
+    }
+   ],
+   "narration": "A single headlight might be a cycle, or a motor vehicle with a broken light, so keep clear. Also, wait until the whole trailer train passes. Avoid long journeys at night due to fatigue. If you must stop on the open road, pull far left and use park lights.",
+   "covers": [
+    "r83",
+    "r84",
+    "r87",
+    "r88"
+   ],
+   "audio": "lessons/l0103/59d835944f00.mp3",
+   "duration": 13.9
+  },
+  {
+   "type": "steps",
+   "heading": "Adverse Weather",
+   "steps": [
+    "Use headlights when visibility is limited.",
+    "Use fog lights and switch off when clear.",
+    "Keep a longer following distance than normal.",
+    "Use sun visors and sunglasses in sun-glare."
+   ],
+   "narration": "When driving in bad weather, use headlights when visibility drops. Use fog lights if available, switching them off when things improve. Always keep a longer following distance. In bright conditions, use sun visors and sunglasses, and slow down if dazzled.",
+   "covers": [
+    "r90",
+    "r91",
+    "r92",
+    "r93"
+   ],
+   "audio": "lessons/l0103/d0b24ecb7348.mp3",
+   "duration": 13.87
+  },
+  {
+   "type": "question",
+   "question": "Can passengers ride in the back of an open goods vehicle?",
+   "options": [
+    "Yes, they can sit on the sides.",
+    "No, it is strictly forbidden.",
+    "Yes, if properly seated and controlled."
+   ],
+   "answer_index": 2,
+   "narration": "What if you need to transport workers in a pickup truck? Does the code allow it?",
+   "reveal_narration": "The code says passengers generally may not be carried in goods vehicles. But if permitted in an open vehicle, they must remain under strict control and seated. Never overload the vehicle, and do not allow anyone to ride on bumpers, bonnets, mudguards, or the sides.",
+   "covers": [
+    "r94",
+    "r95",
+    "r96"
+   ],
+   "audio": "lessons/l0103/5a050e6cc86d.mp3",
+   "duration": 4.34,
+   "reveal_audio": "lessons/l0103/e0fd0535ede9.mp3",
+   "reveal_duration": 14.35
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Keep left and pass right safely.",
+    "Observe the Know, Slow, Show, Go rule.",
+    "First to stop goes first at signs.",
+    "Avoid reversing as much as possible and overtaking at junctions.",
+    "Use your headlights and seatbelts properly."
+   ],
+   "narration": "You now know the vital road positioning, intersection rules, and overtaking guidelines to keep you and other Zimbabweans safe. Drive on the left, judge junctions defensively, and never rush a manoeuvre. Well done!",
+   "covers": [],
+   "audio": "lessons/l0103/01bcd720d96f.mp3",
+   "duration": 11.54
+  }
+ ],
+ "checks": [
+  {
+   "question": "The minimum legal age at which an applicant can learn to drive is:",
+   "options": [
+    "Fifteen years old.",
+    "Sixteen years old.",
+    "Eighteen years old."
+   ],
+   "answer_index": 1,
+   "why": "The code explicitly states you MUST be at least 16 years of age to obtain a Zimbabwean Driver's Licence.",
+   "section": "7. Rules for drivers"
+  },
+  {
+   "question": "To drive a public service vehicle (PSV), what is required?",
+   "options": [
+    "You must be over 25 years old.",
+    "You only need a standard driver's licence.",
+    "You must meet certain additional requirements."
+   ],
+   "answer_index": 2,
+   "why": "The code says PSV drivers need to meet certain additional requirements, and you must make sure you meet them before driving one.",
+   "section": "7. Rules for drivers"
+  },
+  {
+   "question": "When you are driving and feel sleepy, what must you do?",
+   "options": [
+    "Move off the road and rest.",
+    "Drink coffee and turn up the radio.",
+    "Drive faster to reach home sooner."
+   ],
+   "answer_index": 0,
+   "why": "The code states if you begin to feel sleepy, you should pull off the road, stop, and rest.",
+   "section": "7. Rules for drivers"
+  },
+  {
+   "question": "How many passengers are allowed on an auto-cycle or motorcycle driven by a learner?",
+   "options": [
+    "One passenger.",
+    "No passengers.",
+    "Two passengers."
+   ],
+   "answer_index": 1,
+   "why": "The code strictly warns: YOU MAY NOT CARRY A PASSENGER ON AN AUTO-CYCLE OR A MOTOR CYCLE when on a learner's licence.",
+   "section": "3.1 Licences and insurance"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the proper drill for changing lanes?",
+   "back": "Mirror - Blind Spot - Signal - Manoeuvre."
+  },
+  {
+   "front": "What technique should you use at intersections?",
+   "back": "Know, Slow, Show and Go."
+  },
+  {
+   "front": "At a 4-way stop, which vehicle proceeds first?",
+   "back": "The vehicle that stopped first MUST proceed first."
+  },
+  {
+   "front": "What rule helps maintain a safe following distance?",
+   "back": "The 2-second rule."
+  },
+  {
+   "front": "Between what hours MUST your headlights be on?",
+   "back": "Between 5.30pm and 6.30am."
+  },
+  {
+   "front": "What is the maximum allowed distance for towing a vehicle?",
+   "back": "The distance must not exceed 4 metres."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

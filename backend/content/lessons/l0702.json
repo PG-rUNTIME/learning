@@ -1,0 +1,417 @@
+{
+ "id": "l0702",
+ "module_id": "m07",
+ "title": "Animals on the road",
+ "summary": "You will know the legal requirements for handling animals, pets, and animal-drawn carts on the road.",
+ "sections": [
+  "5. Specific rules about animals"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Animal-drawn vehicles must not obstruct other traffic.",
+   "anchor": "Animal-drawn vehicles should not obstruct other traffic",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r2",
+   "rule": "Animal-drawn vehicles should keep to the left unless they are turning right.",
+   "anchor": "and should keep left unless when turning right.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r3",
+   "rule": "Animal-drawn vehicles must have two white retro-reflectors on the front.",
+   "anchor": "have two white retro-reflectors on the front",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r4",
+   "rule": "Animal-drawn vehicles must have red retro-reflectors on the rear.",
+   "anchor": "and red retro-reflectors on the rear.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r5",
+   "rule": "Drivers of animal-drawn vehicles must always wear reflectors.",
+   "anchor": "Drivers of these vehicles should always wear reflectors.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r6",
+   "rule": "Animal riders and the animals they are riding must always wear reflectors.",
+   "anchor": "Animal riders and the ridden animals should always wear reflectors.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r7",
+   "rule": "Herded animals must be kept under control at all times.",
+   "anchor": "Herded animals should be kept under control at all times.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r8",
+   "rule": "It is safer to avoid moving animals after dark.",
+   "anchor": "It is safer not to move animals after dark.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r9",
+   "rule": "If you must move animals after dark, you must wear reflective clothing.",
+   "anchor": "If you do, then wear reflective clothing.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r10",
+   "rule": "Always fly red warning flags when leading and herding animals.",
+   "anchor": "When leading and herding animals, always fly the red warning flags.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r11",
+   "rule": "It is advisable that adults lead and herd animals.",
+   "anchor": "It is advisable for adults to lead and herd animals.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r12",
+   "rule": "Do not let dogs out onto the road on their own.",
+   "anchor": "Do not let dogs out onto the road on their own.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r13",
+   "rule": "Keep all dogs on a leash while walking them on the road.",
+   "anchor": "Keep all dogs on a leash while walking them on the road.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r14",
+   "rule": "When transporting animals, adequately restrain them so they do not distract or injure you, themselves, or other road-users.",
+   "anchor": "make sure that they are adequately restrained, so that they do not distract",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r15",
+   "rule": "Animal-drawn vehicles must not be driven on cycle tracks.",
+   "anchor": "Animal-drawn vehicles MUST NOT be driven on cycle tracks.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r16",
+   "rule": "Animals must not be permitted to graze on any road with a bituminous surface 6 metres or more wide.",
+   "anchor": "graze on any road with a bituminous surface of 6 metres or more",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r17",
+   "rule": "Animals must not be allowed to stray on any road.",
+   "anchor": "Animals MUST NOT be allowed to stray on any road.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r18",
+   "rule": "Animal-drawn vehicles must always have reins and a leader.",
+   "anchor": "Animal-drawn vehicles MUST always have reins and a leader.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "id": "r19",
+   "rule": "Animal-drawn vehicles must not be left unattended.",
+   "anchor": "Animal-drawn vehicles MUST NOT be left unattended.",
+   "section": "5. Specific rules about animals"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Animals on the Road",
+   "subheading": "Sharing the road with livestock and pets.",
+   "covers": [],
+   "narration": "Sharing the road with cattle, dogs, or donkey carts is a daily reality in Zimbabwe. The Highway Code sets strict rules for handling animals, pets, and animal-drawn vehicles on our roads.",
+   "audio": "lessons/l0702/e475ece66fa7.mp3",
+   "duration": 11.06
+  },
+  {
+   "type": "scenario",
+   "preset": "animals",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Keep livestock under control",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Do not let animals stray",
+     "tone": "bad"
+    }
+   ],
+   "covers": [
+    "r7",
+    "r17"
+   ],
+   "narration": "You will often find cattle crossing highways near farming areas. The Highway Code says herded animals should be kept under control at all times. Also, animals must not be allowed to stray on any road.",
+   "audio": "lessons/l0702/3e799bf1e7ba.mp3",
+   "duration": 10.73
+  },
+  {
+   "type": "points",
+   "heading": "Leading and Herding",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Always fly red warning flags"
+    },
+    {
+     "icon": "child",
+     "text": "Adults should lead animals"
+    },
+    {
+     "icon": "night",
+     "text": "Safer not to move after dark"
+    }
+   ],
+   "covers": [
+    "r8",
+    "r10",
+    "r11"
+   ],
+   "narration": "When leading and herding animals, the code says you must always fly the red warning flags. It is advisable for adults to lead and herd animals, and it is safer not to move animals after dark.",
+   "audio": "lessons/l0702/caca2153d5b0.mp3",
+   "duration": 11.09
+  },
+  {
+   "type": "question",
+   "question": "If you absolutely must move animals after dark, what does the Highway Code require you to do?",
+   "options": [
+    "Carry a bright lantern",
+    "Wear reflective clothing",
+    "Walk on the right side"
+   ],
+   "answer_index": 1,
+   "covers": [
+    "r9"
+   ],
+   "narration": "What happens if a trip takes longer than expected and you are moving cattle at night? Think about what the code requires you to wear.",
+   "reveal_narration": "The correct answer is to wear reflective clothing. The code explicitly states that if you move animals after dark, you must wear reflective clothing.",
+   "audio": "lessons/l0702/0aeefd7ce332.mp3",
+   "duration": 6.72,
+   "reveal_audio": "lessons/l0702/cbef91220f9a.mp3",
+   "reveal_duration": 7.99
+  },
+  {
+   "type": "dodont",
+   "heading": "Pets and Grazing",
+   "do": [
+    "Keep dogs on a leash"
+   ],
+   "dont": [
+    "Let dogs out alone",
+    "Let animals graze on wide tarred roads"
+   ],
+   "covers": [
+    "r12",
+    "r13",
+    "r16"
+   ],
+   "narration": "In residential areas, do not let dogs out onto the road on their own. Keep all dogs on a leash while walking them on the road. Furthermore, animals must not be permitted to graze on any road with a bituminous surface of 6 metres or more in width.",
+   "audio": "lessons/l0702/e11dfa605fe7.mp3",
+   "duration": 12.96
+  },
+  {
+   "type": "exam",
+   "question_id": "q368",
+   "covers": [
+    "r18"
+   ],
+   "narration": "The VID examiner will test you on rules for animal-drawn vehicles, like scotch carts. For this question, the correct answer is that animal-drawn vehicles must always have reins and a leader. The code makes this a strict requirement.",
+   "audio": "lessons/l0702/d1765a68e72d.mp3",
+   "duration": 12.65
+  },
+  {
+   "type": "rule",
+   "quote": "Animal-drawn vehicles should not obstruct other traffic and should keep left unless when turning right.",
+   "section": "5. Specific rules about animals",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "narration": "When driving an animal-drawn vehicle, the code states you should not obstruct other traffic. You should keep to the left side of the road, unless you are turning right.",
+   "audio": "lessons/l0702/373718254857.mp3",
+   "duration": 7.44
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "White front reflectors",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Red rear reflectors",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Drivers must wear reflectors",
+     "tone": "good"
+    }
+   ],
+   "covers": [
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "narration": "Animal-drawn vehicles should have two white retro-reflectors on the front, and red retro-reflectors on the rear. The code also requires that drivers of these vehicles should always wear reflectors.",
+   "audio": "lessons/l0702/7f8dafff110c.mp3",
+   "duration": 10.27
+  },
+  {
+   "type": "compare",
+   "heading": "Transporting Animals vs Cycle Tracks",
+   "wrong": {
+    "title": "Cycle Tracks",
+    "text": "Animal-drawn vehicles MUST NOT be driven on cycle tracks."
+   },
+   "right": {
+    "title": "Restraining Animals",
+    "text": "Adequately restrain transported animals so they do not distract or injure you."
+   },
+   "covers": [
+    "r14",
+    "r15"
+   ],
+   "narration": "When transporting goats or chickens, make sure they are adequately restrained so they do not distract or injure you, themselves, or other road-users. Also, remember that animal-drawn vehicles must not be driven on cycle tracks.",
+   "audio": "lessons/l0702/25994c273065.mp3",
+   "duration": 12.84
+  },
+  {
+   "type": "rule",
+   "quote": "Animal-drawn vehicles MUST NOT be left unattended.",
+   "section": "5. Specific rules about animals",
+   "covers": [
+    "r19"
+   ],
+   "narration": "Never leave a scotch cart by the roadside while you step away. The Highway Code strictly states that animal-drawn vehicles must not be left unattended.",
+   "audio": "lessons/l0702/f9b84da7cbae.mp3",
+   "duration": 8.11
+  },
+  {
+   "type": "question",
+   "question": "According to the Highway Code, what must animal riders and the ridden animals wear?",
+   "options": [
+    "Protective helmets",
+    "Red warning flags",
+    "Reflectors"
+   ],
+   "answer_index": 2,
+   "covers": [
+    "r6"
+   ],
+   "narration": "Imagine you are riding a horse or a donkey. What does the Highway Code require both of you to wear?",
+   "reveal_narration": "The correct answer is reflectors. The code explicitly states that animal riders and the ridden animals should always wear reflectors.",
+   "audio": "lessons/l0702/76f86a25d5bf.mp3",
+   "duration": 6.36,
+   "reveal_audio": "lessons/l0702/18668937ecb8.mp3",
+   "reveal_duration": 7.46
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Animal carts should keep left and use reflectors",
+    "Carts MUST always have reins and a leader",
+    "Keep herded animals controlled and fly red flags",
+    "Never let animals stray or graze on wide tar",
+    "Adequately restrain transported animals"
+   ],
+   "covers": [
+    "r2",
+    "r3",
+    "r4",
+    "r7",
+    "r10",
+    "r14",
+    "r16",
+    "r18"
+   ],
+   "narration": "To sum up, animal-drawn vehicles should keep left and have reflectors, but they MUST always have reins and a leader. Keep herded animals under control, fly red warning flags, and ensure all transported animals are properly restrained.",
+   "audio": "lessons/l0702/dbce4b0da278.mp3",
+   "duration": 13.9
+  }
+ ],
+ "checks": [
+  {
+   "question": "What kind of reflectors must an animal-drawn vehicle have on the front?",
+   "options": [
+    "Two red retro-reflectors",
+    "Two white retro-reflectors",
+    "One yellow retro-reflector"
+   ],
+   "answer_index": 1,
+   "why": "The code explicitly states animal-drawn vehicles should have two white retro-reflectors on the front and red retro-reflectors on the rear.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "question": "What must you fly when leading and herding animals?",
+   "options": [
+    "Red warning flags",
+    "Green warning flags",
+    "White reflective flags"
+   ],
+   "answer_index": 0,
+   "why": "The code says when leading and herding animals, always fly the red warning flags.",
+   "section": "5. Specific rules about animals"
+  },
+  {
+   "question": "Are animals permitted to graze on a 6-metre wide tarred road?",
+   "options": [
+    "Yes, if an adult is watching them",
+    "Yes, but only during daylight hours",
+    "No, they MUST NOT be permitted to graze there"
+   ],
+   "answer_index": 2,
+   "why": "Animals MUST NOT be permitted to graze on any road with a bituminous surface of 6 metres or more in width.",
+   "section": "5. Specific rules about animals"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Where should animal-drawn vehicles position themselves on the road?",
+   "back": "They should keep left unless when turning right."
+  },
+  {
+   "front": "What must drivers of animal-drawn vehicles always wear?",
+   "back": "They should always wear reflectors."
+  },
+  {
+   "front": "What warning device must you use when leading and herding animals?",
+   "back": "Always fly red warning flags."
+  },
+  {
+   "front": "What is required if you must move animals after dark?",
+   "back": "You must wear reflective clothing."
+  },
+  {
+   "front": "What two things must animal-drawn vehicles always have?",
+   "back": "Reins and a leader."
+  },
+  {
+   "front": "Are animal-drawn vehicles allowed on cycle tracks?",
+   "back": "No, they MUST NOT be driven on cycle tracks."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

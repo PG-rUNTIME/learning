@@ -1,0 +1,356 @@
+{
+ "id": "l1002",
+ "module_id": "m10",
+ "title": "Breakdowns and collisions",
+ "summary": "You will know how to secure a breakdown, pass an incident safely, and fulfil your legal duties if involved in a collision.",
+ "sections": [
+  "14. Breakdowns and collisions"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "If you experience a breakdown, you must move your vehicle off the road if it is possible to do so.",
+   "anchor": "If you have a breakdown, get your vehicle off the road, if possible.",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r2",
+   "rule": "Warn other traffic of a breakdown by using your hazard warning lights and breakdown warning triangles.",
+   "anchor": "Use your hazard warning lights and breakdown warning triangles to warn other traffic.",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r3",
+   "rule": "Do not get distracted or slow down without necessity when you pass the scene of an incident or collision.",
+   "anchor": "When passing the scene of an incident or collision, do not be distracted or slow down unnecessarily.",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r4",
+   "rule": "If you are involved in a collision, you are legally obliged to stop your vehicle immediately.",
+   "anchor": "involved in a collision. Should this happen, you are obliged to: (i) stop immediately;",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r5",
+   "rule": "After a collision, you must check whether anyone involved has been killed or injured.",
+   "anchor": "see whether anyone involved in the collision has been killed or injured;",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r6",
+   "rule": "If anyone has been injured in a collision, you are required to give them all the help you can.",
+   "anchor": "if anyone has been injured, give all the help you can;",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r7",
+   "rule": "If someone is killed in a collision, you must take reasonable steps to guard the corpse.",
+   "anchor": "if anyone has been killed, take reasonable steps to guard the corpse;",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r8",
+   "rule": "You must provide your name, address, and the vehicle owner's details to anyone with reasonable grounds to require it.",
+   "anchor": "give your name and address and those of the owner of the vehicle you are driving",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "id": "r9",
+   "rule": "If you do not exchange details at the scene, you must report the accident to the police as soon as practicable and within 24 hours.",
+   "anchor": "MUST report the accident at a Police Station or to a police officer as soon as reasonably practicable",
+   "section": "14. Breakdowns and collisions"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Breakdowns and Collisions",
+   "subheading": "Handling unexpected emergencies on the road.",
+   "narration": "Imagine driving your kombi down the Harare-Bulawayo highway when suddenly a tyre blows out. What you do in the next few minutes matters legally and for your safety.",
+   "covers": [],
+   "audio": "lessons/l1002/895e4877bad5.mp3",
+   "duration": 9.41
+  },
+  {
+   "type": "scenario",
+   "preset": "breakdown",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Move off the road",
+     "tone": "good"
+    },
+    {
+     "at": 0.6,
+     "text": "Place warning triangles",
+     "tone": "info"
+    }
+   ],
+   "narration": "If you have a breakdown, your first step is to get your vehicle off the road, if possible. Then, warn other traffic by using your hazard warning lights and breakdown warning triangles.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l1002/c39958496ca8.mp3",
+   "duration": 8.98
+  },
+  {
+   "type": "exam",
+   "question_id": "q067",
+   "narration": "The VID test often asks about securing a broken down vehicle. Relying only on hazard lights is not enough; the code requires you to use breakdown warning triangles to properly warn approaching traffic.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1002/15a1c013490a.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "question",
+   "question": "When driving past a collision scene, what must you avoid doing?",
+   "options": [
+    "Keeping a steady speed",
+    "Looking at the road ahead",
+    "Slowing down unnecessarily"
+   ],
+   "answer_index": 2,
+   "narration": "You are driving past an accident where a truck has left the road, and a crowd is gathering. How does the highway code expect you to behave as you pass the scene?",
+   "reveal_narration": "You must avoid slowing down unnecessarily. The code states that when passing the scene of an incident or collision, you must not be distracted or slow down without necessity.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1002/27997964ccd9.mp3",
+   "duration": 7.97,
+   "reveal_audio": "lessons/l1002/4cad1d80aa47.mp3",
+   "reveal_duration": 9.38
+  },
+  {
+   "type": "rule",
+   "quote": "Should this happen, you are obliged to:\n\n(i) stop immediately;",
+   "section": "14. Breakdowns and collisions",
+   "narration": "If you have the misfortune of being involved in a collision, the code dictates that you are obliged to stop immediately.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1002/74df6d973eda.mp3",
+   "duration": 5.98
+  },
+  {
+   "type": "steps",
+   "heading": "Duties at a Crash Scene",
+   "steps": [
+    "Stop immediately",
+    "See if anyone is killed or injured",
+    "Give all the help you can to the injured",
+    "Guard the corpse if someone is killed"
+   ],
+   "narration": "Once you stop, quickly see whether anyone involved has been killed or injured. If anyone has been injured, you must give all the help you can. If someone is killed, you are required to take reasonable steps to guard the corpse.",
+   "covers": [
+    "r4",
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1002/c22642c01f2a.mp3",
+   "duration": 12.72
+  },
+  {
+   "type": "exam",
+   "question_id": "q144",
+   "narration": "A test question asks what you are expected to do if you are the first at a scene. Note that the obligations to give help and report to the police apply if you are involved in a collision. If you are only passing the scene, the rule is to not be distracted or slow down unnecessarily.",
+   "covers": [
+    "r3",
+    "r6",
+    "r9"
+   ],
+   "audio": "lessons/l1002/9903e05a7f2b.mp3",
+   "duration": 14.59
+  },
+  {
+   "type": "points",
+   "heading": "Exchanging Details",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Give your name"
+    },
+    {
+     "icon": "road",
+     "text": "Give your address"
+    },
+    {
+     "icon": "car",
+     "text": "Give vehicle owner's details"
+    }
+   ],
+   "narration": "At the scene, anyone with reasonable grounds can ask for your information. You must give your name and address, as well as those of the owner of the vehicle you are driving.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1002/bdb9653de037.mp3",
+   "duration": 9.22
+  },
+  {
+   "type": "number",
+   "value": "twenty-four",
+   "unit": "hours",
+   "caption": "Maximum time to report to police",
+   "narration": "Sometimes you cannot give these particulars at the scene, perhaps because you are taken to hospital. The code says you MUST report the accident at a Police Station or to a police officer as soon as reasonably practicable, and in any case within twenty-four hours.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1002/3692bcb91150.mp3",
+   "duration": 14.28
+  },
+  {
+   "type": "question",
+   "question": "If you do not exchange details at an accident scene, what is required?",
+   "options": [
+    "Report it to the police",
+    "Post about it online",
+    "Return the next day"
+   ],
+   "answer_index": 0,
+   "narration": "Imagine the other driver was aggressive and you felt unsafe exchanging your address. What is your legal responsibility now?",
+   "reveal_narration": "You must report it to the police. If for any reason you do not give these particulars to the person requiring them, you must report the accident to a police officer within twenty-four hours.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1002/dfab6f87e3fa.mp3",
+   "duration": 6.82,
+   "reveal_audio": "lessons/l1002/43274d03a2a6.mp3",
+   "reveal_duration": 11.11
+  },
+  {
+   "type": "scenario",
+   "preset": "police_control",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Follow police directions",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Do not get distracted",
+     "tone": "good"
+    }
+   ],
+   "narration": "When approaching a crash site where a police officer is directing traffic, stay focused. Keep your eyes on the officer's hand signals rather than staring at the incident, so you do not get distracted.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1002/c46d50c4b370.mp3",
+   "duration": 10.13
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Move breakdowns off the road if possible",
+    "Use hazard lights and warning triangles",
+    "Stop immediately if involved in a crash",
+    "Give all help to the injured",
+    "Take steps to guard a corpse",
+    "Report to police within twenty-four hours"
+   ],
+   "narration": "Clear breakdowns from the road if possible, and place your triangles. If you are involved in a collision, stop immediately, assist the injured, and exchange your details. Always report to the police within twenty-four hours if you do not exchange particulars.",
+   "covers": [
+    "r1",
+    "r2",
+    "r4",
+    "r6",
+    "r7",
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l1002/c001aba8d01c.mp3",
+   "duration": 14.64
+  }
+ ],
+ "checks": [
+  {
+   "question": "If your vehicle breaks down, what two things must you use to warn traffic?",
+   "options": [
+    "A white flag and your horn",
+    "Hazard warning lights and breakdown warning triangles",
+    "Headlights on high beam and a reflective jacket"
+   ],
+   "answer_index": 1,
+   "why": "The code explicitly states you must use your hazard warning lights and breakdown warning triangles to warn other traffic.",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "question": "What should you avoid doing when passing the scene of an incident?",
+   "options": [
+    "Keeping a safe following distance",
+    "Getting distracted or slowing down unnecessarily",
+    "Following police hand signals"
+   ],
+   "answer_index": 1,
+   "why": "When passing the scene of an incident, you must not be distracted or slow down unnecessarily, as this can cause secondary accidents.",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "question": "If someone is killed in a collision you are involved in, what must you do?",
+   "options": [
+    "Take reasonable steps to guard the corpse",
+    "Move the body off the road",
+    "Cover the body with a warning triangle"
+   ],
+   "answer_index": 0,
+   "why": "The code requires you to take reasonable steps to guard the corpse if anyone has been killed in the collision.",
+   "section": "14. Breakdowns and collisions"
+  },
+  {
+   "question": "Whose details must you provide to a person with reasonable grounds after a collision?",
+   "options": [
+    "Your driving licence number and insurance agent's name",
+    "Your name and address and those of the vehicle owner",
+    "Only your phone number"
+   ],
+   "answer_index": 1,
+   "why": "You must give your name and address and those of the owner of the vehicle you are driving.",
+   "section": "14. Breakdowns and collisions"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is your first step if you experience a breakdown?",
+   "back": "Get your vehicle off the road, if possible."
+  },
+  {
+   "front": "What warning devices must you use for a broken down vehicle?",
+   "back": "Hazard warning lights and breakdown warning triangles."
+  },
+  {
+   "front": "What is the absolute first thing you must do if involved in a collision?",
+   "back": "Stop immediately."
+  },
+  {
+   "front": "What is your duty if someone is injured in a collision you are involved in?",
+   "back": "Give them all the help you can."
+  },
+  {
+   "front": "What is your duty if someone is killed in a collision you are involved in?",
+   "back": "Take reasonable steps to guard the corpse."
+  },
+  {
+   "front": "If you are driving someone else's car and crash, whose details must you give?",
+   "back": "Your name and address, and those of the owner of the vehicle."
+  },
+  {
+   "front": "What is the maximum time allowed to report an accident to the police?",
+   "back": "Within twenty-four hours."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

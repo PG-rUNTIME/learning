@@ -1,0 +1,386 @@
+{
+ "id": "l1101",
+ "module_id": "m11",
+ "title": "Road works",
+ "summary": "You will know how to safely navigate road works by obeying temporary signs, merging smoothly, and anticipating hazards without getting distracted.",
+ "sections": [
+  "16. Road works"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Be attentive and look for additional signs with specific instructions when a Road Works Ahead sign is displayed.",
+   "anchor": "When the \"Road Works Ahead\" sign is displayed, you will need to be more attentive",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r2",
+   "rule": "Observe all road signs as they ensure your safety and the safety of the road workers.",
+   "anchor": "Observe all signs, as they are there for your safety",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r3",
+   "rule": "You must never exceed any temporary maximum speed limit.",
+   "anchor": "You MUST NOT exceed any temporary maximum speed limit.",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r4",
+   "rule": "Use mirrors and get into the correct lane early, as directed by signs.",
+   "anchor": "Use your mirrors and get into the correct lane for your vehicle in good time",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r5",
+   "rule": "Be extra careful around cyclists and motorcyclists because they might skid on grit, mud, or debris.",
+   "anchor": "Take extra care when driving near cyclists and motorcyclists, as they could skid",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r6",
+   "rule": "You must merge in turn if lanes are restricted because of road works.",
+   "anchor": "Where lanes are restricted due to road works, merge in turn.",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r7",
+   "rule": "You must not drive through any area marked off by traffic cones.",
+   "anchor": "Do not drive through an area marked off by traffic cones.",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r8",
+   "rule": "Watch for traffic entering or leaving the works area without becoming distracted by it.",
+   "anchor": "Watch out for traffic entering or leaving the works area, but do not be distracted",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r9",
+   "rule": "Focus your attention entirely on the road ahead instead of the road works.",
+   "anchor": "Concentrate on the road ahead, not the road works.",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r10",
+   "rule": "Expect the road ahead to be obstructed by works or by slow-moving or stationary traffic.",
+   "anchor": "the road ahead may be obstructed by the works or by slow-moving or stationary traffic.",
+   "section": "16. Road works"
+  },
+  {
+   "id": "r11",
+   "rule": "Maintain a safe following distance as there may be queues of traffic ahead.",
+   "anchor": "Keep a safe distance – there could be queues in front.",
+   "section": "16. Road works"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Road Works",
+   "subheading": "Imagine hitting deep mud left by construction trucks at high speed.",
+   "narration": "Imagine hitting a patch of deep mud left by construction trucks on the highway. Today we look at exactly how the Highway Code wants you to handle road works.",
+   "covers": [],
+   "audio": "lessons/l1101/721481cde934.mp3",
+   "duration": 8.47
+  },
+  {
+   "type": "scenario",
+   "preset": "road_works",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Look for additional signs",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Expect slow or stationary traffic",
+     "tone": "bad"
+    }
+   ],
+   "narration": "Seeing a Road Works Ahead sign means the normal road layout is changing. You must be extra attentive and look for specific instruction signs. These signs protect you and the road maintenance crews. Expect the road to be obstructed by machinery or slow traffic.",
+   "covers": [
+    "r1",
+    "r2",
+    "r10"
+   ],
+   "audio": "lessons/l1101/d8a41a58d526.mp3",
+   "duration": 14.04
+  },
+  {
+   "type": "dodont",
+   "heading": "Focus On The Road",
+   "do": [
+    "Concentrate entirely on the road ahead",
+    "Expect the road to be obstructed"
+   ],
+   "dont": [
+    "Get distracted by construction activity",
+    "Drive through traffic cone areas"
+   ],
+   "narration": "It is tempting to watch the heavy machinery digging up the tarmac. Do not let this distract you. Focus entirely on the road ahead. You must never drive through an area marked off by traffic cones to beat a queue.",
+   "covers": [
+    "r7",
+    "r9"
+   ],
+   "audio": "lessons/l1101/4fdbf429a232.mp3",
+   "duration": 12.05
+  },
+  {
+   "type": "rule",
+   "quote": "You MUST NOT exceed any temporary maximum speed limit.",
+   "section": "16. Road works",
+   "narration": "Highway crews put up temporary speed limits because the normal speed is now deadly. Flying stones or deep trenches leave no room for error. You must obey these temporary limits without exception.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1101/7515c56fd733.mp3",
+   "duration": 11.28
+  },
+  {
+   "type": "scenario",
+   "preset": "lane_change",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Check mirrors early",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Merge in turn",
+     "tone": "good"
+    }
+   ],
+   "narration": "Road repairs often force multiple lanes to squeeze into one. Use your mirrors and move into the correct lane early, exactly as the signs direct. Where lanes are restricted due to road works, always merge in turn.",
+   "covers": [
+    "r4",
+    "r6"
+   ],
+   "audio": "lessons/l1101/92842e23b6ac.mp3",
+   "duration": 10.82
+  },
+  {
+   "type": "question",
+   "question": "Why must you take extra care when driving near cyclists and motorcyclists at road works?",
+   "options": [
+    "They are not permitted to use road works lanes.",
+    "They could skid on grit, mud or debris.",
+    "They generally ignore temporary speed limits."
+   ],
+   "answer_index": 1,
+   "narration": "You are passing a cyclist near some road repairs. Why must you be extra cautious around two-wheeled vehicles in this zone?",
+   "reveal_narration": "The code warns that cyclists and motorcyclists could easily skid on grit, mud, or debris left on the road. Give them plenty of space in case they suddenly slip or fall.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1101/f0feaa1c19a5.mp3",
+   "duration": 6.48,
+   "reveal_audio": "lessons/l1101/7ed53ec69f00.mp3",
+   "reveal_duration": 9.34
+  },
+  {
+   "type": "points",
+   "heading": "Handling Works Vehicles",
+   "items": [
+    {
+     "icon": "truck",
+     "text": "Watch for traffic entering the works area"
+    },
+    {
+     "icon": "eye",
+     "text": "Do not let works vehicles distract you"
+    }
+   ],
+   "narration": "Construction sites are busy. Trucks carrying gravel or tar will be pulling in and out of the traffic flow. Keep a sharp eye out for works traffic entering or leaving, but do not become distracted by it.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1101/f02d500ebf34.mp3",
+   "duration": 10.73
+  },
+  {
+   "type": "scenario",
+   "preset": "following_distance",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Keep a safe distance",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Beware of hidden queues ahead",
+     "tone": "info"
+    }
+   ],
+   "narration": "Traffic often backs up suddenly near construction zones, like the major upgrades on the Beitbridge road. Keep a safe following distance. There could be hidden queues of stationary vehicles just around the corner.",
+   "covers": [
+    "r11"
+   ],
+   "audio": "lessons/l1101/b7fef6a9172c.mp3",
+   "duration": 10.49
+  },
+  {
+   "type": "exam",
+   "question_id": "q200",
+   "narration": "The VID test asks you to identify warning signs like this one. When the Road Works Ahead sign is displayed, you need to be more attentive. The code requires you to look for additional signs with specific instructions. The correct answer is 'Road works ahead'.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1101/b4b826f01f7c.mp3",
+   "duration": 13.92
+  },
+  {
+   "type": "compare",
+   "heading": "Where To Look",
+   "wrong": {
+    "title": "Staring at road workers",
+    "text": "Watching the road works can cause you to miss sudden stops."
+   },
+   "right": {
+    "title": "Watching the road ahead",
+    "text": "Concentrating on the road helps you spot stationary vehicles early."
+   },
+   "narration": "Always expect the road ahead to be obstructed. If you stare at the workers laying tarmac, you might rear-end a kombi braking in front of you. Concentrate on the road ahead, not the road works.",
+   "covers": [
+    "r9",
+    "r10"
+   ],
+   "audio": "lessons/l1101/7f7de0d3757f.mp3",
+   "duration": 9.77
+  },
+  {
+   "type": "question",
+   "question": "Temporary road signs at construction sites are put in place primarily to protect:",
+   "options": [
+    "Only the road workers on site.",
+    "Your safety and the safety of road workers.",
+    "Only the road maintenance equipment."
+   ],
+   "answer_index": 1,
+   "narration": "Temporary signs might feel like a delay to your journey. But whose safety actually depends on you following them perfectly?",
+   "reveal_narration": "The Highway Code states you must observe all signs because they are there for your safety, and for the safety of the road workers. Both parties rely on your obedience.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1101/9cdee30a765c.mp3",
+   "duration": 7.06,
+   "reveal_audio": "lessons/l1101/7b7d0f3496df.mp3",
+   "reveal_duration": 8.62
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Be extra attentive when approaching road works",
+    "Never exceed temporary maximum speed limits",
+    "Get into the correct lane in good time",
+    "Merge in turn if lanes are restricted",
+    "Do not drive through traffic cone areas"
+   ],
+   "narration": "Passing through road works safely is all about focus. Watch for extra signs, strictly obey temporary speed limits, merge in turn, and give cyclists extra room to avoid grit.",
+   "covers": [
+    "r1",
+    "r3",
+    "r4",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1101/25d602b5f7fc.mp3",
+   "duration": 10.34
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the rule regarding temporary maximum speed limits at road works?",
+   "options": [
+    "You can exceed them if there are no workers visible.",
+    "You MUST NOT exceed them under any circumstances.",
+    "They are only suggestions for bad weather."
+   ],
+   "answer_index": 1,
+   "why": "The Highway Code explicitly states you MUST NOT exceed any temporary maximum speed limit.",
+   "section": "16. Road works"
+  },
+  {
+   "question": "How should you proceed if lanes are restricted due to road works?",
+   "options": [
+    "Merge in turn with other traffic.",
+    "Speed up to get ahead of the queue.",
+    "Drive through the traffic cones to make a new lane."
+   ],
+   "answer_index": 0,
+   "why": "Where lanes are restricted due to road works, you must merge in turn and never drive through areas marked off by traffic cones.",
+   "section": "16. Road works"
+  },
+  {
+   "question": "Where should your attention be focused when passing through road works?",
+   "options": [
+    "On the heavy construction equipment.",
+    "On the traffic entering or leaving the works area only.",
+    "On the road ahead, not the road works."
+   ],
+   "answer_index": 2,
+   "why": "You must watch for traffic entering or leaving, but do not be distracted by it. Concentrate fully on the road ahead.",
+   "section": "16. Road works"
+  },
+  {
+   "question": "Why should you keep a safe following distance near road works?",
+   "options": [
+    "Because there could be queues of traffic in front.",
+    "To allow works vehicles to park between lanes.",
+    "So that cyclists can overtake you safely."
+   ],
+   "answer_index": 0,
+   "why": "You must bear in mind that the road ahead may be obstructed by slow or stationary traffic, meaning there could be queues in front.",
+   "section": "16. Road works"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does a \"Road Works Ahead\" sign require you to do?",
+   "back": "Be more attentive and look for additional signs providing specific instructions."
+  },
+  {
+   "front": "Who do the signs at road works protect?",
+   "back": "Your safety and the safety of the road workers."
+  },
+  {
+   "front": "Can you exceed a temporary maximum speed limit?",
+   "back": "No, you MUST NOT exceed it."
+  },
+  {
+   "front": "Why is extra care needed for cyclists at road works?",
+   "back": "They could skid on grit, mud or other debris."
+  },
+  {
+   "front": "What must you do if lanes are restricted by road works?",
+   "back": "Merge in turn."
+  },
+  {
+   "front": "Is it acceptable to drive through traffic cones?",
+   "back": "No, do not drive through an area marked off by traffic cones."
+  },
+  {
+   "front": "Where should you focus your eyes when driving through road works?",
+   "back": "Concentrate on the road ahead, not the road works."
+  },
+  {
+   "front": "Why keep a safe distance when approaching road works?",
+   "back": "The road may be obstructed and there could be queues of traffic in front."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

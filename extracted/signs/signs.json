@@ -1,0 +1,994 @@
+[
+ {
+  "id": "w308-children-sign",
+  "code": "W308",
+  "name": "Children sign",
+  "page": 5,
+  "image": "signs/w308-children-sign.png",
+  "kind": "warning"
+ },
+ {
+  "id": "r103-keep-left-sign",
+  "code": "R103",
+  "name": "Keep left sign",
+  "page": 6,
+  "image": "signs/r103-keep-left-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "w101-crossroad-sign",
+  "code": "W101",
+  "name": "Crossroad sign",
+  "page": 6,
+  "image": "signs/w101-crossroad-sign.png",
+  "kind": "warning"
+ },
+ {
+  "id": "r214-overtaking-prohibited-sign",
+  "code": "R214",
+  "name": "Overtaking prohibited sign",
+  "page": 9,
+  "image": "signs/r214-overtaking-prohibited-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r215-overtaking-by-goods-vehicle-prohibited-sign",
+  "code": "R215",
+  "name": "Overtaking by goods vehicle prohibited sign",
+  "page": 10,
+  "image": "signs/r215-overtaking-by-goods-vehicle-prohibited-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r201-speed-limit-sign",
+  "code": "R201",
+  "name": "Speed limit sign",
+  "page": 11,
+  "image": "signs/r201-speed-limit-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r-600-de-restriction-sign",
+  "code": "(R)600",
+  "name": "De-restriction sign",
+  "page": 11,
+  "image": "signs/r-600-de-restriction-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r-600-de-restriction-sign-2",
+  "code": "(R)600",
+  "name": "De-restriction sign",
+  "page": 11,
+  "image": "signs/r-600-de-restriction-sign-2.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r-600-de-restriction-sign-3",
+  "code": "(R)600",
+  "name": "De-restriction sign",
+  "page": 11,
+  "image": "signs/r-600-de-restriction-sign-3.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r-600-de-restriction-sign-4",
+  "code": "(R)600",
+  "name": "De-restriction sign",
+  "page": 11,
+  "image": "signs/r-600-de-restriction-sign-4.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r-600-de-restriction-sign-5",
+  "code": "(R)600",
+  "name": "De-restriction sign",
+  "page": 11,
+  "image": "signs/r-600-de-restriction-sign-5.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r111-pedal-cycles-only-sign",
+  "code": "R111",
+  "name": "Pedal cycles only sign",
+  "page": 14,
+  "image": "signs/r111-pedal-cycles-only-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r112-pedal-cycles-and-pedestrians-only-sign",
+  "code": "R112",
+  "name": "Pedal cycles and pedestrians only sign",
+  "page": 15,
+  "image": "signs/r112-pedal-cycles-and-pedestrians-only-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r113-pedal-cycles-and-pedestrians-only-sign",
+  "code": "R113",
+  "name": "Pedal cycles and pedestrians only sign",
+  "page": 15,
+  "image": "signs/r113-pedal-cycles-and-pedestrians-only-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r114-pedal-cycles-and-pedestrians-only-sign",
+  "code": "R114",
+  "name": "Pedal cycles and pedestrians only sign",
+  "page": 15,
+  "image": "signs/r114-pedal-cycles-and-pedestrians-only-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r115-pedal-cycles-and-pedestrians-only-sign",
+  "code": "R115",
+  "name": "Pedal cycles and pedestrians only sign",
+  "page": 15,
+  "image": "signs/r115-pedal-cycles-and-pedestrians-only-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "w318-railway-crossing-sign",
+  "code": "W318",
+  "name": "Railway crossing sign",
+  "page": 21,
+  "image": "signs/w318-railway-crossing-sign.png",
+  "kind": "warning"
+ },
+ {
+  "id": "r121-command-signs",
+  "code": "R121",
+  "name": "Command signs",
+  "page": 22,
+  "image": "signs/r121-command-signs.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r227-prohibition-signs",
+  "code": "R227",
+  "name": "Prohibition signs",
+  "page": 22,
+  "image": "signs/r227-prohibition-signs.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r301-reservation-signs",
+  "code": "R301",
+  "name": "Reservation signs",
+  "page": 22,
+  "image": "signs/r301-reservation-signs.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r-560-exclusive-secondary-signs",
+  "code": "(R)560",
+  "name": "Exclusive secondary signs",
+  "page": 22,
+  "image": "signs/r-560-exclusive-secondary-signs.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "time",
+  "code": "",
+  "name": "Time",
+  "page": 22,
+  "image": "signs/time.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "daytime",
+  "code": "",
+  "name": "Daytime",
+  "page": 22,
+  "image": "signs/daytime.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "nighttime",
+  "code": "",
+  "name": "Nighttime",
+  "page": 22,
+  "image": "signs/nighttime.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "direction",
+  "code": "",
+  "name": "Direction",
+  "page": 22,
+  "image": "signs/direction.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "pay-and-display",
+  "code": "",
+  "name": "Pay and display",
+  "page": 22,
+  "image": "signs/pay-and-display.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "gross-vehicle-mass-or-gross-combination-mass",
+  "code": "",
+  "name": "Gross vehicle mass or gross combination mass",
+  "page": 22,
+  "image": "signs/gross-vehicle-mass-or-gross-combination-mass.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "engine-size",
+  "code": "",
+  "name": "Engine size",
+  "page": 22,
+  "image": "signs/engine-size.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "local-access",
+  "code": "",
+  "name": "Local access",
+  "page": 23,
+  "image": "signs/local-access.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "distance",
+  "code": "",
+  "name": "Distance",
+  "page": 23,
+  "image": "signs/distance.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "number-of-vehicles",
+  "code": "",
+  "name": "Number of vehicles",
+  "page": 23,
+  "image": "signs/number-of-vehicles.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "bus-a-motor-vehicle-designed-or-adapted-to-carry-more-than-1",
+  "code": "",
+  "name": "BUS",
+  "page": 23,
+  "image": "signs/bus-a-motor-vehicle-designed-or-adapted-to-carry-more-than-1.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "pedal-cycle",
+  "code": "",
+  "name": "Pedal cycle",
+  "page": 23,
+  "image": "signs/pedal-cycle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "motor-cycle",
+  "code": "",
+  "name": "Motor cycle",
+  "page": 23,
+  "image": "signs/motor-cycle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "motor-car-a-motor-vehicle-designed-or-adapted-to-carry-up-to",
+  "code": "",
+  "name": "Motor car",
+  "page": 23,
+  "image": "signs/motor-car-a-motor-vehicle-designed-or-adapted-to-carry-up-to.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "taxi-motor-car-taxi-maximum-9-persons-operate-for-reward",
+  "code": "",
+  "name": "Taxi",
+  "page": 23,
+  "image": "signs/taxi-motor-car-taxi-maximum-9-persons-operate-for-reward.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "minibus-a-motor-vehicle-designed-or-adapted-to-carry-more-th",
+  "code": "",
+  "name": "Minibus",
+  "page": 23,
+  "image": "signs/minibus-a-motor-vehicle-designed-or-adapted-to-carry-more-th.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "midi-bus-a-bus-designed-or-adapted-to-carry-up-to-35-persons",
+  "code": "",
+  "name": "Midi bus",
+  "page": 23,
+  "image": "signs/midi-bus-a-bus-designed-or-adapted-to-carry-up-to-35-persons.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "delivery-vehicle-a-goods-vehicle-in-the-process-of-loading-o",
+  "code": "",
+  "name": "Delivery vehicle",
+  "page": 23,
+  "image": "signs/delivery-vehicle-a-goods-vehicle-in-the-process-of-loading-o.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "a-goods-vehicle-is-a-motor-vehicle-designed-or-adapted-to-ca",
+  "code": "",
+  "name": "A goods vehicle is a motor vehicle designed or adapted to carry goods. goods is any movable property",
+  "page": 23,
+  "image": "signs/a-goods-vehicle-is-a-motor-vehicle-designed-or-adapted-to-ca.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "goods-vehicle-with-a-mass-limit",
+  "code": "",
+  "name": "Goods vehicle with a mass limit",
+  "page": 23,
+  "image": "signs/goods-vehicle-with-a-mass-limit.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "axle-massload-gross-axle-massload-or-gross-axle-unit-massloa",
+  "code": "",
+  "name": "Axle massload",
+  "page": 23,
+  "image": "signs/axle-massload-gross-axle-massload-or-gross-axle-unit-massloa.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "construction-vehicle",
+  "code": "",
+  "name": "Construction vehicle",
+  "page": 23,
+  "image": "signs/construction-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "dangerous-goods-vehicle",
+  "code": "",
+  "name": "Dangerous goods vehicle",
+  "page": 23,
+  "image": "signs/dangerous-goods-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "abnormal-vehicle-a-vehicle-that-operates-under-a-permit",
+  "code": "",
+  "name": "Abnormal vehicle",
+  "page": 23,
+  "image": "signs/abnormal-vehicle-a-vehicle-that-operates-under-a-permit.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "rickshaws",
+  "code": "",
+  "name": "Rickshaws",
+  "page": 23,
+  "image": "signs/rickshaws.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "tour-bus",
+  "code": "",
+  "name": "Tour bus",
+  "page": 24,
+  "image": "signs/tour-bus.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "high-occupancy-vehicle",
+  "code": "",
+  "name": "High occupancy vehicle",
+  "page": 24,
+  "image": "signs/high-occupancy-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "emergency-vehicle",
+  "code": "",
+  "name": "Emergency vehicle",
+  "page": 24,
+  "image": "signs/emergency-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "police-service",
+  "code": "",
+  "name": "Police service",
+  "page": 24,
+  "image": "signs/police-service.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "vehicle-conveying-disabled-persons",
+  "code": "",
+  "name": "Vehicle conveying disabled persons",
+  "page": 24,
+  "image": "signs/vehicle-conveying-disabled-persons.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "authorised-vehicle",
+  "code": "",
+  "name": "Authorised vehicle",
+  "page": 24,
+  "image": "signs/authorised-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "agricultural-vehicle",
+  "code": "",
+  "name": "Agricultural vehicle",
+  "page": 24,
+  "image": "signs/agricultural-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "animal-drawn-vehicle",
+  "code": "",
+  "name": "Animal-drawn vehicle",
+  "page": 24,
+  "image": "signs/animal-drawn-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "towed-vehicle",
+  "code": "",
+  "name": "Towed vehicle",
+  "page": 24,
+  "image": "signs/towed-vehicle.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "tram-a-tram-operates-on-rails-within-a-public-road",
+  "code": "",
+  "name": "Tram",
+  "page": 24,
+  "image": "signs/tram-a-tram-operates-on-rails-within-a-public-road.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "toll-road",
+  "code": "",
+  "name": "Toll road",
+  "page": 24,
+  "image": "signs/toll-road.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "head-lamp",
+  "code": "",
+  "name": "Head lamp",
+  "page": 24,
+  "image": "signs/head-lamp.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "hawkers",
+  "code": "",
+  "name": "Hawkers",
+  "page": 24,
+  "image": "signs/hawkers.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "height-restriction",
+  "code": "",
+  "name": "Height restriction",
+  "page": 24,
+  "image": "signs/height-restriction.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "length-restriction",
+  "code": "",
+  "name": "Length restriction",
+  "page": 24,
+  "image": "signs/length-restriction.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "width-restriction",
+  "code": "",
+  "name": "Width restriction",
+  "page": 24,
+  "image": "signs/width-restriction.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "noise",
+  "code": "",
+  "name": "Noise",
+  "page": 24,
+  "image": "signs/noise.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "hitch-hiking",
+  "code": "",
+  "name": "Hitch-hiking",
+  "page": 25,
+  "image": "signs/hitch-hiking.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "dual-carriage-way-freeway",
+  "code": "",
+  "name": "Dual carriage way freeway",
+  "page": 25,
+  "image": "signs/dual-carriage-way-freeway.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "single-carriage-freeway",
+  "code": "",
+  "name": "Single carriage freeway",
+  "page": 25,
+  "image": "signs/single-carriage-freeway.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "residential-area",
+  "code": "",
+  "name": "Residential area",
+  "page": 25,
+  "image": "signs/residential-area.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "w302-traffic-control-stop-ahead-sign",
+  "code": "W302",
+  "name": "Traffic control \"STOP\" Ahead Sign",
+  "page": 25,
+  "image": "signs/w302-traffic-control-stop-ahead-sign.png",
+  "kind": "warning"
+ },
+ {
+  "id": "w303-traffic-control-yield-ahead-sign",
+  "code": "W303",
+  "name": "Traffic control \"YIELD\" Ahead Sign",
+  "page": 25,
+  "image": "signs/w303-traffic-control-yield-ahead-sign.png",
+  "kind": "warning"
+ },
+ {
+  "id": "w339-general-warning-sign",
+  "code": "W339",
+  "name": "General warning sign",
+  "page": 25,
+  "image": "signs/w339-general-warning-sign.png",
+  "kind": "warning"
+ },
+ {
+  "id": "gl2-entumbane",
+  "code": "GL2",
+  "name": "Entumbane",
+  "page": 25,
+  "image": "signs/gl2-entumbane.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gl1-harare-drive",
+  "code": "GL1",
+  "name": "Harare drive",
+  "page": 25,
+  "image": "signs/gl1-harare-drive.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gl5-botswana-border",
+  "code": "GL5",
+  "name": "Botswana border",
+  "page": 25,
+  "image": "signs/gl5-botswana-border.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gl3-rusape",
+  "code": "GL3",
+  "name": "Rusape",
+  "page": 25,
+  "image": "signs/gl3-rusape.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gl7-figtree",
+  "code": "GL7",
+  "name": "Figtree",
+  "page": 25,
+  "image": "signs/gl7-figtree.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gd1-gd1-urban-1-cross-street-name",
+  "code": "GD1",
+  "name": "GD1 URBAN 1 CROSS STREET NAME",
+  "page": 26,
+  "image": "signs/gd1-gd1-urban-1-cross-street-name.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gd1-gd1-rural",
+  "code": "GD1",
+  "name": "GD1 RURAL",
+  "page": 26,
+  "image": "signs/gd1-gd1-rural.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "gd1-gd1-urban-2-cross-street-names",
+  "code": "GD1",
+  "name": "GD1 URBAN 2 CROSS STREET NAMES",
+  "page": 26,
+  "image": "signs/gd1-gd1-urban-2-cross-street-names.png",
+  "kind": "guidance"
+ },
+ {
+  "id": "r1-stop-sign",
+  "code": "R1",
+  "name": "Stop sign",
+  "page": 26,
+  "image": "signs/r1-stop-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r1-2-stop-yield-sign",
+  "code": "R1.2",
+  "name": "Stop/Yield sign",
+  "page": 27,
+  "image": "signs/r1-2-stop-yield-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r1-3-3-way-stop-sign",
+  "code": "R1.3",
+  "name": "3-Way stop sign",
+  "page": 27,
+  "image": "signs/r1-3-3-way-stop-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r1-4-4-way-stop-sign",
+  "code": "R1.4",
+  "name": "4-Way stop sign",
+  "page": 27,
+  "image": "signs/r1-4-4-way-stop-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r2-yield-sign",
+  "code": "R2",
+  "name": "Yield sign",
+  "page": 27,
+  "image": "signs/r2-yield-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r101-minimum-speed-sign",
+  "code": "R101",
+  "name": "Minimum speed sign",
+  "page": 28,
+  "image": "signs/r101-minimum-speed-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r201-speed-limit-sign-2",
+  "code": "R201",
+  "name": "Speed limit sign",
+  "page": 28,
+  "image": "signs/r201-speed-limit-sign-2.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "r301-bus-reservation-sign",
+  "code": "R301",
+  "name": "Bus reservation sign",
+  "page": 28,
+  "image": "signs/r301-bus-reservation-sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "s1-traffic-light-signal",
+  "code": "S1",
+  "name": "Traffic Light Signal",
+  "page": 28,
+  "image": "signs/s1-traffic-light-signal.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1a",
+  "code": "S1A",
+  "name": "Traffic signal S1A",
+  "page": 28,
+  "image": "signs/s1a.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1t",
+  "code": "S1T",
+  "name": "Traffic signal S1T",
+  "page": 28,
+  "image": "signs/s1t.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1b",
+  "code": "S1B",
+  "name": "Traffic signal S1B",
+  "page": 28,
+  "image": "signs/s1b.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1-l",
+  "code": "S1(L)",
+  "name": "Traffic signal S1(L)",
+  "page": 28,
+  "image": "signs/s1-l.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1",
+  "code": "S1",
+  "name": "Traffic signal S1",
+  "page": 28,
+  "image": "signs/s1.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s4",
+  "code": "S4",
+  "name": "Traffic signal S4",
+  "page": 28,
+  "image": "signs/s4.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1al",
+  "code": "S1AL",
+  "name": "Traffic signal S1AL",
+  "page": 28,
+  "image": "signs/s1al.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s2",
+  "code": "S2",
+  "name": "Traffic signal S2",
+  "page": 28,
+  "image": "signs/s2.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s3",
+  "code": "S3",
+  "name": "Traffic signal S3",
+  "page": 28,
+  "image": "signs/s3.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s1ar",
+  "code": "S1AR",
+  "name": "Traffic signal S1AR",
+  "page": 28,
+  "image": "signs/s1ar.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s5",
+  "code": "S5",
+  "name": "Traffic signal S5",
+  "page": 28,
+  "image": "signs/s5.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s6",
+  "code": "S6",
+  "name": "Traffic signal S6",
+  "page": 28,
+  "image": "signs/s6.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s7",
+  "code": "S7",
+  "name": "Traffic signal S7",
+  "page": 28,
+  "image": "signs/s7.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s8t",
+  "code": "S8T",
+  "name": "Traffic signal S8T",
+  "page": 28,
+  "image": "signs/s8t.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s8b",
+  "code": "S8B",
+  "name": "Traffic signal S8B",
+  "page": 28,
+  "image": "signs/s8b.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s8",
+  "code": "S8",
+  "name": "Traffic signal S8",
+  "page": 28,
+  "image": "signs/s8.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s9t",
+  "code": "S9T",
+  "name": "Traffic signal S9T",
+  "page": 29,
+  "image": "signs/s9t.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s9",
+  "code": "S9",
+  "name": "Traffic signal S9",
+  "page": 29,
+  "image": "signs/s9.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s9b",
+  "code": "S9B",
+  "name": "Traffic signal S9B",
+  "page": 29,
+  "image": "signs/s9b.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s10r",
+  "code": "S10R",
+  "name": "Traffic signal S10R",
+  "page": 29,
+  "image": "signs/s10r.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s10l",
+  "code": "S10L",
+  "name": "Traffic signal S10L",
+  "page": 29,
+  "image": "signs/s10l.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s15",
+  "code": "S15",
+  "name": "Traffic signal S15",
+  "page": 29,
+  "image": "signs/s15.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s14",
+  "code": "S14",
+  "name": "Traffic signal S14",
+  "page": 29,
+  "image": "signs/s14.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s13",
+  "code": "S13",
+  "name": "Traffic signal S13",
+  "page": 29,
+  "image": "signs/s13.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s12",
+  "code": "S12",
+  "name": "Traffic signal S12",
+  "page": 29,
+  "image": "signs/s12.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s11",
+  "code": "S11",
+  "name": "Traffic signal S11",
+  "page": 29,
+  "image": "signs/s11.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s19",
+  "code": "S19",
+  "name": "Traffic signal S19",
+  "page": 29,
+  "image": "signs/s19.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s16",
+  "code": "S16",
+  "name": "Traffic signal S16",
+  "page": 29,
+  "image": "signs/s16.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s18",
+  "code": "S18",
+  "name": "Traffic signal S18",
+  "page": 29,
+  "image": "signs/s18.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s17",
+  "code": "S17",
+  "name": "Traffic signal S17",
+  "page": 29,
+  "image": "signs/s17.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s20",
+  "code": "S20",
+  "name": "Traffic signal S20",
+  "page": 29,
+  "image": "signs/s20.png",
+  "kind": "signal"
+ },
+ {
+  "id": "s3-2",
+  "code": "S3",
+  "name": "Traffic signal S3",
+  "page": 29,
+  "image": "signs/s3-2.png",
+  "kind": "signal"
+ },
+ {
+  "id": "ss3",
+  "code": "SS3",
+  "name": "Traffic signal SS3",
+  "page": 29,
+  "image": "signs/ss3.png",
+  "kind": "warning"
+ },
+ {
+  "id": "ss3-2",
+  "code": "SS3",
+  "name": "Traffic signal SS3",
+  "page": 29,
+  "image": "signs/ss3-2.png",
+  "kind": "warning"
+ },
+ {
+  "id": "ss3-3",
+  "code": "SS3",
+  "name": "Traffic signal SS3",
+  "page": 29,
+  "image": "signs/ss3-3.png",
+  "kind": "warning"
+ },
+ {
+  "id": "sign",
+  "code": "",
+  "name": "Police control: stop",
+  "page": 31,
+  "image": "signs/sign.png",
+  "kind": "regulatory"
+ },
+ {
+  "id": "sign-2",
+  "code": "",
+  "name": "Police control: no entry",
+  "page": 31,
+  "image": "signs/sign-2.png",
+  "kind": "regulatory"
+ }
+]

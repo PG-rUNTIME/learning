@@ -1,0 +1,545 @@
+{
+ "id": "l0501",
+ "module_id": "m05",
+ "title": "Speed limits and de-restriction",
+ "summary": "You will know how to identify speed limit and de-restriction signs, adjust your speed for driving conditions, and understand the dangers of high speeds and braking distances.",
+ "sections": [
+  "2.10 Speed",
+  "2.10 Speed › R201 – Speed limit sign",
+  "2.10 Speed › (R)600 – De-restriction Signs",
+  "2.10 Speed › Obligations and Precautionary Measures by Drivers or Riders of all Classes of Vehicles",
+  "2.10 Speed › Reduce Speed"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Speed limits state the maximum speed allowed by law, not necessarily the safe speed for all conditions.",
+   "anchor": "Speed limits are the MAXIMUM speeds allowed by law.",
+   "section": "2.10 Speed (page 11)"
+  },
+  {
+   "id": "r2",
+   "rule": "It is not always safe to drive at the maximum speed limit.",
+   "anchor": "They are not necessarily safe speeds at all times.",
+   "section": "2.10 Speed (page 11)"
+  },
+  {
+   "id": "r3",
+   "rule": "Speed limits in Zimbabwe are measured in kilometres per hour (km/hr).",
+   "anchor": "Speed limits in Zimbabwe are expressed in kilometres per hour",
+   "section": "2.10 Speed (page 11)"
+  },
+  {
+   "id": "r4",
+   "rule": "Speed limit signs are not required to display the km/hr unit on them.",
+   "anchor": "The signs do not have to remind you of this unit",
+   "section": "2.10 Speed (page 11)"
+  },
+  {
+   "id": "r5",
+   "rule": "Sign R201 indicates the maximum speed allowed beyond the sign in kilometres per hour.",
+   "anchor": "speed limit beyond such sign is the speed indicated in kilometres per hour",
+   "section": "2.10 Speed › R201 – Speed limit sign (page 11)"
+  },
+  {
+   "id": "r6",
+   "rule": "A driver must never exceed the speed limit indicated on the speed limit sign.",
+   "anchor": "he or she shall not exceed such speed limit.",
+   "section": "2.10 Speed › R201 – Speed limit sign (page 11)"
+  },
+  {
+   "id": "r7",
+   "rule": "A de-restriction sign (R600) means you no longer must obey the regulatory message shown under the red cross.",
+   "anchor": "no longer has to comply with the regulatory message displayed",
+   "section": "2.10 Speed › (R)600 – De-restriction Signs (page 11)"
+  },
+  {
+   "id": "r8",
+   "rule": "You must adjust your vehicle's speed to match the weather, lighting, road condition, traffic, and your control abilities.",
+   "anchor": "adjust your speed to suit the weather, light, road, traffic conditions",
+   "section": "2.10 Speed › Obligations and Precautionary Measures by Drivers or Riders of all Classes of Vehicles (page 11)"
+  },
+  {
+   "id": "r9",
+   "rule": "You must reduce your speed at night and during dusk.",
+   "anchor": "Reduce Speed. • at night and dusk;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r10",
+   "rule": "You must reduce your speed when driving in rain, mist, smoke, wind, or dust.",
+   "anchor": "in rain, mist, smoke, windy weather or dust;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r11",
+   "rule": "You must reduce your speed if bright sunlight dazzles your vision.",
+   "anchor": "if dazzled by bright sunlight;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r12",
+   "rule": "Reduce your speed as you approach an intersection, level crossing, or a bridge.",
+   "anchor": "as you approach an intersection; • at a level crossing or bridge;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r13",
+   "rule": "Reduce speed on narrow, winding roads, even if you know them, as hazards may be hidden around corners.",
+   "anchor": "on narrow, winding roads, even if you know them well,",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r14",
+   "rule": "Reduce speed when you encounter another vehicle on a narrow or strip road.",
+   "anchor": "when you meet another vehicle on a narrow or strip road;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r15",
+   "rule": "Reduce speed near school entrances and exits, keeping a lookout for school children.",
+   "anchor": "when approaching school entrances and exits, and be on the lookout",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r16",
+   "rule": "Reduce your speed as you get closer to a pedestrian crossing.",
+   "anchor": "as you approach a pedestrain crossing; and",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r17",
+   "rule": "Reduce speed when you see animals or in areas where you might meet them.",
+   "anchor": "when you meet animals or there is the possibility of meeting them.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r18",
+   "rule": "Driving at high speeds requires more room to stop safely.",
+   "anchor": "At high speed, you need more room to stop.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r19",
+   "rule": "High speed in an emergency increases the likelihood of skidding, rolling over, and sustaining serious injuries.",
+   "anchor": "high speed increases the chances of skids, roll-overs and serious injury,",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r20",
+   "rule": "High speed lowers your ability to negotiate hazards and escape emergencies.",
+   "anchor": "and reduces your chances of negotiation and escape.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r21",
+   "rule": "It takes an average driver about half a second to begin braking after recognizing a danger.",
+   "anchor": "takes the average driver about half of a second to start applying brakes.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r22",
+   "rule": "The faster your vehicle is moving, the further it will travel before you can stop it.",
+   "anchor": "Thereafter, the greater the speed, the further the vehicle travels.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r23",
+   "rule": "At 40 km/h, the average reaction distance is 5.6 metres and the braking distance is 12.4 metres.",
+   "anchor": "40 km/h | 5,6 m | 12,4 m",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r24",
+   "rule": "At 60 km/h, the average reaction distance is 8.3 metres and the braking distance is 27.7 metres.",
+   "anchor": "60 km/h | 8,3 m | 27,7 m",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r25",
+   "rule": "At 120 km/h, the average reaction distance is 16.7 metres and the braking distance is 113.3 metres.",
+   "anchor": "120 km/h | 16,7 m | 113,3 m",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  }
+ ],
+ "minutes_target": 4,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Speed Limits & De-restriction",
+   "subheading": "The speed limit is not always a safe speed.",
+   "narration": "Driving at the speed limit on a rainy day in Harare might be legal, but it is definitely not safe. Speed limits are simply the maximum speeds allowed by law, not necessarily safe speeds at all times.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0501/0363a681d9c2.mp3",
+   "duration": 11.04
+  },
+  {
+   "type": "scenario",
+   "preset": "speed_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Approaching lower speed zone",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Do not exceed stated limit",
+     "tone": "good"
+    }
+   ],
+   "narration": "Speed limits in Zimbabwe are measured in kilometres per hour. The road signs do not have to remind you of this unit. As you pass the sign, that is your new maximum limit, and you must never exceed it.",
+   "covers": [
+    "r3",
+    "r4",
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0501/17c5aab5f601.mp3",
+   "duration": 11.35
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r201-speed-limit-sign",
+   "facts": [
+    "Red retro-reflective border",
+    "Black semi-matt figures",
+    "White retro-reflective background",
+    "Maximum speed in km/hr"
+   ],
+   "narration": "This is sign R201. It has a red circular border and black numbers on a white background. It tells you the exact maximum speed in kilometres per hour allowed beyond that point.",
+   "covers": [
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0501/b4269d70628e.mp3",
+   "duration": 10.58
+  },
+  {
+   "type": "exam",
+   "question_id": "q064",
+   "narration": "Look at this R201 sign showing 80. The code strictly says you must not exceed the stated speed limit. Therefore, this sign regulates that the speed limit on this road is exactly 80 kilometres per hour.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0501/101660c40b1d.mp3",
+   "duration": 11.45
+  },
+  {
+   "type": "points",
+   "heading": "Adjust Speed for Conditions",
+   "items": [
+    {
+     "icon": "night",
+     "text": "Reduce speed at night or dusk"
+    },
+    {
+     "icon": "rain",
+     "text": "Slow down in rain, mist, or smoke"
+    },
+    {
+     "icon": "light",
+     "text": "Reduce speed if dazzled by sunlight"
+    }
+   ],
+   "narration": "For safety reasons, you must adjust your speed to suit the weather, light, road, and traffic conditions. Reduce your speed at night, at dusk, or if bright sunlight dazzles you. Also slow down in rain, mist, wind, or dust.",
+   "covers": [
+    "r8",
+    "r9",
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l0501/0f230657eda6.mp3",
+   "duration": 14.59
+  },
+  {
+   "type": "scenario",
+   "preset": "no_overtaking_bend",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Approaching blind bend",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Hazards hide around corners",
+     "tone": "bad"
+    }
+   ],
+   "narration": "Reduce speed on narrow, winding roads, even if you know them well. The code says you never know what may be round the corner. You must also reduce speed when you meet another kombi or vehicle on a narrow or strip road.",
+   "covers": [
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l0501/934436bc5438.mp3",
+   "duration": 12.12
+  },
+  {
+   "type": "question",
+   "question": "Should you maintain your speed when approaching a clear intersection, level crossing, or bridge?",
+   "options": [
+    "Yes, if no vehicles are visible.",
+    "Yes, to maintain traffic flow.",
+    "No, you must reduce your speed."
+   ],
+   "answer_index": 2,
+   "narration": "Think about approaching a level crossing, an intersection, or a bridge. Should you maintain your current speed if the road ahead looks completely clear?",
+   "reveal_narration": "The correct answer is no. You must reduce your speed as you approach an intersection, a level crossing, or a bridge. Slowing down gives you time to react to sudden hazards.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l0501/bfb6c1ff3db2.mp3",
+   "duration": 7.97,
+   "reveal_audio": "lessons/l0501/bd297f67efdd.mp3",
+   "reveal_duration": 9.72
+  },
+  {
+   "type": "scenario",
+   "preset": "school_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Approaching school entrance",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Lookout for school children",
+     "tone": "good"
+    }
+   ],
+   "narration": "Always reduce your speed as you approach a pedestrian crossing. When nearing school entrances and exits, you must also slow right down and actively be on the lookout for school children crossing.",
+   "covers": [
+    "r15",
+    "r16"
+   ],
+   "audio": "lessons/l0501/5cd0a67203b4.mp3",
+   "duration": 9.7
+  },
+  {
+   "type": "rule",
+   "quote": "In an emergency, high speed increases the chances of skids, roll-overs and serious injury, and reduces your chances of negotiation and escape.",
+   "section": "2.10 Speed › Reduce Speed",
+   "narration": "Fast speeds require much more room to stop safely. In a crisis, moving too quickly reduces your chances to negotiate hazards and escape. It heavily increases your chance of skids, rolling over, and serious injuries.",
+   "covers": [
+    "r18",
+    "r19",
+    "r20"
+   ],
+   "audio": "lessons/l0501/2fe951f76516.mp3",
+   "duration": 12.48
+  },
+  {
+   "type": "scenario",
+   "preset": "animals",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Animals crossing",
+     "tone": "bad"
+    },
+    {
+     "at": 0.6,
+     "text": "Stop and wait safely",
+     "tone": "good"
+    }
+   ],
+   "narration": "Out in rural areas or near farms, cattle and goats often wander onto the road. The code says you must reduce speed when you meet animals, or anywhere there is a possibility of meeting them.",
+   "covers": [
+    "r17"
+   ],
+   "audio": "lessons/l0501/47d49d3fdd26.mp3",
+   "duration": 10.9
+  },
+  {
+   "type": "rule",
+   "quote": "Upon registering danger, it takes the average driver about half of a second to start applying brakes.",
+   "section": "2.10 Speed › Reduce Speed",
+   "narration": "Once you register danger, it takes the average driver about half of a second to start applying the brakes. During that half second, your car is still moving forward at full speed.",
+   "covers": [
+    "r21"
+   ],
+   "audio": "lessons/l0501/686a197d263e.mp3",
+   "duration": 9.84
+  },
+  {
+   "type": "points",
+   "heading": "Stopping distances from the code",
+   "covers": [
+    "r22",
+    "r24",
+    "r25"
+   ],
+   "items": [
+    {
+     "icon": "speed",
+     "text": "40 km/h: 5,6 m reaction + 12,4 m braking = 18 m"
+    },
+    {
+     "icon": "speed",
+     "text": "60 km/h: 8,3 m reaction + 27,7 m braking = 36 m"
+    },
+    {
+     "icon": "speed",
+     "text": "120 km/h: 16,7 m reaction + 113,3 m braking = 130 m"
+    }
+   ],
+   "narration": "The greater your speed, the further the vehicle travels before you can stop it. At 60 kilometres per hour, you need about 27.7 metres to brake. But at 120, that braking distance jumps to over 113 metres.",
+   "audio": "lessons/l0501/bd25b2bb9137.mp3",
+   "duration": 12.98
+  },
+  {
+   "type": "question",
+   "question": "What is the average reaction and braking distance when driving at 40 km/h?",
+   "options": [
+    "5.6m reaction, 12.4m braking",
+    "8.3m reaction, 27.7m braking",
+    "16.7m reaction, 113.3m braking"
+   ],
+   "answer_index": 0,
+   "narration": "Even at lower speeds, cars do not stop instantly. Do you know the exact braking distances required when you are travelling at 40 kilometres per hour in a busy town?",
+   "reveal_narration": "The correct answer is 5.6 metres for reaction, and 12.4 metres for braking. The code clearly states these specific distances for 40 kilometres per hour.",
+   "covers": [
+    "r23"
+   ],
+   "audio": "lessons/l0501/34455ffef40e.mp3",
+   "duration": 9.65,
+   "reveal_audio": "lessons/l0501/d9e7c3649753.mp3",
+   "reveal_duration": 9.6
+  },
+  {
+   "type": "signs",
+   "heading": "De-restriction Signs",
+   "signs": [
+    "r-600-de-restriction-sign",
+    "r-600-de-restriction-sign-2"
+   ],
+   "narration": "Eventually, you will see a de-restriction sign, known as R600. This is a black cross over a border or a red cross over a symbol. It indicates that you no longer have to comply with the regulatory message displayed under the red cancellation cross.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0501/25f0bddb4f43.mp3",
+   "duration": 13.78
+  },
+  {
+   "type": "exam",
+   "question_id": "q082",
+   "narration": "This test image shows a de-restriction sign. The code states that a de-restriction sign indicates you no longer have to comply with the regulatory message displayed under the red cancellation cross on the sign. Therefore, the correct answer here is no stopping de-restriction.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0501/721ccb869ea9.mp3",
+   "duration": 14.23
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Limits are maximums, not always safe",
+    "Adjust speed for weather and hazards",
+    "High speed reduces your chance to escape",
+    "It takes half a second to react",
+    "De-restriction cancels the previous rule"
+   ],
+   "narration": "Let us summarize. Speed limits are maximums, not safe speeds. Always reduce speed for bad weather, tight corners, and crossing hazards. High speed drastically reduces your chance to escape emergencies. And de-restriction signs cancel previous regulatory messages.",
+   "covers": [
+    "r1",
+    "r7",
+    "r8",
+    "r20",
+    "r21"
+   ],
+   "audio": "lessons/l0501/60b7eaa8a57b.mp3",
+   "duration": 16.01
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the primary meaning of sign R201?",
+   "options": [
+    "It shows the minimum safe speed.",
+    "It shows the maximum speed allowed by law beyond that sign.",
+    "It shows the suggested speed for large vehicles."
+   ],
+   "answer_index": 1,
+   "why": "Sign R201 indicates that the speed limit beyond the sign is the maximum speed in kilometres per hour, which you shall not exceed.",
+   "section": "2.10 Speed › R201 – Speed limit sign"
+  },
+  {
+   "question": "How long does it take the average driver to start applying brakes upon registering danger?",
+   "options": [
+    "About one tenth of a second.",
+    "About half of a second.",
+    "About two seconds."
+   ],
+   "answer_index": 1,
+   "why": "The code states that upon registering danger, it takes the average driver about half of a second to start applying brakes.",
+   "section": "2.10 Speed › Reduce Speed"
+  },
+  {
+   "question": "What does a de-restriction sign (R600) indicate?",
+   "options": [
+    "You must stop and wait for traffic.",
+    "You no longer have to comply with the regulatory message displayed under the cross.",
+    "You are entering a high accident zone."
+   ],
+   "answer_index": 1,
+   "why": "A de-restriction sign indicates that the driver no longer has to comply with the regulatory message displayed under the red cancellation cross.",
+   "section": "2.10 Speed › (R)600 – De-restriction Signs"
+  },
+  {
+   "question": "At 120 km/h, what is the required braking distance?",
+   "options": [
+    "12.4 metres",
+    "27.7 metres",
+    "113.3 metres"
+   ],
+   "answer_index": 2,
+   "why": "According to the table in the code, at 120 km/h, the average braking distance is 113.3 metres.",
+   "section": "2.10 Speed › Reduce Speed"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Is it always safe to drive at the exact speed limit?",
+   "back": "No, speed limits are maximums allowed by law, not necessarily safe speeds at all times."
+  },
+  {
+   "front": "Do speed limit signs in Zimbabwe have to show the 'km/hr' unit?",
+   "back": "No, signs do not have to remind you of this unit."
+  },
+  {
+   "front": "What does a de-restriction sign mean?",
+   "back": "You no longer have to comply with the regulatory message displayed under the cancellation cross.",
+   "sign": "r-600-de-restriction-sign"
+  },
+  {
+   "front": "What happens in an emergency if you are driving at high speed?",
+   "back": "It increases the chances of skids, roll-overs and serious injury, and reduces your chances of escape."
+  },
+  {
+   "front": "What is the average reaction time before a driver starts braking?",
+   "back": "About half of a second."
+  },
+  {
+   "front": "What should you do when nearing school entrances?",
+   "back": "Reduce speed and be on the lookout for school children."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

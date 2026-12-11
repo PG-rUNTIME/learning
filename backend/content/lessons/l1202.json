@@ -1,0 +1,682 @@
+{
+ "id": "l1202",
+ "module_id": "m12",
+ "title": "Command and prohibition signs",
+ "summary": "You will confidently identify command, prohibition, stop, and yield signs, and know exactly who goes first at any junction in Zimbabwe.",
+ "sections": [
+  "18.2 Road traffic signs-summary of symbols and signs › R121 – Command signs",
+  "18.2 Road traffic signs-summary of symbols and signs › R227 – Prohibition signs",
+  "18.2 Road traffic signs-summary of symbols and signs › (i) Stop Sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R1 – Stop sign",
+  "18.2 Road traffic signs-summary of symbols and signs › Stop Sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R1.2 – Stop/Yield sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R1.3 – 3-Way stop sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R1.4 – 4-Way stop sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R2 – Yield sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R101 - Minimum speed sign",
+  "18.2 Road traffic signs-summary of symbols and signs › R201 – Speed limit sign"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Command signs displaying a specific class of road-user compel that depicted class to use the designated lane.",
+   "anchor": "The road-user class depicted on the sign is compelled to use the designated lane",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R121 – Command signs (page 22)"
+  },
+  {
+   "id": "r2",
+   "rule": "When a command sign designates a lane for a specific road-user class, no other road-user is permitted to use it.",
+   "anchor": "No other road-user is allowed to use the designated lane.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R121 – Command signs (page 22)"
+  },
+  {
+   "id": "r3",
+   "rule": "Sign R121 is depicted as a blue circle containing a white bus.",
+   "anchor": "[Sign: blue circle with a white bus inside]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R121 – Command signs (page 22)"
+  },
+  {
+   "id": "r4",
+   "rule": "Prohibition signs explicitly forbid road-users from proceeding past the sign.",
+   "anchor": "Prohibition signs prohibit the road-user to go beyond the sign.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R227 – Prohibition signs (page 22)"
+  },
+  {
+   "id": "r5",
+   "rule": "Sign R227 is a red circle with a red diagonal slash crossing over a black bus.",
+   "anchor": "[Sign: red circle with a red diagonal slash over a black bus]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R227 – Prohibition signs (page 22)"
+  },
+  {
+   "id": "r6",
+   "rule": "At a STOP sign junction, you must stop your vehicle immediately behind the marked stop line on the road.",
+   "anchor": "controlled by a STOP sign, you must stop immediately behind the \"stop\" line",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (i) Stop Sign (page 26)"
+  },
+  {
+   "id": "r7",
+   "rule": "If there is no marked stop line at a STOP sign, stop where you will not interfere with crossing traffic.",
+   "anchor": "If there is no line, stop your vehicle so that it will not interfere with traffic",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (i) Stop Sign (page 26)"
+  },
+  {
+   "id": "r8",
+   "rule": "After stopping at a STOP sign, you must give right of way to all other traffic before proceeding safely.",
+   "anchor": "Give precedence to all other traffic until you can proceed safely.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (i) Stop Sign (page 26)"
+  },
+  {
+   "id": "r9",
+   "rule": "A STOP sign indicates that the driver must halt with the front end in line with the sign or immediately behind the \"stop\" line RTM1.",
+   "anchor": "stop his or her vehicle with its front end in line with such sign",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r10",
+   "rule": "Stop signs suspended over the roadway at right angles by a scholar patrol require drivers to stop.",
+   "anchor": "suspended over the roadway at right angles to the kerb line by a member of a scholar patrol",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r11",
+   "rule": "When stopped by a scholar patrol stop sign, you must remain stationary until the sign is no longer suspended.",
+   "anchor": "remain stationary until the sign is no longer suspended",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r12",
+   "rule": "Scholar patrol stop signs must be portable, suspended on lightweight poles, and display a stop sign in both directions on each side of the roadway.",
+   "anchor": "portable and so suspended on a lightweight pole, that there is a stop sign R1 displayed",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r13",
+   "rule": "Stop signs may be used at railway crossings alongside warning signs W403 or W404, or with a red flashing signal.",
+   "anchor": "used at a railway crossing and, when so used, shall be used in conjunction with the appropriate railway warning sign",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r14",
+   "rule": "A stop sign with plate IN11 means you must stop for a traffic officer or customs official and wait for their direction before proceeding.",
+   "anchor": "indicate that the driver of a vehicle shall not proceed until directed to do so by a traffic officer",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r15",
+   "rule": "When entering a junction controlled by a GIVE-WAY sign, a full stop is not always required, but you must yield to other traffic.",
+   "anchor": "controlled by a GIVE-WAY SIGN, you need not necessarily stop.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign (page 26)"
+  },
+  {
+   "id": "r16",
+   "rule": "At a Stop/Yield sign (R1.2), a driver intending to proceed straight or turn right must act as they would at a regular stop sign.",
+   "anchor": "proceed straight on or to the right at the junction, that such driver shall act as for a \"stop\" sign",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R1.2 – Stop/Yield sign (page 27)"
+  },
+  {
+   "id": "r17",
+   "rule": "At a Stop/Yield sign (R1.2), a driver turning left must yield precedence to approaching traffic from the right if it constitutes a danger.",
+   "anchor": "proceed to the left at the junction, that such driver shall yield precedence to all vehicular traffic",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R1.2 – Stop/Yield sign (page 27)"
+  },
+  {
+   "id": "r18",
+   "rule": "At a 3-way stop sign, you must yield to any vehicle that stopped at any other stop line before you.",
+   "anchor": "not proceed into the junction, until every vehicle which has stopped at any other stop line",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R1.3 – 3-Way stop sign (page 27)"
+  },
+  {
+   "id": "r19",
+   "rule": "At a 4-way stop sign, you must wait for every vehicle that arrived and stopped before you to clear the junction before you proceed.",
+   "anchor": "until every vehicle which has stopped at any other stop line at such junction before him or her",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R1.4 – 4-Way stop sign (page 27)"
+  },
+  {
+   "id": "r20",
+   "rule": "Approaching a yield sign, you must give precedence to all traffic on the joining roadway.",
+   "anchor": "yield precedence to— (a) all traffic on the roadway which is joined by the roadway",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R2 – Yield sign (page 27)"
+  },
+  {
+   "id": "r21",
+   "rule": "At a yield sign near a railway crossing, you must yield to rail traffic that is close enough to pose a danger.",
+   "anchor": "all rail traffic on the railway line which is crossed by the roadway",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R2 – Yield sign (page 27)"
+  },
+  {
+   "id": "r22",
+   "rule": "A minimum speed sign requires drivers to maintain the minimum speed indicated in kilometres per hour.",
+   "anchor": "maintain or \"not exceed\" the minimum speed indicated in kilometres per hour by means of a number",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R101 - Minimum speed sign (page 28)"
+  },
+  {
+   "id": "r23",
+   "rule": "A speed limit sign displays the maximum speed limit in kilometres per hour that the driver must not exceed beyond that sign.",
+   "anchor": "speed limit beyond such sign is the speed indicated in kilometres per hour",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R201 – Speed limit sign (page 28)"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Command and Prohibition Signs",
+   "subheading": "A red circle means danger, but what about a blue one?",
+   "narration": "Red circles scream 'Do not do this!', while blue circles gently but firmly say 'You must do exactly this'. Knowing the difference prevents chaos on Zimbabwe's roads.",
+   "covers": [],
+   "audio": "lessons/l1202/e51a38096644.mp3",
+   "duration": 10.18
+  },
+  {
+   "type": "scenario",
+   "preset": "stop_sign",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Complete halt at line",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Give right of way",
+     "tone": "info"
+    }
+   ],
+   "narration": "Approaching a junction with a STOP sign requires your full attention. The code states you must stop immediately behind the marked stop line. Always give precedence to all other traffic until you can safely pull out.",
+   "covers": [
+    "r6",
+    "r8"
+   ],
+   "audio": "lessons/l1202/c8a38a2052eb.mp3",
+   "duration": 11.54
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r1-stop-sign",
+   "facts": [
+    "Stop completely",
+    "Front end in line with sign",
+    "Or behind RTM1 line"
+   ],
+   "narration": "When you encounter this red octagonal STOP sign, your vehicle's front end must be exactly in line with it. If there is a stop line known as RTM1 painted on the road, you halt immediately behind that line.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1202/8251f56d8e7d.mp3",
+   "duration": 12.24
+  },
+  {
+   "type": "rule",
+   "quote": "If there is no line, stop your vehicle so that it will not interfere with traffic coming from any direction other than your own.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (i) Stop Sign",
+   "narration": "Sometimes, rural roads or older intersections have no painted markings. The code expects you to use common sense. Stop where you have a clear view, but never block the path of crossing traffic.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l1202/41d9626d5afa.mp3",
+   "duration": 10.22
+  },
+  {
+   "type": "signs",
+   "heading": "Multi-Way Stops",
+   "signs": [
+    "r1-3-3-way-stop-sign",
+    "r1-4-4-way-stop-sign"
+   ],
+   "narration": "At these busy junctions, patience is key. For a 3-way stop, wait until every vehicle that stopped before you and whose path would cross yours has completely cleared the junction. At a 4-way stop, wait until every vehicle that arrived and stopped before you and whose path would cross yours clears the junction.",
+   "covers": [
+    "r18",
+    "r19"
+   ],
+   "audio": "lessons/l1202/b42cb82a95b6.mp3",
+   "duration": 16.15
+  },
+  {
+   "type": "question",
+   "question": "You pull up to a 4-way stop in Bulawayo right after a heavy truck arrives on your left. Can you turn left before the truck goes?",
+   "options": [
+    "Yes, if its path will not cross yours.",
+    "No, you must wait until the truck clears the junction.",
+    "Yes, because the truck is on your left."
+   ],
+   "answer_index": 0,
+   "narration": "Imagine pulling up to a 4-way stop in Bulawayo right after a heavy truck arrives on your left. You just want to slip out quickly and turn left. Can you go before the truck does?",
+   "reveal_narration": "Yes, you can. The code clarifies that you only have to wait for vehicles that stopped before you if they would cross your path, so there are exceptions.",
+   "covers": [
+    "r19"
+   ],
+   "audio": "lessons/l1202/18af9f50c86c.mp3",
+   "duration": 9.58,
+   "reveal_audio": "lessons/l1202/056fec5fe3ea.mp3",
+   "reveal_duration": 7.99
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r1-2-stop-yield-sign",
+   "facts": [
+    "Straight or right: MUST STOP",
+    "Left: YIELD to right"
+   ],
+   "narration": "Sign R1.2 combines a stop sign with a yield arrow. If you intend to drive straight ahead or turn right here, you must act exactly as you would for a normal stop sign.",
+   "covers": [
+    "r16",
+    "r17"
+   ],
+   "audio": "lessons/l1202/6363bdbb12fd.mp3",
+   "duration": 9.94
+  },
+  {
+   "type": "dodont",
+   "heading": "Navigating Stop/Yield Signs",
+   "do": [
+    "Yield to right if turning left",
+    "Stop for straight or right turns"
+   ],
+   "dont": [
+    "Roll through if going straight",
+    "Stop if turning left and clear"
+   ],
+   "narration": "Turning left at the Stop/Yield sign changes the rules. Do yield precedence to traffic approaching from the right if it is dangerously close. Don't come to a full stop if the road is clear.",
+   "covers": [
+    "r16",
+    "r17"
+   ],
+   "audio": "lessons/l1202/3640f4482f27.mp3",
+   "duration": 10.56
+  },
+  {
+   "type": "scenario",
+   "preset": "crossroads_yield_right",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Approaching Give-Way junction",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Yielding to traffic",
+     "tone": "good"
+    }
+   ],
+   "narration": "When a junction is controlled by a regular GIVE-WAY sign, a complete stop is not always necessary. However, you must give precedence to all other traffic on the roadway you are joining until it is perfectly safe to move.",
+   "covers": [
+    "r15"
+   ],
+   "audio": "lessons/l1202/01361f567118.mp3",
+   "duration": 11.71
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r2-yield-sign",
+   "facts": [
+    "Yield to joined roadway",
+    "Yield to rail traffic",
+    "Full stop not always needed"
+   ],
+   "narration": "The inverted triangle is the Yield sign. The code requires you to yield to all traffic on the joined roadway. At a railway crossing, yield to any rail traffic close enough to pose a danger.",
+   "covers": [
+    "r20",
+    "r21"
+   ],
+   "audio": "lessons/l1202/9327eb33a1a4.mp3",
+   "duration": 10.22
+  },
+  {
+   "type": "points",
+   "heading": "Scholar Patrol Signs",
+   "items": [
+    {
+     "icon": "sign",
+     "text": "Portable on a lightweight pole"
+    },
+    {
+     "icon": "road",
+     "text": "Shows stop in both directions"
+    },
+    {
+     "icon": "pedestrian",
+     "text": "Placed on each side of roadway"
+    }
+   ],
+   "narration": "Scholar patrols keep children safe outside schools. Their signs must be portable, suspended on a lightweight pole, and clearly display a stop sign in both directions on each side of the road.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l1202/bda93b80ec90.mp3",
+   "duration": 10.63
+  },
+  {
+   "type": "scenario",
+   "preset": "school_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Sign at right angles",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Remain completely stationary",
+     "tone": "good"
+    }
+   ],
+   "narration": "When a scholar patrol suspends this sign at right angles to the kerb, you must stop completely. The law requires you to remain absolutely stationary until the sign is safely lowered and no longer suspended.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l1202/8e6aedb6d75d.mp3",
+   "duration": 11.02
+  },
+  {
+   "type": "steps",
+   "heading": "Special Stops",
+   "steps": [
+    "Stop for railway crossing signs W403 or W404.",
+    "Stop for a red flashing railway signal.",
+    "Stop for plate IN11 indicating a customs official.",
+    "Wait for the official's direction before moving."
+   ],
+   "narration": "Stop signs are also placed at dangerous railway crossings. You must halt if the sign is paired with warning signs or a red flashing signal. Stop for traffic or customs officials too, when plate IN11 is shown.",
+   "covers": [
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l1202/0676a5372c03.mp3",
+   "duration": 12.46
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r121-command-signs",
+   "facts": [
+    "Blue circle, white bus",
+    "Compels buses to use lane",
+    "No other users allowed"
+   ],
+   "narration": "Command signs dictate who must use a specific lane. Sign R121 is a blue circle depicting a white bus. It compels buses to use this designated lane, and no other road-user is allowed in it.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l1202/66c165ddae1f.mp3",
+   "duration": 12.67
+  },
+  {
+   "type": "compare",
+   "heading": "Blue vs Red Signs",
+   "wrong": {
+    "title": "Ignoring blue signs",
+    "text": "Assuming any vehicle can drive in a lane commanded by a blue sign."
+   },
+   "right": {
+    "title": "Obeying commands",
+    "text": "Leaving designated lanes completely empty for the depicted vehicles only."
+   },
+   "narration": "Do not confuse blue commands with red prohibitions. A blue circle commands a vehicle class to use a lane. A red circle strictly forbids that same road-user from passing the sign.",
+   "covers": [
+    "r1",
+    "r4"
+   ],
+   "audio": "lessons/l1202/95d3fc74fcf9.mp3",
+   "duration": 10.03
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r227-prohibition-signs",
+   "facts": [
+    "Red circle with red slash",
+    "Black bus",
+    "Forbids passing the sign"
+   ],
+   "narration": "Sign R227 is a prohibition sign. It features a red circle with a red diagonal slash crossing over a black bus. This explicitly prohibits buses from going beyond the sign.",
+   "covers": [
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l1202/94f205fec01c.mp3",
+   "duration": 10.44
+  },
+  {
+   "type": "question",
+   "question": "You are driving a small passenger car in Harare and see a blue command sign showing a white bus. Should you use this lane to beat the traffic jam?",
+   "options": [
+    "Yes, if there are no buses coming.",
+    "No, no other road-user is permitted to use it.",
+    "Yes, but only during rush hour."
+   ],
+   "answer_index": 1,
+   "narration": "You are driving a small passenger car in Harare and spot a blue command sign showing a white bus. Traffic is backing up heavily in your lane. Should you use the bus lane to skip the traffic jam?",
+   "reveal_narration": "Never use that lane. The code explicitly states that when a command sign designates a lane for a specific road-user class, absolutely no other road-user is permitted to use it.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1202/072794a41bc3.mp3",
+   "duration": 10.01,
+   "reveal_audio": "lessons/l1202/af0504a7f43a.mp3",
+   "reveal_duration": 11.64
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r101-minimum-speed-sign",
+   "facts": [
+    "Blue background",
+    "White border and numbers",
+    "Maintain or not exceed speed"
+   ],
+   "narration": "Sign R101 is a Minimum Speed sign, featuring white numbers on a blue background. The code says you must maintain or not exceed this indicated speed limit.",
+   "covers": [
+    "r22"
+   ],
+   "audio": "lessons/l1202/df2bb1491104.mp3",
+   "duration": 9.05
+  },
+  {
+   "type": "dodont",
+   "heading": "Speed Sign Colours",
+   "do": [
+    "Maintain the speed on blue signs",
+    "Read numbers in kilometres per hour"
+   ],
+   "dont": [
+    "Exceed minimum speed",
+    "Exceed maximum on signs with red borders"
+   ],
+   "narration": "Both minimum and maximum speed limits are explicitly measured in kilometres per hour. Always maintain or not exceed the number shown in a blue circle, but never exceed the speed limit shown in a white circle with a red border.",
+   "covers": [
+    "r22",
+    "r23"
+   ],
+   "audio": "lessons/l1202/1a4e36606a17.mp3",
+   "duration": 12.55
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r201-speed-limit-sign",
+   "facts": [
+    "White background",
+    "Red border",
+    "Do not exceed speed"
+   ],
+   "narration": "Sign R201 is a prohibition sign with a prominent red border. It indicates the absolute maximum speed limit beyond the sign. You must not exceed the number shown in kilometres per hour.",
+   "covers": [
+    "r23"
+   ],
+   "audio": "lessons/l1202/69d805bf5b46.mp3",
+   "duration": 10.94
+  },
+  {
+   "type": "scenario",
+   "preset": "speed_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Entering lower speed zone",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Slowing down immediately",
+     "tone": "good"
+    }
+   ],
+   "narration": "When passing a speed limit sign on the highway, your speedometer must stay at or below that number. Exceeding it breaks the law and severely endangers lives on the road.",
+   "covers": [
+    "r23"
+   ],
+   "audio": "lessons/l1202/4728ca49e3e8.mp3",
+   "duration": 9.34
+  },
+  {
+   "type": "exam",
+   "question_id": "q011",
+   "narration": "Let us apply this to a real VID exam question. When you see a standard STOP sign, what must you do? You must select the option to stop, and wait until you can proceed safely. The code mandates giving precedence to all traffic.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1202/86649001680f.mp3",
+   "duration": 13.44
+  },
+  {
+   "type": "points",
+   "heading": "Golden Rules at Junctions",
+   "items": [
+    {
+     "icon": "road",
+     "text": "Stop immediately at marked lines"
+    },
+    {
+     "icon": "car",
+     "text": "Yield to vehicles that stopped before you"
+    },
+    {
+     "icon": "police",
+     "text": "Always obey traffic officials"
+    }
+   ],
+   "narration": "Remember the golden rules of junctions. Stop immediately at marked lines. Yield correctly to vehicles that stopped before you at multi-way stops. Always obey traffic and customs officials directing you.",
+   "covers": [
+    "r6",
+    "r14",
+    "r19"
+   ],
+   "audio": "lessons/l1202/2594cebf1f52.mp3",
+   "duration": 12.38
+  },
+  {
+   "type": "exam",
+   "question_id": "q079",
+   "narration": "Here is another test variation about the STOP sign. The wording shifts slightly, but the core rule remains identical. The correct answer is to stop, and wait until you can proceed safely. Never push into an intersection blindly.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1202/1abc3248e3d9.mp3",
+   "duration": 12.22
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Command signs force action",
+    "Prohibition signs forbid action",
+    "Halt completely at all stop lines",
+    "Give way correctly at yield signs",
+    "Keep strictly to the speed limits"
+   ],
+   "narration": "Command signs force action. Prohibition signs forbid action. Always halt completely at stop lines and yield correctly to keep everyone moving smoothly. Next time you drive, watch those shapes and colours closely.",
+   "covers": [],
+   "audio": "lessons/l1202/06f4166bb198.mp3",
+   "duration": 12.6
+  }
+ ],
+ "checks": [
+  {
+   "question": "What does a blue circle with a white bus command?",
+   "options": [
+    "Buses are prohibited from entering.",
+    "Buses must use the designated lane.",
+    "Warning of buses ahead."
+   ],
+   "answer_index": 1,
+   "why": "Command signs with classes of road-users compel that class to use the designated lane, and no one else.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R121 – Command signs"
+  },
+  {
+   "question": "How must a scholar patrol stop sign be displayed?",
+   "options": [
+    "Permanently fixed to a heavy concrete base.",
+    "Suspended on a lightweight pole at right angles to the kerb.",
+    "Held in the hand of the scholar."
+   ],
+   "answer_index": 1,
+   "why": "The code says scholar patrol signs must be portable, suspended on a lightweight pole at right angles to the kerb.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Stop Sign"
+  },
+  {
+   "question": "What must you do at a STOP sign if there is no painted line on the road?",
+   "options": [
+    "Stop in the middle of the junction to get a better view.",
+    "You do not have to stop completely.",
+    "Stop where you will not interfere with crossing traffic."
+   ],
+   "answer_index": 2,
+   "why": "If there is no line, stop your vehicle so that it will not interfere with traffic coming from any direction other than your own.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › (i) Stop Sign"
+  },
+  {
+   "question": "At a 4-way stop, when can you proceed into the junction?",
+   "options": [
+    "When the vehicle to your left moves.",
+    "After every vehicle that stopped before you has cleared the junction.",
+    "As soon as you come to a complete halt."
+   ],
+   "answer_index": 1,
+   "why": "You shall not proceed into the junction until every vehicle which has stopped at any other stop line before you has cleared the junction.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › R1.4 – 4-Way stop sign"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Command signs (R121)",
+   "back": "Blue circle with white symbol compelling a class to use a lane",
+   "sign": "r121-command-signs"
+  },
+  {
+   "front": "Prohibition signs (R227)",
+   "back": "Red circle with diagonal slash forbidding entry",
+   "sign": "r227-prohibition-signs"
+  },
+  {
+   "front": "Stop/Yield sign (R1.2)",
+   "back": "Red stop sign over a yield arrow for straight/right vs left turns",
+   "sign": "r1-2-stop-yield-sign"
+  },
+  {
+   "front": "Minimum speed sign (R101)",
+   "back": "Blue circle with white numbers requiring you to maintain or exceed that speed",
+   "sign": "r101-minimum-speed-sign"
+  },
+  {
+   "front": "Speed limit sign (R201)",
+   "back": "Red border with black numbers showing the maximum allowed speed",
+   "sign": "r201-speed-limit-sign"
+  },
+  {
+   "front": "Plate IN11 at a stop sign",
+   "back": "Stop for a traffic officer or customs official and wait for direction"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

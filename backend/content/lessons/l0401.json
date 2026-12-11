@@ -1,0 +1,677 @@
+{
+ "id": "l0401",
+ "module_id": "m04",
+ "title": "Overtaking safely",
+ "summary": "Learners will understand exactly when, where, and how to safely overtake other vehicles according to the Zimbabwe Highway Code.",
+ "sections": [
+  "2.9 Overtaking other vehicles",
+  "2.9 Overtaking other vehicles › R214 – Overtaking prohibited sign",
+  "2.9 Overtaking other vehicles › R215 – Overtaking by goods vehicle prohibited sign",
+  "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Sign R214 is the Overtaking prohibited sign, featuring a red border and diagonal, black symbol, and white background.",
+   "anchor": "Overtaking prohibited sign: | R214 | COLOURS:",
+   "section": "2.9 Overtaking other vehicles › R214 – Overtaking prohibited sign (page 9)"
+  },
+  {
+   "id": "r2",
+   "rule": "Sign R214 dictates that a driver must not overtake another vehicle travelling in the same direction.",
+   "anchor": "indicates to the driver of a vehicle that he or she shall not overtake another vehicle",
+   "section": "2.9 Overtaking other vehicles › R214 – Overtaking prohibited sign (page 9)"
+  },
+  {
+   "id": "r3",
+   "rule": "The overtaking prohibition for sign R214 is effective for a distance of 500 metres beyond the sign.",
+   "anchor": "the prohibition on overtaking is effective for a distance of 500 metres beyond such sign.",
+   "section": "2.9 Overtaking other vehicles › R214 – Overtaking prohibited sign (page 9)"
+  },
+  {
+   "id": "r4",
+   "rule": "Sign R215 is the Overtaking by goods vehicle prohibited sign, with a red border/diagonal, black symbol, and white background.",
+   "anchor": "Overtaking by goods vehicle prohibited sign: R215",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r5",
+   "rule": "Sign R215 dictates that a goods vehicle driver must not overtake another goods vehicle going in the same direction.",
+   "anchor": "indicates to the driver of a goods vehicle that he or she shall not overtake another goods vehicle",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r6",
+   "rule": "The overtaking prohibition for sign R215 is effective for a distance of 500 metres beyond the sign.",
+   "anchor": "the prohibition on overtaking is effective for a distance of 500 metres beyond such sign.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r7",
+   "rule": "Fight the obsession to overtake just for the sake of it.",
+   "anchor": "The desire to overtake for the sake of it can become an obsession. FIGHT IT.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r8",
+   "rule": "If you have a good reason to overtake another vehicle, normally you must pass it only on its right.",
+   "anchor": "pass it only on its RIGHT.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r9",
+   "rule": "You may pass on the left if your side of the road has two or more traffic lanes.",
+   "anchor": "if your side of the road has two or more traffic lanes;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r10",
+   "rule": "You may pass on the left if the driver ahead has signalled that they are turning right.",
+   "anchor": "if the driver ahead has signalled that he or she is turning right.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r11",
+   "rule": "When passing on the left, you must not encroach on the shoulder of the road.",
+   "anchor": "you should not do so if it means encroaching on the shoulder of the road",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r12",
+   "rule": "When passing on the left, the full width of the traffic lane must be clear; do not encroach on an occupied lane.",
+   "anchor": "or if the full width of the traffic lane on your left is not clear",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r13",
+   "rule": "Passing on the left does not exempt you from the rules governing your approach and entry into road junctions.",
+   "anchor": "none of these circumstances in any way exempts you from the rules governing your approach to road junctions",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r14",
+   "rule": "Never overtake on the road shoulders.",
+   "anchor": "Do not overtake on the road shoulders.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r15",
+   "rule": "Do not \"jump\" lanes, and always ensure the road is completely clear.",
+   "anchor": "Do not \"jump\" lanes. Make sure the road is clear.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r16",
+   "rule": "Do not move out to overtake before confirming that the road ahead is clear of traffic.",
+   "anchor": "you have seen that the road ahead is clear of traffic;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r17",
+   "rule": "Take all precautions for changing lanes before you move either left or right to overtake.",
+   "anchor": "you have taken all the precautions for changing lanes;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r18",
+   "rule": "You must warn the driver ahead that you want to pass them before you initiate overtaking.",
+   "anchor": "you have warned the driver ahead that you want to pass him or her;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r19",
+   "rule": "Check the speed of the vehicle ahead and ensure you can overtake successfully without excessive speed or causing danger.",
+   "anchor": "satisfied yourself that you can successfully overtake without resorting to excessive speed",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r20",
+   "rule": "You must not assume that the driver ahead of you will slow down to let you pass.",
+   "anchor": "You must not assume that the driver ahead will slow down.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r21",
+   "rule": "It is solely your responsibility to ensure you overtake safely, regardless of encouraging signals from others.",
+   "anchor": "It is your responsibility to ensure that you overtake safely. Encouraging or reassuring signals",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r22",
+   "rule": "Before overtaking, move gradually into position and check your rear view mirror to verify the road is clear.",
+   "anchor": "move gradually into the proper position well before you actually start to overtake whilst also checking your rear view mirror.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r23",
+   "rule": "To execute the pass safely, check your blind spot, signal right, move into the right lane, accelerate, and pass.",
+   "anchor": "check your blind spot, signal right, move into the right lane, accelerate and pass.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r24",
+   "rule": "Once past, get completely ahead of the overtaken vehicle and then ease gently back to the left.",
+   "anchor": "Get ahead and then ease gently back to the left.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r25",
+   "rule": "If the road is not clear, leave yourself enough space to abort the pass and return to the left.",
+   "anchor": "If it is not, you will have left yourself enough room to return to your position on the left.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r26",
+   "rule": "Never overtake in the face of oncoming traffic.",
+   "anchor": "in the face of oncoming traffic;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r27",
+   "rule": "Never overtake where road markings or other traffic controls forbid it.",
+   "anchor": "where road markings or some other traffic control forbid it;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r28",
+   "rule": "Never overtake when visibility is poor (dust, rain, mist, smoke) or on/approaching blind corners and blind rises.",
+   "anchor": "when visibility is bad (in dust, rain, mist, smoke), and on or approaching blind corners or blind rises.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r29",
+   "rule": "Never overtake a vehicle that has slowed down or stopped to yield to pedestrians or other traffic.",
+   "anchor": "another vehicle that has slowed down or stopped to let pedestrians or other traffic pass;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r30",
+   "rule": "Never overtake on or when approaching restrictions to traffic flow, such as bridges, flyovers, or tunnels.",
+   "anchor": "on or approaching restrictions to traffic flow, such as bridges, flyovers, tunnels, etc.;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r31",
+   "rule": "Never overtake on or approaching level crossings.",
+   "anchor": "on or approaching level crossings;",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  },
+  {
+   "id": "r32",
+   "rule": "Never overtake at pedestrian crossings.",
+   "anchor": "at pedestrian crossings.",
+   "section": "2.9 Overtaking other vehicles › Overtaking by goods vehicle prohibited sign: R215 (page 10)"
+  }
+ ],
+ "minutes_target": 6,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Overtaking Safely",
+   "subheading": "Fight the obsession to overtake unnecessarily.",
+   "narration": "Driving in Harare, the urge to overtake every slow kombi can become an obsession. The code says you must fight it. Only pass when you have a very good reason.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0401/25dea59c5a7e.mp3",
+   "duration": 10.22
+  },
+  {
+   "type": "scenario",
+   "preset": "overtaking",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Wait for a clear road",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Pass strictly on the right",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Ease back left safely",
+     "tone": "good"
+    }
+   ],
+   "narration": "If you have a good reason to overtake, the standard rule is to pass the other vehicle on its right. Make absolutely certain you can do this without endangering yourself or others.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l0401/b0f45d648231.mp3",
+   "duration": 9.86
+  },
+  {
+   "type": "question",
+   "question": "When may you pass a vehicle on the left?",
+   "options": [
+    "When there are two or more lanes",
+    "At any intersection",
+    "If they drive too slowly"
+   ],
+   "answer_index": 0,
+   "narration": "The highway code says passing on the right is the general rule. But are there exceptions? Think about when you might pass a vehicle on its left side.",
+   "reveal_narration": "The rule can be relaxed. The code allows passing on the left if your side of the road has two or more traffic lanes going in the same direction.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0401/8a33bbd60e9a.mp3",
+   "duration": 8.45,
+   "reveal_audio": "lessons/l0401/3625450100ae.mp3",
+   "reveal_duration": 6.6
+  },
+  {
+   "type": "compare",
+   "heading": "Passing on the Left",
+   "wrong": {
+    "title": "Guessing Intentions",
+    "text": "Do not pass left just because a car is slowing down."
+   },
+   "right": {
+    "title": "Clear Signals",
+    "text": "Pass left only if the driver ahead signals they are turning right."
+   },
+   "narration": "Another time you may pass on the left is if the driver ahead signals they are turning right. Make sure the road is clear before sliding past a turning ZUPCO bus.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l0401/1ba0c31f2cc3.mp3",
+   "duration": 8.71
+  },
+  {
+   "type": "dodont",
+   "heading": "Left-Passing Warnings",
+   "do": [
+    "Ensure full lane width is clear",
+    "Stay fully within your lane"
+   ],
+   "dont": [
+    "Encroach on the road shoulder",
+    "Encroach on an occupied lane"
+   ],
+   "narration": "If you do pass on the left, the code issues a strict warning. You must never encroach on the shoulder of the road. Ensure the full width of the left lane is clear so you don't encroach on an occupied lane.",
+   "covers": [
+    "r11",
+    "r12",
+    "r14"
+   ],
+   "audio": "lessons/l0401/95ee8891f000.mp3",
+   "duration": 11.26
+  },
+  {
+   "type": "rule",
+   "quote": "that none of these circumstances in any way exempts you from the rules governing your approach to road junctions and entry into them.",
+   "section": "2.9 Overtaking other vehicles",
+   "narration": "Passing on the left does not mean you can ignore other rules. The code says none of these circumstances exempts you from the rules for approaching and entering road junctions.",
+   "covers": [
+    "r13"
+   ],
+   "audio": "lessons/l0401/9761cd569dc6.mp3",
+   "duration": 9.53
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r214-overtaking-prohibited-sign",
+   "facts": [
+    "Red border and diagonal slash",
+    "Black semi-matt symbol",
+    "White background",
+    "No overtaking vehicles in the same direction"
+   ],
+   "narration": "This is the Overtaking prohibited sign, featuring a red border, diagonal slash, black symbol, and white background. It clearly indicates you shall not overtake another vehicle travelling in the same direction.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0401/5bc24f8bf141.mp3",
+   "duration": 11.4
+  },
+  {
+   "type": "exam",
+   "question_id": "q113",
+   "narration": "You will likely see this picture on your VID test. Because of the red diagonal line striking through the two black cars, the correct answer is Overtaking prohibited. You must obey this sign strictly on our major roads.",
+   "audio": "lessons/l0401/50891ee39a25.mp3",
+   "duration": 12.31
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r215-overtaking-by-goods-vehicle-prohibited-sign",
+   "facts": [
+    "Red border and diagonal slash",
+    "Black goods vehicle symbol",
+    "Prohibits goods vehicles overtaking goods vehicles"
+   ],
+   "narration": "This similar sign is the Overtaking by goods vehicle prohibited sign. It dictates that a goods vehicle driver must not overtake another goods vehicle going in the same direction.",
+   "covers": [
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l0401/18a50de4a683.mp3",
+   "duration": 9.0
+  },
+  {
+   "type": "exam",
+   "question_id": "q112",
+   "narration": "Here is how it appears in the test. The picture highlights trucks. The correct answer is that goods vehicles may not overtake another goods vehicle. It is a vital rule for truck drivers to remember.",
+   "audio": "lessons/l0401/e6b2d87a03ff.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "number",
+   "value": "500",
+   "unit": "metres",
+   "caption": "Prohibition distance",
+   "narration": "How long do these rules apply? For both the standard and goods vehicle signs, the code states the prohibition on overtaking is effective for a distance of 500 metres beyond the sign.",
+   "covers": [
+    "r3",
+    "r6"
+   ],
+   "audio": "lessons/l0401/f4f93462d30c.mp3",
+   "duration": 10.06
+  },
+  {
+   "type": "points",
+   "heading": "Before You Move Out",
+   "items": [
+    {
+     "icon": "eye",
+     "text": "See that the road ahead is clear"
+    },
+    {
+     "icon": "hand",
+     "text": "Take lane change precautions"
+    },
+    {
+     "icon": "light",
+     "text": "Warn the driver ahead"
+    }
+   ],
+   "narration": "Do not move left or right to overtake before checking that the road ahead is completely clear of traffic. Take all precautions for changing lanes, and ensure you warn the driver ahead that you want to pass.",
+   "covers": [
+    "r16",
+    "r17",
+    "r18"
+   ],
+   "audio": "lessons/l0401/34d43ac89b90.mp3",
+   "duration": 11.66
+  },
+  {
+   "type": "question",
+   "question": "What must you consider about your speed before overtaking?",
+   "options": [
+    "You must hit maximum speed",
+    "Ensure you don't need excessive speed",
+    "Keep the exact same speed"
+   ],
+   "answer_index": 1,
+   "narration": "You are stuck behind a slow truck. Before you swing out, what must you consider about your speed and lane positioning? Take a moment to think.",
+   "reveal_narration": "The code warns: do not jump lanes. Ensure the road is clear, check their speed, and satisfy yourself you can successfully overtake without resorting to excessive speed or causing danger.",
+   "covers": [
+    "r15",
+    "r19"
+   ],
+   "audio": "lessons/l0401/b9c27a1bf8e2.mp3",
+   "duration": 8.57,
+   "reveal_audio": "lessons/l0401/f6a50a85d6e5.mp3",
+   "reveal_duration": 11.3
+  },
+  {
+   "type": "scenario",
+   "preset": "lane_change",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Check rear view mirror",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Move out gradually",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Reassure road is clear",
+     "tone": "good"
+    }
+   ],
+   "narration": "When it is safe, move gradually into the proper position well before you start to overtake. While doing this, check your rear view mirror. This reassures you that the road behind and ahead is still clear.",
+   "covers": [
+    "r22"
+   ],
+   "audio": "lessons/l0401/8abd520066b9.mp3",
+   "duration": 11.16
+  },
+  {
+   "type": "steps",
+   "heading": "Executing the Pass",
+   "steps": [
+    "Check your blind spot",
+    "Signal right and move into the right lane",
+    "Accelerate and pass",
+    "Ease gently back to the left"
+   ],
+   "narration": "To execute the pass, check your blind spot, signal right, move to the right lane, accelerate, and pass. Once past, get completely ahead of the vehicle, then ease gently back left. Do not hog the road.",
+   "covers": [
+    "r23",
+    "r24"
+   ],
+   "audio": "lessons/l0401/2b1f0c3265e1.mp3",
+   "duration": 12.79
+  },
+  {
+   "type": "compare",
+   "heading": "What if the road is not clear?",
+   "wrong": {
+    "title": "Force the Pass",
+    "text": "Do not force your way past the vehicle."
+   },
+   "right": {
+    "title": "Abort the Pass",
+    "text": "Leave enough room to return to the left."
+   },
+   "narration": "What if you start to move out and realize the road isn't clear? The code says you must leave yourself enough room to safely abort the pass and return to your position on the left.",
+   "covers": [
+    "r25"
+   ],
+   "audio": "lessons/l0401/3bd6b20cb1c4.mp3",
+   "duration": 8.81
+  },
+  {
+   "type": "question",
+   "question": "The driver ahead flashes their indicator to say it's clear. Can you go?",
+   "options": [
+    "Yes, they can see better",
+    "No, it is solely your responsibility",
+    "Yes, but blow your horn first"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine a kombi driver flashes their indicator to tell you the road is clear. Does this mean you can just hit the accelerator and go?",
+   "reveal_narration": "No! It is your responsibility entirely to ensure you overtake safely. Encouraging signals do not relieve you of this responsibility. Furthermore, you must never assume the driver ahead will slow down for you.",
+   "covers": [
+    "r20",
+    "r21"
+   ],
+   "audio": "lessons/l0401/591e06082c8a.mp3",
+   "duration": 6.96,
+   "reveal_audio": "lessons/l0401/5e126d43a3ff.mp3",
+   "reveal_duration": 12.79
+  },
+  {
+   "type": "dodont",
+   "heading": "Never Overtake Here",
+   "do": [
+    "Wait for safe passing zones",
+    "Obey solid white lines"
+   ],
+   "dont": [
+    "Overtake facing oncoming traffic",
+    "Ignore traffic controls"
+   ],
+   "narration": "There are places you must never overtake. Never overtake in the face of oncoming traffic. You must also stay in your lane where road markings, or other traffic controls, forbid overtaking.",
+   "covers": [
+    "r26",
+    "r27"
+   ],
+   "audio": "lessons/l0401/932dba8542b0.mp3",
+   "duration": 10.34
+  },
+  {
+   "type": "scenario",
+   "preset": "no_overtaking_bend",
+   "weather": "rain",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Bad visibility ahead",
+     "tone": "bad"
+    },
+    {
+     "at": 0.5,
+     "text": "Stay behind the truck",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Oncoming traffic passes safely",
+     "tone": "good"
+    }
+   ],
+   "narration": "Never overtake when visibility is bad, like in dust, rain, mist, or smoke. The same rule applies on or approaching blind corners or blind rises. If you cannot see, do not attempt to overtake.",
+   "covers": [
+    "r28"
+   ],
+   "audio": "lessons/l0401/eb25a9eb345c.mp3",
+   "duration": 12.26
+  },
+  {
+   "type": "rule",
+   "quote": "another vehicle that has slowed down or stopped to let pedestrians or other traffic pass;",
+   "section": "2.9 Overtaking other vehicles",
+   "narration": "Imagine a car stopped at a zebra crossing in Bulawayo. The code clearly states you must never overtake a vehicle that has slowed down or stopped to let pedestrians or other traffic pass.",
+   "covers": [
+    "r29"
+   ],
+   "audio": "lessons/l0401/8fbe6c21aee2.mp3",
+   "duration": 9.24
+  },
+  {
+   "type": "points",
+   "heading": "More Prohibited Areas",
+   "items": [
+    {
+     "icon": "road",
+     "text": "Bridges and flyovers"
+    },
+    {
+     "icon": "night",
+     "text": "Tunnels"
+    },
+    {
+     "icon": "train",
+     "text": "Level crossings"
+    },
+    {
+     "icon": "pedestrian",
+     "text": "Pedestrian crossings"
+    }
+   ],
+   "narration": "Finally, never overtake on or approaching restrictions to traffic flow. This includes bridges, flyovers, and tunnels. You must also never pass on or approaching level crossings, and never overtake at pedestrian crossings.",
+   "covers": [
+    "r30",
+    "r31",
+    "r32"
+   ],
+   "audio": "lessons/l0401/ea3dfb59f392.mp3",
+   "duration": 12.41
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Fight the obsession to overtake unnecessarily",
+    "Usually pass vehicles only on the right",
+    "Ensure the road ahead is completely clear",
+    "Take full responsibility for your own safety",
+    "Never overtake when visibility is poor"
+   ],
+   "narration": "Remember to always fight the obsession to overtake unnecessarily. Pass on the right, ensure the road is absolutely clear, and take full responsibility. Never overtake when visibility is poor or near junctions and crossings!",
+   "covers": [],
+   "audio": "lessons/l0401/fae31abe4ac3.mp3",
+   "duration": 13.34
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the standard rule for the side on which to overtake another vehicle?",
+   "options": [
+    "On its right",
+    "On its left",
+    "Whichever side has fewer potholes"
+   ],
+   "answer_index": 0,
+   "why": "The code says if you have a good reason to overtake another vehicle, pass it only on its right.",
+   "section": "2.9 Overtaking other vehicles"
+  },
+  {
+   "question": "What is the distance for which an overtaking prohibited sign is effective?",
+   "options": [
+    "100 metres beyond the sign",
+    "500 metres beyond the sign",
+    "Until the next intersection"
+   ],
+   "answer_index": 1,
+   "why": "The code says the prohibition on overtaking is effective for a distance of 500 metres beyond such sign.",
+   "section": "2.9 Overtaking other vehicles"
+  },
+  {
+   "question": "If another driver gives you an encouraging signal to pass, who is responsible for your safety?",
+   "options": [
+    "The driver who signaled",
+    "Shared responsibility between both drivers",
+    "It is solely your responsibility"
+   ],
+   "answer_index": 2,
+   "why": "The code says it is your responsibility to ensure that you overtake safely, and encouraging signals in no way relieve you of this.",
+   "section": "2.9 Overtaking other vehicles"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "When are you allowed to pass a vehicle on the left?",
+   "back": "If your side has two or more lanes, or the driver ahead is turning right."
+  },
+  {
+   "front": "Can you overtake on the road shoulders?",
+   "back": "No, you must never overtake on the road shoulders."
+  },
+  {
+   "front": "What must you check to ensure you don't need excessive speed to pass?",
+   "back": "Check the speed of the vehicle ahead of you."
+  },
+  {
+   "front": "What should you do if visibility is bad due to dust, rain, or mist?",
+   "back": "Never attempt to overtake. If you can't see, do not overtake."
+  },
+  {
+   "front": "What does this sign mean?",
+   "back": "Overtaking prohibited sign. You shall not overtake vehicles travelling in the same direction.",
+   "sign": "r214-overtaking-prohibited-sign"
+  },
+  {
+   "front": "What must you do if a vehicle has stopped to let pedestrians pass?",
+   "back": "Never overtake a vehicle that has slowed down or stopped for pedestrians."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

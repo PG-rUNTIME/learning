@@ -1,0 +1,399 @@
+{
+ "id": "l0203",
+ "module_id": "m02",
+ "title": "Lanes and being overtaken",
+ "summary": "Learners will understand how to safely change lanes, signal intentions, check blind spots, and properly assist other vehicles that wish to overtake.",
+ "sections": [
+  "2.5 Keep to your lane",
+  "2.6 When vehicles wish to overtake you"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Choose the correct lane for your route and stay in it unless you have a good reason to change.",
+   "anchor": "choose the proper lane for your route and stay in it",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "id": "r2",
+   "rule": "Do not cut between lanes, even if the traffic in your current lane has slowed down.",
+   "anchor": "Do not cut in from one lane to another, even if",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "id": "r3",
+   "rule": "Before changing lanes, ensure it is safe to do so and will not inconvenience other traffic.",
+   "anchor": "make sure that it is safe to do so, and will not inconvenience",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "id": "r4",
+   "rule": "Check following traffic and signal your intention to move left or right before changing lanes.",
+   "anchor": "check on the position of the following traffic, give the signal",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "id": "r5",
+   "rule": "Ensure that your signal to change lanes has been understood by others before you move over.",
+   "anchor": "be sure that your signal has been understood before you move over",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "id": "r6",
+   "rule": "You must always check your blind spot before changing your lane or position on the road.",
+   "anchor": "ensure that you always check your blind spot before you do so",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "id": "r7",
+   "rule": "You must frequently glance in your rear-view mirror to be aware if a vehicle behind wants to overtake you.",
+   "anchor": "frequently glancing in your rear-view mirror, as you always should",
+   "section": "2.6 When vehicles wish to overtake you"
+  },
+  {
+   "id": "r8",
+   "rule": "Allow following drivers the opportunity to overtake by carefully moving your vehicle to the left.",
+   "anchor": "Give the driver the opportunity to do so by moving carefully over to the left.",
+   "section": "2.6 When vehicles wish to overtake you"
+  },
+  {
+   "id": "r9",
+   "rule": "Signal that you are ready to be overtaken only if the road ahead is clear and there is enough space in front of you.",
+   "anchor": "you may signal that you are ready to be overtaken",
+   "section": "2.6 When vehicles wish to overtake you"
+  },
+  {
+   "id": "r10",
+   "rule": "Never accelerate when being overtaken, as it causes misjudgments and exposes both drivers to serious danger.",
+   "anchor": "Never accelerate while you are being overtaken, as you will cause",
+   "section": "2.6 When vehicles wish to overtake you"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Sharing the Road: Lanes and Overtaking",
+   "subheading": "Ever been cut off by a kombi swapping lanes?",
+   "narration": "Ever had your heart jump when a vehicle suddenly cuts in front of you in heavy Harare traffic? Changing lanes and overtaking are where many drivers make dangerous mistakes. Let us see what the law actually requires.",
+   "covers": [],
+   "audio": "lessons/l0203/f54a81bd641b.mp3",
+   "duration": 11.54
+  },
+  {
+   "type": "rule",
+   "quote": "If your side of the road is divided into traffic lanes by road markings, choose the proper lane for your route and stay in it until you have good reason to move to another.",
+   "section": "2.5 Keep to your lane",
+   "narration": "Pick the right lane for your route early on. Once you are there, stay put. Do not cut in from one lane to another, even if traffic in your current lane has slowed down. Patience keeps the traffic flowing.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0203/474be9825dff.mp3",
+   "duration": 10.9
+  },
+  {
+   "type": "scenario",
+   "preset": "lane_change",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Check following traffic",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Signal intention clearly",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Check blind spot",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you do have a good reason to change your position on the road, preparation is everything. Make sure it is safe and will not inconvenience others. You must check the position of the following traffic and give a clear signal first.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l0203/91071e7c435e.mp3",
+   "duration": 12.17
+  },
+  {
+   "type": "steps",
+   "heading": "Changing Lanes Safely",
+   "steps": [
+    "Check that it is safe to move",
+    "Check position of following traffic",
+    "Give a clear left or right signal",
+    "Ensure your signal is understood",
+    "Check your blind spot before moving"
+   ],
+   "narration": "Your signal means either 'I am going to move over to the left' or 'right'. But just flashing the indicator is not enough. The code says you must be sure your signal is understood by other drivers before moving. And always check your blind spot!",
+   "covers": [
+    "r4",
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0203/6c7ae5be54b3.mp3",
+   "duration": 14.06
+  },
+  {
+   "type": "exam",
+   "question_id": "q119",
+   "narration": "Here is a real VID question. When changing lanes, what exactly is the procedure? The highway code requires making sure it is safe to do so. You must check following traffic, signal your intention, and check your blind spot before you move over.",
+   "covers": [
+    "r4",
+    "r6"
+   ],
+   "audio": "lessons/l0203/b54b5d22b3db.mp3",
+   "duration": 14.57
+  },
+  {
+   "type": "dodont",
+   "heading": "When Others Want to Pass",
+   "do": [
+    "Glance frequently in rear-view mirror",
+    "Move carefully over to the left",
+    "Allow following drivers to overtake"
+   ],
+   "dont": [
+    "Ignore the traffic behind you",
+    "Block faster vehicles",
+    "Accelerate while being passed"
+   ],
+   "narration": "You should frequently glance in your rear-view mirror as you drive. If you see a vehicle behind wanting to overtake you, give them the chance. Carefully move over to the left. Do not be stubborn; let them pass safely.",
+   "covers": [
+    "r7",
+    "r8"
+   ],
+   "audio": "lessons/l0203/11a7959a76cb.mp3",
+   "duration": 11.57
+  },
+  {
+   "type": "question",
+   "question": "When can you signal to a driver behind that you are ready to be overtaken?",
+   "options": [
+    "When they hoot or flash their lights",
+    "If the way ahead is clear with sufficient space",
+    "As soon as you move slightly to the left"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine a heavy transport truck is right behind you on the highway to Bulawayo. You want to tell them it is safe to pass. What conditions must be met first before you signal?",
+   "reveal_narration": "The code says you may signal only if the way ahead is entirely clear. There must also be sufficient space in front of your vehicle for them to safely move back left after passing you.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0203/47049125eb6c.mp3",
+   "duration": 9.34,
+   "reveal_audio": "lessons/l0203/45928b078468.mp3",
+   "reveal_duration": 9.82
+  },
+  {
+   "type": "scenario",
+   "preset": "being_overtaken",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Check rear-view mirror",
+     "tone": "good"
+    },
+    {
+     "at": 0.5,
+     "text": "Move left for the faster car",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Maintain steady speed",
+     "tone": "good"
+    }
+   ],
+   "narration": "Watch this driver. They see a faster car in their rear-view mirror. They move left and keep a steady speed. Never accelerate while you are being overtaken. This simple act of courtesy prevents deadly highway collisions.",
+   "covers": [
+    "r7",
+    "r8",
+    "r10"
+   ],
+   "audio": "lessons/l0203/18d493fe58c2.mp3",
+   "duration": 12.7
+  },
+  {
+   "type": "points",
+   "heading": "Dangers of Accelerating",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Causes the other driver to misjudge distances"
+    },
+    {
+     "icon": "clock",
+     "text": "Forces them to mistime their operation"
+    },
+    {
+     "icon": "x",
+     "text": "Exposes both of you to serious danger"
+    }
+   ],
+   "narration": "Speeding up when someone is trying to pass you is incredibly reckless. The highway code warns this causes the other driver to misjudge distances and mistime their maneuver. You expose both of you to serious danger.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l0203/70a5baac351f.mp3",
+   "duration": 11.33
+  },
+  {
+   "type": "exam",
+   "question_id": "q388",
+   "narration": "Let us look at another exam question about changing direction. Before you move from your lane, you cannot just guess. The official rule states you must indicate your intention before acting, and make sure that it is safe to do so before making your move.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l0203/cf016a77049b.mp3",
+   "duration": 15.0
+  },
+  {
+   "type": "compare",
+   "heading": "Lane Discipline",
+   "wrong": {
+    "title": "Cutting In",
+    "text": "Swapping lanes constantly just because your current lane has slowed down."
+   },
+   "right": {
+    "title": "Staying Put",
+    "text": "Choosing the proper lane for your route and staying in it."
+   },
+   "narration": "Patience is your best friend in traffic. Cutting in from one lane to another because your side slowed down is unsafe and goes against the rules. Choose the proper lane for your route early and stay there until you have a real reason to move.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0203/41a720fad2be.mp3",
+   "duration": 12.82
+  },
+  {
+   "type": "question",
+   "question": "What must you always check before moving left or right from your stream of traffic?",
+   "options": [
+    "The vehicle's fuel gauge",
+    "Your blind spot",
+    "The oncoming traffic's speed"
+   ],
+   "answer_index": 1,
+   "narration": "You checked your mirrors and turned on your indicator. Are you ready to steer into the next lane? Think carefully about what your mirrors cannot show you.",
+   "reveal_narration": "You must always check your blind spot before you change your position on the road! The rear-view mirrors cannot see everything, especially motorcycles or small vehicles right beside your rear doors.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0203/cedb1fcd4bbe.mp3",
+   "duration": 7.73,
+   "reveal_audio": "lessons/l0203/f0e8b6d512d0.mp3",
+   "reveal_duration": 9.94
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Stay in your lane; do not cut in.",
+    "Always signal and check your blind spot.",
+    "Ensure your signal is understood.",
+    "Check rear-view mirror frequently.",
+    "Move left to let others overtake.",
+    "Never accelerate when being overtaken."
+   ],
+   "narration": "Let us lock in what we learned today. Stick to your lane, always check that blind spot, and make sure your signals are understood. When a car wants to pass, move left and never speed up. Share the road safely!",
+   "covers": [
+    "r1",
+    "r2",
+    "r4",
+    "r6",
+    "r8",
+    "r10"
+   ],
+   "audio": "lessons/l0203/db3b55974b39.mp3",
+   "duration": 12.26
+  }
+ ],
+ "checks": [
+  {
+   "question": "Why should you never accelerate while being overtaken?",
+   "options": [
+    "It wastes fuel unnecessarily.",
+    "It causes the other driver to misjudge distances and mistime the operation.",
+    "It breaks the speed limit of the road."
+   ],
+   "answer_index": 1,
+   "why": "The highway code explicitly states that accelerating causes the overtaking driver to misjudge distances and mistime their operation, exposing both of you to serious danger.",
+   "section": "2.6 When vehicles wish to overtake you"
+  },
+  {
+   "question": "If traffic in your current lane has slowed down, what does the Highway Code advise?",
+   "options": [
+    "Honk your horn to speed them up.",
+    "Quickly cut into a faster moving lane.",
+    "Do not cut in from one lane to another."
+   ],
+   "answer_index": 2,
+   "why": "The code strictly warns: 'Do not cut in from one lane to another, even if the traffic in your lane has slowed down.'",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "question": "What must you be sure of regarding your signal before changing lanes?",
+   "options": [
+    "That it has been flashing for at least 10 seconds.",
+    "That it has been understood by other traffic.",
+    "That it is visible to oncoming traffic."
+   ],
+   "answer_index": 1,
+   "why": "Before you move over, the code states you must 'be sure that your signal has been understood'.",
+   "section": "2.5 Keep to your lane"
+  },
+  {
+   "question": "How do you become aware if a vehicle behind wants to overtake you?",
+   "options": [
+    "By frequently glancing in your rear-view mirror.",
+    "By waiting for them to flash their headlights.",
+    "By listening for their engine noise."
+   ],
+   "answer_index": 0,
+   "why": "The code says you will be aware a vehicle wants to overtake 'by frequently glancing in your rear-view mirror, as you always should'.",
+   "section": "2.6 When vehicles wish to overtake you"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What must you check before changing your position on the road?",
+   "back": "Your blind spot."
+  },
+  {
+   "front": "What should you do if traffic in your lane slows down?",
+   "back": "Stay in your lane; do not cut into another lane."
+  },
+  {
+   "front": "How do you give a driver behind the opportunity to overtake?",
+   "back": "By carefully moving over to the left."
+  },
+  {
+   "front": "What are the two conditions for signalling that you are ready to be overtaken?",
+   "back": "The way ahead is clear, and there is sufficient space in front of you."
+  },
+  {
+   "front": "What is the danger of accelerating while being overtaken?",
+   "back": "It causes the other driver to misjudge distances and mistime their operation."
+  },
+  {
+   "front": "What must you ensure about your signal before changing lanes?",
+   "back": "You must be sure that your signal has been understood by other traffic."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

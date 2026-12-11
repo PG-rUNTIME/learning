@@ -1,0 +1,410 @@
+{
+ "id": "l0703",
+ "module_id": "m07",
+ "title": "Passengers, refuelling and pushing vehicles",
+ "summary": "Learners will understand the strict rules for safely refuelling, the ban on pushing vehicles, and the safety obligations of passengers in both private cars and public transport.",
+ "sections": [
+  "2.11 Refuelling",
+  "2.11 Refuelling › Pushing other vehicles",
+  "8. Rules for passengers"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "You must switch off your engine when you stop to refuel your vehicle.",
+   "anchor": "If you stop to refuel, switch off your engine",
+   "section": "2.11 Refuelling (page 11)"
+  },
+  {
+   "id": "r2",
+   "rule": "Do not strike matches or smoke while at the petrol pumps.",
+   "anchor": "do not strike matches or smoke while at the petrol pumps.",
+   "section": "2.11 Refuelling (page 11)"
+  },
+  {
+   "id": "r3",
+   "rule": "The use of cellular phones is prohibited while at a filling station.",
+   "anchor": "Do not use cellular phones while at a filling station.",
+   "section": "2.11 Refuelling (page 11)"
+  },
+  {
+   "id": "r4",
+   "rule": "It is illegal to push other vehicles with your own vehicle.",
+   "anchor": "The law does not permit you to push other vehicles",
+   "section": "2.11 Refuelling › Pushing other vehicles (page 11)"
+  },
+  {
+   "id": "r5",
+   "rule": "You must always wear a safety belt in vehicles if one is fitted.",
+   "anchor": "You MUST always wear a safety belt in vehicles",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r6",
+   "rule": "Holders of valid medical exemption certificates are exempt from the safety belt requirement.",
+   "anchor": "Exemptions are allowed for holders of valid medical exemption certificates.",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r7",
+   "rule": "Child restraints must be used if they are fitted in the vehicle.",
+   "anchor": "Use child restraints, where these are fitted.",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r8",
+   "rule": "Do not throw litter through the window; all litter must be disposed of properly after disembarking.",
+   "anchor": "You MUST NOT throw any litter through the window.",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r9",
+   "rule": "Passengers must avoid distracting the driver.",
+   "anchor": "Avoid distracting the driver. Avoid hanging",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r10",
+   "rule": "Passengers must avoid hanging out of the vehicle's windows.",
+   "anchor": "Avoid hanging out of windows.",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r11",
+   "rule": "Never take hold of the steering mechanism while the driver is operating the vehicle.",
+   "anchor": "Do not take hold of the steering mechanism",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r12",
+   "rule": "You must not board a long-distance bus as a standing passenger.",
+   "anchor": "Do not board a long-distance bus as a standing passenger.",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r13",
+   "rule": "Do not board public service vehicles at undesignated points.",
+   "anchor": "Do not board public service vehicles at undesignated points.",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r14",
+   "rule": "Always disembark from a vehicle on the near side, which is the left side.",
+   "anchor": "Always disembark on the near side (left).",
+   "section": "8. Rules for passengers (page 18)"
+  },
+  {
+   "id": "r15",
+   "rule": "Do not disembark from a vehicle while it is in motion.",
+   "anchor": "Do not disembark whilst the vehicle is in motion.",
+   "section": "8. Rules for passengers (page 18)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Passengers & Refuelling",
+   "subheading": "Filling up and catching a ride in Zimbabwe.",
+   "narration": "You pull into a busy filling station in Harare, or wave down a kombi to get home. What you do next matters. Let us examine the strict rules for passengers and refuelling.",
+   "covers": [],
+   "audio": "lessons/l0703/4668cd29badd.mp3",
+   "duration": 9.65
+  },
+  {
+   "type": "dodont",
+   "heading": "At the Filling Station",
+   "do": [
+    "Switch off your engine"
+   ],
+   "dont": [
+    "Strike matches or smoke",
+    "Use cellular phones"
+   ],
+   "narration": "When you stop at a petrol pump, you must switch off your engine. The code strictly forbids striking matches, smoking, or using cellular phones at a filling station. One spark can cause a massive fire.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l0703/e7909a9b9aac.mp3",
+   "duration": 12.05
+  },
+  {
+   "type": "exam",
+   "question_id": "q091",
+   "narration": "This test question asks what you must do when filling your tank. The code clearly states you must switch off the engine. Leaving it running risks a catastrophic fire, making that the only correct answer.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0703/5da7328809f6.mp3",
+   "duration": 11.18
+  },
+  {
+   "type": "scenario",
+   "preset": "breakdown",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Vehicle breaks down",
+     "tone": "bad"
+    },
+    {
+     "at": 0.7,
+     "text": "Do not push with your car",
+     "tone": "bad"
+    }
+   ],
+   "narration": "If a friend's car breaks down on the road to Bulawayo, you might think you can push them with your car bumper. The law does not permit you to push other vehicles with your vehicle.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0703/a524986a3c75.mp3",
+   "duration": 8.59
+  },
+  {
+   "type": "points",
+   "heading": "Buckle Up",
+   "items": [
+    {
+     "icon": "seatbelt",
+     "text": "Always wear a safety belt if fitted"
+    },
+    {
+     "icon": "child",
+     "text": "Use child restraints where fitted"
+    },
+    {
+     "icon": "licence",
+     "text": "Medical exemption certificates are allowed"
+    }
+   ],
+   "narration": "If a vehicle has safety belts, the code says you must always wear them. You must also use child restraints if they are fitted. Exemptions are allowed for holders of valid medical exemption certificates.",
+   "covers": [
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0703/697ece348ce9.mp3",
+   "duration": 10.22
+  },
+  {
+   "type": "question",
+   "question": "What is a passenger strictly forbidden from doing while the vehicle is in motion?",
+   "options": [
+    "Looking out the side window",
+    "Taking hold of the steering mechanism",
+    "Talking quietly to other passengers"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you are sitting next to a driver in heavy traffic. What action must you absolutely avoid taking? Think about who must control the car.",
+   "reveal_narration": "The code warns that you must never take hold of the steering mechanism while the driver is driving. Passengers must avoid distracting the driver, so the person behind the wheel has total control.",
+   "covers": [
+    "r9",
+    "r11"
+   ],
+   "audio": "lessons/l0703/eae70d4b3cae.mp3",
+   "duration": 8.11,
+   "reveal_audio": "lessons/l0703/837b6569c95e.mp3",
+   "reveal_duration": 10.56
+  },
+  {
+   "type": "rule",
+   "quote": "You MUST NOT throw any litter through the window. All litter should be disposed of appropriately upon disembarking.",
+   "section": "8. Rules for passengers",
+   "narration": "People sometimes toss empty juice bottles out of kombi windows. The code says you must not throw any litter through the window. Keep your rubbish inside the vehicle until your journey is over.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l0703/c8ed36880f60.mp3",
+   "duration": 9.84
+  },
+  {
+   "type": "exam",
+   "question_id": "q231",
+   "narration": "Here is a real VID test question about bus travel. The code is completely clear that you must hold on to your litter until you can dispose of it properly after getting off. Tossing rubbish is illegal.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l0703/96d3d464da4f.mp3",
+   "duration": 11.52
+  },
+  {
+   "type": "scenario",
+   "preset": "bus_stop",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Wait at designated points",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Vehicle stops completely",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Disembark on the left",
+     "tone": "good"
+    }
+   ],
+   "narration": "When catching a ZUPCO bus or kombi, do not board at undesignated points. When it is time to get off, always disembark on the near side, which is the left side, and never whilst the vehicle is in motion.",
+   "covers": [
+    "r13",
+    "r14",
+    "r15"
+   ],
+   "audio": "lessons/l0703/6de2148eec5d.mp3",
+   "duration": 11.02
+  },
+  {
+   "type": "compare",
+   "heading": "Bus Passenger Safety",
+   "wrong": {
+    "title": "Standing and Hanging",
+    "text": "Standing on long-distance buses or hanging out of windows."
+   },
+   "right": {
+    "title": "Seated Securely",
+    "text": "Taking a proper seat and keeping arms inside."
+   },
+   "narration": "If you are catching a long-distance bus, do not board as a standing passenger. Once seated, avoid hanging out of windows to protect your arms and head from passing traffic.",
+   "covers": [
+    "r10",
+    "r12"
+   ],
+   "audio": "lessons/l0703/f5fb58fa5ebe.mp3",
+   "duration": 9.0
+  },
+  {
+   "type": "question",
+   "question": "Which side of the vehicle should you disembark from?",
+   "options": [
+    "The offside (right)",
+    "The near side (left)",
+    "Whichever side is closer to your seat"
+   ],
+   "answer_index": 1,
+   "narration": "You reach your stop and the driver pulls over. Which side of the car or kombi must you use to get out? Take a guess.",
+   "reveal_narration": "The code states you must always disembark on the near side, which is the left side in Zimbabwe. Stepping out on the right puts you directly in the dangerous path of oncoming traffic.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l0703/8eb4d552e67c.mp3",
+   "duration": 6.34,
+   "reveal_audio": "lessons/l0703/c7658ac010e3.mp3",
+   "reveal_duration": 10.37
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Switch engines off and avoid phones at pumps",
+    "Do not push other vehicles with yours",
+    "Wear fitted safety belts or use child restraints",
+    "Dispose of all litter after disembarking",
+    "Always disembark on the near left side"
+   ],
+   "narration": "Keep these rules in mind. Switch off your engine at the pumps, never push another vehicle, wear your belt, keep your litter inside, and always use the left door. Knowing this prepares you for the road.",
+   "covers": [
+    "r1",
+    "r3",
+    "r4",
+    "r5",
+    "r8",
+    "r14"
+   ],
+   "audio": "lessons/l0703/0f3ac32ed14f.mp3",
+   "duration": 10.73
+  }
+ ],
+ "checks": [
+  {
+   "question": "What does the law say about pushing a broken-down vehicle with your own car?",
+   "options": [
+    "You can do it if you have hazard lights on.",
+    "The law does not permit it.",
+    "You may only push it for short distances."
+   ],
+   "answer_index": 1,
+   "why": "The code clearly states that the law does not permit you to push other vehicles with your vehicle.",
+   "section": "2.11 Refuelling › Pushing other vehicles"
+  },
+  {
+   "question": "Who is legally exempt from wearing a safety belt?",
+   "options": [
+    "Passengers in the back seat.",
+    "Holders of valid medical exemption certificates.",
+    "Pregnant women at any stage."
+   ],
+   "answer_index": 1,
+   "why": "The code notes that exemptions are allowed for holders of valid medical exemption certificates.",
+   "section": "8. Rules for passengers"
+  },
+  {
+   "question": "When you pull into a filling station, which of these actions is strictly forbidden?",
+   "options": [
+    "Striking matches and using cellular phones.",
+    "Cleaning your windows.",
+    "Leaving passengers inside the car."
+   ],
+   "answer_index": 0,
+   "why": "The code says you must not strike matches, smoke, or use cellular phones while at a filling station.",
+   "section": "2.11 Refuelling"
+  },
+  {
+   "question": "What is the proper way to board public service vehicles like buses or kombis?",
+   "options": [
+    "Wave them down anywhere on the road.",
+    "Only at undesignated points.",
+    "Do not board at undesignated points."
+   ],
+   "answer_index": 2,
+   "why": "The code specifically instructs passengers not to board public service vehicles at undesignated points.",
+   "section": "8. Rules for passengers"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What must you do to your engine when stopping to refuel?",
+   "back": "Switch it off."
+  },
+  {
+   "front": "Is it legal to use cellular phones at a filling station?",
+   "back": "No, do not use cellular phones while at a filling station."
+  },
+  {
+   "front": "What does the law say about pushing other vehicles with your vehicle?",
+   "back": "The law does not permit you to push other vehicles with your vehicle."
+  },
+  {
+   "front": "Who does not have to wear a fitted safety belt?",
+   "back": "Holders of valid medical exemption certificates."
+  },
+  {
+   "front": "What should you do with litter while travelling?",
+   "back": "Keep it inside and dispose of it appropriately upon disembarking."
+  },
+  {
+   "front": "Can you stand in the aisle of a long-distance bus?",
+   "back": "No, do not board a long-distance bus as a standing passenger."
+  },
+  {
+   "front": "Which side of the vehicle must you always disembark from?",
+   "back": "The near side (left)."
+  },
+  {
+   "front": "When is it safe to disembark from a vehicle?",
+   "back": "Only when the vehicle has completely stopped, never whilst in motion."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

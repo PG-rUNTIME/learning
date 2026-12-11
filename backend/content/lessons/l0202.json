@@ -1,0 +1,463 @@
+{
+ "id": "l0202",
+ "module_id": "m02",
+ "title": "Following distance",
+ "summary": "Learners will understand how to calculate safe following distances, anticipate the driver ahead, and know exact stopping distances at various speeds.",
+ "sections": [
+  "Shortest stopping distances —",
+  "2.4 Travelling behind other vehicles"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "At 40 km/h, the reaction distance is 5.6 metres.",
+   "anchor": "at 40 km/h Reaction distance 5,6 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r2",
+   "rule": "At 40 km/h, the braking distance is 12.4 metres.",
+   "anchor": "Reaction distance 5,6 m Braking distance 12,4 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r3",
+   "rule": "At 40 km/h, the overall stopping distance is 18 metres.",
+   "anchor": "Braking distance 12,4 m Over-all stopping distance 18 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r4",
+   "rule": "At 60 km/h, the reaction distance is 8.3 metres.",
+   "anchor": "at 60 km/h Reaction distance 8,3 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r5",
+   "rule": "At 60 km/h, the braking distance is 27.7 metres.",
+   "anchor": "Reaction distance 8,3 m Braking distance 27,7 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r6",
+   "rule": "At 60 km/h, the overall stopping distance is 36 metres.",
+   "anchor": "Braking distance 27,7 m Over-all stopping distance 36 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r7",
+   "rule": "At 120 km/h, the reaction distance is 16.7 metres.",
+   "anchor": "at 120 km/h Reaction distance 16,7 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r8",
+   "rule": "At 120 km/h, the braking distance is 113.3 metres.",
+   "anchor": "Reaction distance 16,7 m Braking distance 113,3 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r9",
+   "rule": "At 120 km/h, the overall stopping distance is 130 metres.",
+   "anchor": "Braking distance 113,3 m Over-all stopping distance 130 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r10",
+   "rule": "Anticipate what the driver in front will do to substantially reduce the risk of collisions.",
+   "anchor": "substantially reduced if you try to anticipate what the driver",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r11",
+   "rule": "Always keep a safe following distance behind the vehicle in front of you.",
+   "anchor": "Keep a safe following distance and a sharp look-out",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r12",
+   "rule": "Keep a sharp lookout for hand, mechanical, or light signals indicating the driver ahead is slowing or turning.",
+   "anchor": "look-out for any hand, mechanical or light signals he or",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r13",
+   "rule": "Watch the stop-light of the vehicle in front of you.",
+   "anchor": "Watch the stop-light. Remember that the higher the speed",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r14",
+   "rule": "The higher the speed your vehicle is travelling, the greater the distance needed before you can stop.",
+   "anchor": "the higher the speed your vehicle is travelling, the greater",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r15",
+   "rule": "Allow a following gap of at least one vehicle length for every 15 km/h (10 mph) of your speed.",
+   "anchor": "allow a gap of at least one vehicle length between",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r16",
+   "rule": "At a speed of 45 km/h, maintain a following gap of 3 car lengths.",
+   "anchor": "45 km/h [Diagram showing a following distance of 3 car lengths]",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r17",
+   "rule": "At a speed of 60 km/h, maintain a following gap of 4 car lengths.",
+   "anchor": "60 km/h [Diagram showing a following distance of 4 car lengths]",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r18",
+   "rule": "At a speed of 75 km/h, maintain a following gap of 5 car lengths.",
+   "anchor": "75 km/h [Diagram showing a following distance of 5 car lengths]",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r19",
+   "rule": "At a speed of 90 km/h, maintain a following gap of 6 car lengths.",
+   "anchor": "90 km/h [Diagram showing a following distance of 6 car lengths]",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  },
+  {
+   "id": "r20",
+   "rule": "Increase your following gaps in bad light, and on wet or dirt roads.",
+   "anchor": "Increase these gaps in bad light and on wet or dirt roads.",
+   "section": "2.4 Travelling behind other vehicles (page 7)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Following Distance",
+   "subheading": "Kombis stop suddenly. Are you ready?",
+   "narration": "You are driving in busy Harare traffic. Suddenly, the kombi ahead slams on its brakes. Will you crash? The code says anticipating what the driver in front will do substantially reduces the risk of collisions.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l0202/45594b735c82.mp3",
+   "duration": 11.59
+  },
+  {
+   "type": "scenario",
+   "preset": "following_distance",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Keep a safe following distance",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Anticipate their next move",
+     "tone": "info"
+    }
+   ],
+   "narration": "Always keep a safe following distance behind the vehicle in front of you. Giving yourself space means you have time to react. Anticipate their next move so you can stop safely.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l0202/1cfa66e280cc.mp3",
+   "duration": 8.81
+  },
+  {
+   "type": "rule",
+   "quote": "For every 15km/h (10 miles per hour) of your vehicle's speed, allow a gap of at least one vehicle length between your vehicle and the one in front",
+   "section": "2.4 Travelling behind other vehicles",
+   "narration": "How much space is enough? The highway code gives a simple formula. For every 15 kilometres per hour of your speed, leave at least one vehicle length. The higher your speed, the greater the distance needed before you can stop.",
+   "covers": [
+    "r14",
+    "r15"
+   ],
+   "audio": "lessons/l0202/d4a68e14a9f1.mp3",
+   "duration": 12.94
+  },
+  {
+   "type": "points",
+   "heading": "Following Gaps by Speed",
+   "items": [
+    {
+     "icon": "car",
+     "text": "45 km/h needs 3 car lengths"
+    },
+    {
+     "icon": "car",
+     "text": "60 km/h needs 4 car lengths"
+    },
+    {
+     "icon": "car",
+     "text": "75 km/h needs 5 car lengths"
+    },
+    {
+     "icon": "car",
+     "text": "90 km/h needs 6 car lengths"
+    }
+   ],
+   "narration": "Let us calculate the gaps for common speeds. At a speed of 45 kilometres per hour, maintain a following gap of 3 car lengths. At 60, you need 4 car lengths. At 75 kilometres per hour, maintain a gap of 5 lengths, and at 90, leave 6 car lengths.",
+   "covers": [
+    "r16",
+    "r17",
+    "r18",
+    "r19"
+   ],
+   "audio": "lessons/l0202/39fb784627f7.mp3",
+   "duration": 15.12
+  },
+  {
+   "type": "exam",
+   "question_id": "q376",
+   "narration": "Look at this real test question. To find the right answer, divide your speed by 15. Since 60 divided by 15 is four, you must maintain a following gap of 4 vehicle lengths. Keeping this distance saves lives.",
+   "covers": [
+    "r17"
+   ],
+   "audio": "lessons/l0202/2d556c50f61b.mp3",
+   "duration": 12.5
+  },
+  {
+   "type": "question",
+   "question": "When must you increase your following gaps?",
+   "options": [
+    "On bright sunny days",
+    "In bad light or on wet roads",
+    "When driving a new vehicle"
+   ],
+   "answer_index": 1,
+   "narration": "That rule works for perfect conditions. But what if a heavy storm hits Bulawayo, or you are on a dusty rural road?",
+   "reveal_narration": "Increase your following gaps in bad light, and on wet or dirt roads. Dust and rain reduce visibility and grip, meaning your vehicle takes much longer to stop safely.",
+   "covers": [
+    "r20"
+   ],
+   "audio": "lessons/l0202/45f6215b96d1.mp3",
+   "duration": 7.2,
+   "reveal_audio": "lessons/l0202/a7f4a36f9587.mp3",
+   "reveal_duration": 9.05
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Watch the stop-light",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Look out for signals",
+     "tone": "good"
+    }
+   ],
+   "narration": "When driving at night, keep a sharp lookout for hand, mechanical, or light signals indicating the driver ahead is slowing or turning. Always watch the stop-light of the vehicle in front of you. Never assume they will just keep moving.",
+   "covers": [
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l0202/163c448cfb8c.mp3",
+   "duration": 11.62
+  },
+  {
+   "type": "number",
+   "value": "18",
+   "unit": "metres",
+   "caption": "Overall stopping distance at 40 km/h",
+   "narration": "Stopping takes more space than you think. At just 40 kilometres per hour, your reaction distance is 5.6 metres. Your braking distance is 12.4 metres. Together, this means the overall stopping distance is exactly 18 metres.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l0202/67f247148c17.mp3",
+   "duration": 13.22
+  },
+  {
+   "type": "question",
+   "question": "What is the overall stopping distance at 60 km/h?",
+   "options": [
+    "18 metres",
+    "36 metres",
+    "130 metres"
+   ],
+   "answer_index": 1,
+   "narration": "You are driving at 60 kilometres per hour in town. If a school child suddenly steps into the road, do you know how much distance you need to stop completely?",
+   "reveal_narration": "The code says at 60 kilometres per hour, your reaction distance is 8.3 metres and braking distance is 27.7 metres. This makes your overall stopping distance exactly 36 metres.",
+   "covers": [
+    "r4",
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0202/af19519984af.mp3",
+   "duration": 8.28,
+   "reveal_audio": "lessons/l0202/1ef5093de810.mp3",
+   "reveal_duration": 10.87
+  },
+  {
+   "type": "points",
+   "heading": "High Speed Stopping Distances",
+   "items": [
+    {
+     "icon": "speed",
+     "text": "Speed: 120 km/h"
+    },
+    {
+     "icon": "clock",
+     "text": "Reaction: 16.7m"
+    },
+    {
+     "icon": "warning",
+     "text": "Braking: 113.3m"
+    },
+    {
+     "icon": "road",
+     "text": "Overall: 130m"
+    }
+   ],
+   "narration": "The higher the speed your vehicle is travelling, the greater the distance needed before you can stop. At 120 kilometres per hour, reaction is 16.7 metres and braking is 113.3 metres, making a massive 130-metre overall stopping distance!",
+   "covers": [
+    "r7",
+    "r8",
+    "r9",
+    "r14"
+   ],
+   "audio": "lessons/l0202/6c964fd89d0f.mp3",
+   "duration": 16.68
+  },
+  {
+   "type": "exam",
+   "question_id": "q092",
+   "narration": "Here is another test question on the following gap rule. Using the formula, 75 divided by 15 is exactly five. You must maintain a following gap of five vehicle lengths. Do not guess on the test; just do the math.",
+   "covers": [
+    "r18"
+   ],
+   "audio": "lessons/l0202/be2af59edaeb.mp3",
+   "duration": 13.18
+  },
+  {
+   "type": "dodont",
+   "heading": "Safe Following Habits",
+   "do": [
+    "Anticipate the driver in front",
+    "Watch the stop-light closely",
+    "Keep a safe following distance"
+   ],
+   "dont": [
+    "Follow closely at high speeds",
+    "Ignore dirt road conditions"
+   ],
+   "narration": "Let us lock in the most critical habits. Do anticipate what the driver in front will do to substantially reduce the risk of collisions. Do watch their stop-lights. Never follow closely, because higher speeds demand much greater stopping distances.",
+   "covers": [
+    "r10",
+    "r11",
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l0202/845839d8c6d9.mp3",
+   "duration": 13.56
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Leave 1 car length per 15 km/h",
+    "Watch for slowing or turning signals",
+    "Increase gaps on wet or dirt roads",
+    "40 km/h needs 18m stopping distance",
+    "120 km/h needs 130m stopping distance"
+   ],
+   "narration": "You now know how to maintain a safe following distance. Use the one-car-length rule, watch for signals, and remember how speed multiplies your stopping distance. Stay alert and pass that VID test!",
+   "covers": [
+    "r3",
+    "r9",
+    "r12",
+    "r15",
+    "r20"
+   ],
+   "audio": "lessons/l0202/711ebfe26d54.mp3",
+   "duration": 11.78
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the overall stopping distance at 40 km/h?",
+   "options": [
+    "12.4 metres",
+    "18 metres",
+    "36 metres"
+   ],
+   "answer_index": 1,
+   "why": "At 40 km/h, the reaction distance is 5.6m and braking distance is 12.4m, giving an overall stopping distance of 18m.",
+   "section": "Shortest stopping distances —"
+  },
+  {
+   "question": "What substantially reduces the risk of collisions when following another vehicle?",
+   "options": [
+    "Driving at exactly 60 km/h",
+    "Anticipating what the driver in front will do",
+    "Flashing your headlights continuously"
+   ],
+   "answer_index": 1,
+   "why": "The risk of collisions is substantially reduced if you try to anticipate what the driver in front is going to do.",
+   "section": "2.4 Travelling behind other vehicles"
+  },
+  {
+   "question": "At 120 km/h, what is the braking distance alone?",
+   "options": [
+    "27.7 metres",
+    "113.3 metres",
+    "130 metres"
+   ],
+   "answer_index": 1,
+   "why": "At 120 km/h, the braking distance is 113.3 metres, while the overall stopping distance is 130 metres.",
+   "section": "Shortest stopping distances —"
+  },
+  {
+   "question": "When travelling at 90 km/h, what is the required following gap?",
+   "options": [
+    "3 vehicle lengths",
+    "5 vehicle lengths",
+    "6 vehicle lengths"
+   ],
+   "answer_index": 2,
+   "why": "Allow a gap of at least one vehicle length for every 15km/h of speed. 90 divided by 15 is 6.",
+   "section": "2.4 Travelling behind other vehicles"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "How much following gap should you leave for every 15 km/h of speed?",
+   "back": "At least one vehicle length."
+  },
+  {
+   "front": "What following gap is needed at 45 km/h?",
+   "back": "3 car lengths."
+  },
+  {
+   "front": "What following gap is needed at 90 km/h?",
+   "back": "6 car lengths."
+  },
+  {
+   "front": "What is the overall stopping distance at 60 km/h?",
+   "back": "36 metres."
+  },
+  {
+   "front": "What is the overall stopping distance at 120 km/h?",
+   "back": "130 metres."
+  },
+  {
+   "front": "What should you do to your following distance in bad light or on dirt roads?",
+   "back": "Increase the gaps."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

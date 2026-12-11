@@ -1,0 +1,649 @@
+{
+ "id": "l0101",
+ "module_id": "m01",
+ "title": "Why the highway code matters",
+ "summary": "You will understand why studying the Highway Code in its entirety, keeping left, and sharing the road respectfully is vital for everyone's safety.",
+ "sections": [
+  "Executive summary",
+  "1. Introduction",
+  "2. Road traffic system",
+  "2. Road traffic system › W308 – Children sign",
+  "2.1 For road users on wheels"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "The Highway Code is designed to help all road users, including motorists, cyclists, pedestrians, and animal riders, use the road safely.",
+   "anchor": "aims to help you use the road safely as a motorist, cyclist",
+   "section": "Executive summary (page 3)"
+  },
+  {
+   "id": "r2",
+   "rule": "All road users are required to know their traffic laws.",
+   "anchor": "You are required to know your traffic laws.",
+   "section": "Executive summary (page 3)"
+  },
+  {
+   "id": "r3",
+   "rule": "Obeying laws is not enough; you must be responsible and constantly aware of potential crashes.",
+   "anchor": "Obeying laws is not in itself sufficient to ensure good or safe road behaviour.",
+   "section": "Executive summary (page 3)"
+  },
+  {
+   "id": "r4",
+   "rule": "You must actively study and apply the Highway Code, not merely read it.",
+   "anchor": "Do not merely read it; STUDY and apply it",
+   "section": "Executive summary (page 3)"
+  },
+  {
+   "id": "r5",
+   "rule": "Every road user must have an intimate knowledge of the entire Highway Code.",
+   "anchor": "nothing less than an intimate knowledge of the Code in its entirety is required",
+   "section": "1. Introduction (page 4)"
+  },
+  {
+   "id": "r6",
+   "rule": "The Code contains legal requirements as well as rules dictated by good sense and courtesy.",
+   "anchor": "some of the measures contained herein are prescribed by law. Others are dictated by good sense",
+   "section": "1. Introduction (page 4)"
+  },
+  {
+   "id": "r7",
+   "rule": "In Zimbabwe, all vehicular traffic must keep to the left side of the road.",
+   "anchor": "In Zimbabwe, vehicular traffic is required to \"Keep to the LEFT\" of the road",
+   "section": "1. Introduction (page 4)"
+  },
+  {
+   "id": "r8",
+   "rule": "The road traffic system has four elements: road users, the traffic environment, vehicles, and rules/signs.",
+   "anchor": "The road traffic system consists of the following four elements:",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r9",
+   "rule": "You must observe and consider the behaviour of other road users, and they must do the same for you.",
+   "anchor": "You have to observe and take into consideration the behaviour of other road users",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r10",
+   "rule": "Safe road use requires consciously directing all your faculties towards driving.",
+   "anchor": "no one can use the road safely unless all their faculties are consciously directed",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r11",
+   "rule": "Do not say or do anything that might distract the attention of other road users.",
+   "anchor": "assist others by avoiding (doing or saying) anything that may distract their attention.",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r12",
+   "rule": "Do not use the road if you are angry, excited, or upset.",
+   "anchor": "No one should be using the road if they are in a temper, excited or upset.",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r13",
+   "rule": "Avoid making unnecessary noise or doing things that irritate others on the road.",
+   "anchor": "Do not make unnecessary noise or do anything else which may irritate others.",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r14",
+   "rule": "Never retaliate against someone behaving recklessly; always control yourself.",
+   "anchor": "When someone else appears to be behaving recklessly or inappropriately, control yourself and never retaliate",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r15",
+   "rule": "Vehicles with \"L\" plates are driven by learners or inexperienced drivers, so be cautious and patient.",
+   "anchor": "Vehicles displaying \"L\" plates are in the charge of learners and inexperienced drivers and riders",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r16",
+   "rule": "Be patient with and assist the elderly, blind, and infirm in traffic.",
+   "anchor": "Be patient with old people, the blind and the infirm and assist them where possible",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r17",
+   "rule": "Do not enter complex traffic situations if you are not fit to do so.",
+   "anchor": "If you are not fit, do not venture into complicated traffic situations.",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r18",
+   "rule": "Stay off the roads if under the influence of drugs or alcohol.",
+   "anchor": "Narcotic drugs and alcohol impair your judgment. Stay off the roads if you are under",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r19",
+   "rule": "Never proceed into an area where your visibility is compromised.",
+   "anchor": "NEVER VENTURE WHERE YOU CANNOT SEE.",
+   "section": "2. Road traffic system (page 4)"
+  },
+  {
+   "id": "r20",
+   "rule": "The W308 Children sign features a red retro-reflective triangle, black semi-matt symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: Black semi-matt Background: White retro-reflective",
+   "section": "2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r21",
+   "rule": "The Children sign (W308) warns of children near schools, playgrounds, sports fields, or other places.",
+   "anchor": "This sign warns a road user of the possible presence of children near schools, playgrounds",
+   "section": "2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r22",
+   "rule": "Adults must set a safe example for children and teach them careful road habits.",
+   "anchor": "When you are walking with your children, set them a good and safe example.",
+   "section": "2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r23",
+   "rule": "Ensure children leave for school early to prevent hurrying and taking risks on the road.",
+   "anchor": "See that children leave for school in good time so that they do not have to hurry",
+   "section": "2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r24",
+   "rule": "Children must play in safe areas, never on the road or the pavement.",
+   "anchor": "Ensure that they play in safe places, and not on the road or on the pavement.",
+   "section": "2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r25",
+   "rule": "Do not wait for children on the far side of the road to prevent them from running across blindly.",
+   "anchor": "Never wait for your children on the far side of the road.",
+   "section": "2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r26",
+   "rule": "Self-propelled vehicles are the most lethal, meaning drivers have a special responsibility toward vulnerable cyclists and pedestrians.",
+   "anchor": "The self-propelled vehicle is the most lethal of those using our roads, and therefore its driver",
+   "section": "2.1 For road users on wheels (page 5)"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Why the Highway Code Matters",
+   "subheading": "Your choices on the road are the biggest safety factor.",
+   "narration": "Large sums are allocated annually for road works and traffic control in Zimbabwe. But the biggest factor in road safety is you. The Highway Code exists to help motorists, cyclists, pedestrians, and animal riders use the road safely.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0101/75217e6e376e.mp3",
+   "duration": 12.96
+  },
+  {
+   "type": "scenario",
+   "preset": "keep_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Keep strictly to the left",
+     "tone": "info"
+    }
+   ],
+   "narration": "In Zimbabwe, all vehicular traffic is strictly required to keep to the left side of the road. If you are a visitor from a country that drives on the right, you must be very careful. What is correct back home could be highly dangerous here.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0101/b2bdbf67bf5f.mp3",
+   "duration": 13.39
+  },
+  {
+   "type": "points",
+   "heading": "The Road Traffic System",
+   "items": [
+    {
+     "icon": "pedestrian",
+     "text": "Road users like drivers and pedestrians"
+    },
+    {
+     "icon": "road",
+     "text": "The traffic environment and road surroundings"
+    },
+    {
+     "icon": "car",
+     "text": "Vehicles, from kombis to cattle-drawn carts"
+    },
+    {
+     "icon": "sign",
+     "text": "Rules of the road and traffic signs"
+    }
+   ],
+   "narration": "The code says the road traffic system has four main elements. First, the road users. Second, the traffic environment itself. Third, the vehicles, ranging from loud kombis to quiet animal-drawn carts. Finally, the rules and signs that control how everyone interacts.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l0101/8c0da2cef43d.mp3",
+   "duration": 15.0
+  },
+  {
+   "type": "rule",
+   "quote": "nothing less than an intimate knowledge of the Code in its entirety is required of all road-users.",
+   "section": "1. Introduction",
+   "narration": "You are required to know your traffic laws, but just knowing the basics is not enough. The code warns that you must study the entire book. Do not merely read it. You must study and apply it to avoid being involved in terrible crashes.",
+   "covers": [
+    "r2",
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l0101/9c3be93e422e.mp3",
+   "duration": 12.26
+  },
+  {
+   "type": "dodont",
+   "heading": "Staying Focused",
+   "do": [
+    "Consciously direct all faculties to driving",
+    "Develop a calm frame of mind"
+   ],
+   "dont": [
+    "Do two things at the same time",
+    "Distract the attention of others"
+   ],
+   "narration": "Safe road use means putting away all distractions. The code says no one can use the road safely unless all their faculties are consciously directed towards doing so. Never do or say anything that might distract someone else's attention while on the move.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l0101/e2da0eaf88a4.mp3",
+   "duration": 13.66
+  },
+  {
+   "type": "question",
+   "question": "Is the Highway Code strictly just a book of legal traffic laws?",
+   "options": [
+    "Yes, it only contains legal rules",
+    "No, it includes good sense and courtesy",
+    "Yes, but only for motorists"
+   ],
+   "answer_index": 1,
+   "narration": "Think about what is actually inside the Highway Code. Is it just a strict legal manual for the police to enforce, or does it cover more than that?",
+   "reveal_narration": "The code says it is not just a traffic law manual. While some measures are prescribed by law, others are purely dictated by good sense and courtesy. Everyone must share the road politely.",
+   "audio": "lessons/l0101/7c605732d402.mp3",
+   "duration": 7.99,
+   "reveal_audio": "lessons/l0101/84bbaeba7554.mp3",
+   "reveal_duration": 10.94
+  },
+  {
+   "type": "compare",
+   "heading": "The Choice is Yours",
+   "wrong": {
+    "title": "Reckless Hands",
+    "text": "A motor vehicle driven carelessly contributes much to a violent way of dying."
+   },
+   "right": {
+    "title": "Responsible Hands",
+    "text": "A motor vehicle driven carefully contributes much to a better way of living."
+   },
+   "narration": "Obeying laws is not in itself sufficient to ensure safe behaviour. You need a great sense of responsibility and a constant awareness that a crash is always possible. A car in responsible hands brings a better life, but in reckless hands, it brings violence.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0101/5046192bbddd.mp3",
+   "duration": 16.8
+  },
+  {
+   "type": "scenario",
+   "preset": "cyclist",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Special responsibility",
+     "tone": "info"
+    }
+   ],
+   "narration": "Motor vehicles are the most lethal machines on our roads. Because of this, the code says a driver has a special responsibility towards comparatively unprotected cyclists and pedestrians. Remember this whenever you share the road with them.",
+   "covers": [
+    "r26"
+   ],
+   "audio": "lessons/l0101/e14c74cc871a.mp3",
+   "duration": 11.95
+  },
+  {
+   "type": "exam",
+   "question_id": "q312",
+   "narration": "Here is a real test question about a cyclist at a traffic light. The correct answer is to allow the cyclist room and time to move. The code supports this by stating that drivers have a special responsibility in respect of the comparatively unprotected cyclist.",
+   "covers": [
+    "r9",
+    "r26"
+   ],
+   "audio": "lessons/l0101/b4afaba108dd.mp3",
+   "duration": 15.41
+  },
+  {
+   "type": "dodont",
+   "heading": "Your State of Mind",
+   "do": [
+    "Stay off roads if upset",
+    "Ensure you are completely fit"
+   ],
+   "dont": [
+    "Drive if you are angry",
+    "Use narcotic drugs and alcohol"
+   ],
+   "narration": "Your mood matters before you start the engine. The code says no one should use the road if they are in a temper, excited, or upset. Furthermore, narcotic drugs and alcohol impair your judgment, so stay completely off the roads if under their influence.",
+   "covers": [
+    "r12",
+    "r18"
+   ],
+   "audio": "lessons/l0101/7c041e63e7fb.mp3",
+   "duration": 14.64
+  },
+  {
+   "type": "points",
+   "heading": "Vulnerable Road Users",
+   "items": [
+    {
+     "icon": "licence",
+     "text": "Be wary of learners with L plates"
+    },
+    {
+     "icon": "car",
+     "text": "Give inexperienced drivers a chance"
+    },
+    {
+     "icon": "pedestrian",
+     "text": "Be patient with old people"
+    },
+    {
+     "icon": "hand",
+     "text": "Assist blind and infirm pedestrians"
+    }
+   ],
+   "narration": "Be patient with those who might need more time. Vehicles with L plates are driven by learners, so give them a chance. The code also explicitly tells us to be patient with old people, the blind, and the infirm, and to assist them where possible.",
+   "covers": [
+    "r15",
+    "r16"
+   ],
+   "audio": "lessons/l0101/9318d164dd9f.mp3",
+   "duration": 13.46
+  },
+  {
+   "type": "exam",
+   "question_id": "q253",
+   "narration": "Let us look at an exam question about sharing the road. The correct answer is that motorists must be courteous to the old, disabled and children. The code reminds us to be patient with old people, the blind and the infirm, and assist them where possible, because they have a special problem negotiating traffic.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l0101/da117c600d5e.mp3",
+   "duration": 17.74
+  },
+  {
+   "type": "rule",
+   "quote": "NEVER VENTURE WHERE YOU CANNOT SEE.",
+   "section": "2. Road traffic system",
+   "narration": "This is one of the most critical warnings in the entire book. Never venture where you cannot see. If a large truck is blocking your view, or there is a blind corner ahead, hold back immediately.",
+   "covers": [
+    "r19"
+   ],
+   "audio": "lessons/l0101/1ab40ce5c8f6.mp3",
+   "duration": 11.06
+  },
+  {
+   "type": "scenario",
+   "preset": "no_overtaking_bend",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Blind bend ahead",
+     "tone": "bad"
+    },
+    {
+     "at": 0.6,
+     "text": "Wait for a clear view",
+     "tone": "good"
+    }
+   ],
+   "narration": "Look at this blind bend. If you pull out to overtake without a clear view, you could meet an oncoming ZUPCO bus head-on. Also, if you are not fit to handle complicated traffic situations like this, the code says do not venture into them.",
+   "covers": [
+    "r17",
+    "r19"
+   ],
+   "audio": "lessons/l0101/f6e090d2fa2b.mp3",
+   "duration": 15.19
+  },
+  {
+   "type": "compare",
+   "heading": "Dealing with Bad Drivers",
+   "wrong": {
+    "title": "Retaliation",
+    "text": "Reacting in anger to someone else's reckless driving is degrading and highly dangerous."
+   },
+   "right": {
+    "title": "Self Control",
+    "text": "Developing a calm frame of mind prevents unnecessary noise and dangerous traffic situations."
+   },
+   "narration": "Traffic can be frustrating, but do not make unnecessary noise or do things that irritate others. If someone behaves recklessly in front of you, control yourself. The code says never retaliate, because it is both degrading and dangerous.",
+   "covers": [
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l0101/d2dee06b9327.mp3",
+   "duration": 13.42
+  },
+  {
+   "type": "signs",
+   "heading": "Warning Signs",
+   "signs": [
+    "w308-children-sign",
+    "animal-drawn-vehicle"
+   ],
+   "narration": "You will interact with many warning signs regulating the environment. For example, you might see signs warning of animal-drawn carts in rural areas, or the Children sign near schools. These signs require you to pay close attention to your surroundings.",
+   "covers": [
+    "r1",
+    "r8"
+   ],
+   "audio": "lessons/l0101/7b9908d3c295.mp3",
+   "duration": 13.2
+  },
+  {
+   "type": "sign_focus",
+   "sign": "w308-children-sign",
+   "facts": [
+    "Red retro-reflective triangle",
+    "Black semi-matt symbol",
+    "White retro-reflective background",
+    "Warns of children near schools"
+   ],
+   "narration": "This is the W308 Children sign. The code describes it as a red retro-reflective triangle with a black semi-matt symbol on a white retro-reflective background. It warns of children near schools, playgrounds, or sports fields ahead.",
+   "covers": [
+    "r20",
+    "r21"
+   ],
+   "audio": "lessons/l0101/67fb69fb9053.mp3",
+   "duration": 14.35
+  },
+  {
+   "type": "steps",
+   "heading": "Protecting Children",
+   "steps": [
+    "Set a good and safe example",
+    "Encourage them to be careful walking",
+    "Ensure they play in safe places",
+    "Keep them off roads and pavements"
+   ],
+   "narration": "Children are very vulnerable on the road, and the code says adults must give them protection. Set a good example. Ensure they play in safe places, and never on the pavement or the road.",
+   "covers": [
+    "r22",
+    "r24"
+   ],
+   "audio": "lessons/l0101/5666dc19ecf0.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "question",
+   "question": "Why should you ensure children leave for school early?",
+   "options": [
+    "So they can play on the road",
+    "So they do not have to hurry and take risks",
+    "So they can wait for you on the far side"
+   ],
+   "answer_index": 1,
+   "narration": "Morning school runs can be very rushed. But what does the code say about the exact time children should leave for school?",
+   "reveal_narration": "The code says you must see that children leave for school in good time. This way, they do not have to hurry and are not tempted to take dangerous risks in heavy traffic.",
+   "audio": "lessons/l0101/7c3ebd4a4dfd.mp3",
+   "duration": 6.38,
+   "reveal_audio": "lessons/l0101/d398a3f056be.mp3",
+   "reveal_duration": 9.12
+  },
+  {
+   "type": "scenario",
+   "preset": "school_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.4,
+     "text": "Children crossing ahead",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Wait on the same side",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you pick up your children after school, never wait on the far side of the road. In their excitement at seeing you, they might run blindly across the road without checking for traffic. Always wait on the same side.",
+   "covers": [
+    "r21",
+    "r25"
+   ],
+   "audio": "lessons/l0101/4dc5cd59c259.mp3",
+   "duration": 10.9
+  },
+  {
+   "type": "rule",
+   "quote": "In responsible hands, the motor vehicle contributes much to a better way of living; in reckless hands, it contributes much to a violent way of dying.",
+   "section": "1. Introduction",
+   "narration": "This quote from the code is a stark reminder. Thousands of drivers with feelings just like yours are haunted by tragic traffic deaths. Behaving exactly as the Code requires helps you avoid this terrible fate.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0101/880a2157cbb9.mp3",
+   "duration": 11.78
+  },
+  {
+   "type": "scenario",
+   "preset": "meeting_oncoming",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Observe others",
+     "tone": "info"
+    }
+   ],
+   "narration": "As you drive in the traffic system, you must observe the behaviour of other road users, and they must observe yours. By taking their actions into consideration, you influence each other's behaviour as you interact on the road.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0101/cf3733c8fcd5.mp3",
+   "duration": 11.86
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Study the entire Code thoroughly",
+    "Keep strictly to the left",
+    "Never venture where you cannot see",
+    "Observe other road users"
+   ],
+   "narration": "Let us go over what we learned. The Highway Code is a vital tool that you must study in its entirety. Keep your mind calm, stay on the left, and always observe and consider the behaviour of other road users.",
+   "covers": [
+    "r4",
+    "r5",
+    "r7",
+    "r9",
+    "r10",
+    "r12",
+    "r19"
+   ],
+   "audio": "lessons/l0101/36466d89ce11.mp3",
+   "duration": 11.09
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the rule regarding the left side of the road in Zimbabwe?",
+   "options": [
+    "Vehicular traffic must keep to the LEFT",
+    "Keep left only on single-lane roads",
+    "Vehicles keep left unless overtaking"
+   ],
+   "answer_index": 0,
+   "why": "The code explicitly states vehicular traffic is required to \"Keep to the LEFT\" of the road.",
+   "section": "1. Introduction"
+  },
+  {
+   "question": "Why should children leave for school in good time?",
+   "options": [
+    "To arrive before teachers do",
+    "So they do not have to hurry and take risks",
+    "To have time to play on the pavement"
+   ],
+   "answer_index": 1,
+   "why": "The code says if they leave in good time, they do not have to hurry and are not tempted to take risks.",
+   "section": "2. Road traffic system › W308 – Children sign"
+  },
+  {
+   "question": "How should you react if someone appears to be behaving recklessly?",
+   "options": [
+    "Hoot to warn other drivers",
+    "Retaliate to teach them a lesson",
+    "Control yourself and never retaliate"
+   ],
+   "answer_index": 2,
+   "why": "The code says you must control yourself and never retaliate, as it is both degrading and dangerous.",
+   "section": "2. Road traffic system"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does the W308 Children sign warn you about?",
+   "back": "The possible presence of children near schools, playgrounds or sports fields.",
+   "sign": "w308-children-sign"
+  },
+  {
+   "front": "Who carries a special responsibility towards cyclists and pedestrians?",
+   "back": "The driver of a self-propelled vehicle, as it is the most lethal."
+  },
+  {
+   "front": "What rule applies to all vehicular traffic in Zimbabwe?",
+   "back": "You are required to Keep to the LEFT of the road."
+  },
+  {
+   "front": "Why must you stay off the roads if under the influence of alcohol?",
+   "back": "Narcotic drugs and alcohol impair your judgment."
+  },
+  {
+   "front": "What should you do before entering a complicated traffic situation?",
+   "back": "Ensure you are completely fit; do not venture in if you are not fit."
+  },
+  {
+   "front": "Why must you never wait for children on the far side of the road?",
+   "back": "They may run excitedly across the road without checking for traffic."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

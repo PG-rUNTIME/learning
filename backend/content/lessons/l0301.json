@@ -1,0 +1,402 @@
+{
+ "id": "l0301",
+ "module_id": "m03",
+ "title": "Approaching and turning at junctions",
+ "summary": "You will know how to safely position your vehicle, signal your intentions, and follow the exact right-of-way rules at road junctions.",
+ "sections": [
+  "2.7 Road junctions"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Road junctions include intersections and access points.",
+   "anchor": "These include intersections and access points",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r2",
+   "rule": "Never make last-minute decisions at a junction; overrun the junction and return to it instead.",
+   "anchor": "never make or act on last-minute decisions; rather overrun the junction",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r3",
+   "rule": "Decide your intended action at a junction early enough to take the correct position on the road.",
+   "anchor": "Decide what you intend doing at the junction ahead in sufficient time",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r4",
+   "rule": "For a left turn, position your vehicle as far to the left of the road as possible.",
+   "anchor": "correct position for a LEFT TURN is as far to the LEFT",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r5",
+   "rule": "For a right turn, position your vehicle as far to the right of your side of the road as possible.",
+   "anchor": "for a RIGHT TURN as far to the RIGHT of your side",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r6",
+   "rule": "If your side of the road is divided by markings, take the correct lane as indicated by those markings.",
+   "anchor": "If your side of the road has been divided by markings",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r7",
+   "rule": "Take all precautions for changing lanes before deviating from your stream of traffic to move into position.",
+   "anchor": "Do not deviate from the lane or stream of traffic you are in",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r8",
+   "rule": "Anticipate the course of other traffic by keeping a sharp lookout for signals indicating their intentions.",
+   "anchor": "keep a sharp lookout for signals indicating intention",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r9",
+   "rule": "Always signal your intention to turn, even if you are already in the correct position for negotiating the junction.",
+   "anchor": "Even when you are in your correct positions for negotiating the junctions, signal",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r10",
+   "rule": "Before entering a junction, slow down or stop if necessary to yield to traffic with the right of way.",
+   "anchor": "Before entering a junction, SLOW DOWN, and even stop if necessary",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r11",
+   "rule": "Only enter a junction if you have the right to do so and are satisfied it is safe.",
+   "anchor": "Do not enter a junction unless you are satisfied not only that you have the right",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r12",
+   "rule": "It is an offence to overtake at a junction unless the side road has a stop or yield sign AND your road has over two lanes.",
+   "anchor": "an offence to overtake at a junction unless: (i) the side road is controlled",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r13",
+   "rule": "You may overtake at a junction if traffic is controlled by a normal traffic signal or police officer.",
+   "anchor": "traffic is being controlled by a normal traffic signal or police officer",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r14",
+   "rule": "You may overtake at a junction if the driver of the other vehicle has indicated their intention to turn.",
+   "anchor": "the driver of the other vehicle has indicated his or her intention to turn",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "id": "r15",
+   "rule": "Never turn right in front of oncoming traffic.",
+   "anchor": "NEVER TURN RIGHT in front of ONCOMING traffic",
+   "section": "2.7 Road junctions"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Approaching Junctions",
+   "subheading": "Incorrect behaviour often results in collisions",
+   "narration": "The Highway Code calls both intersections and access points road junctions. Incorrect behaviour here often results in collisions, so we need a solid plan before we arrive.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0301/39c7ea104f9a.mp3",
+   "duration": 9.29
+  },
+  {
+   "type": "dodont",
+   "heading": "Making Your Decision",
+   "do": [
+    "Decide in sufficient time",
+    "Overrun and return if late"
+   ],
+   "dont": [
+    "Make last-minute decisions"
+   ],
+   "narration": "Never make last-minute decisions at a junction. If you realize too late that you need to turn, the code says you must overrun the junction and return to it. Decide early so you have sufficient time to take your correct position.",
+   "covers": [
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l0301/6f12ff72a89d.mp3",
+   "duration": 11.52
+  },
+  {
+   "type": "scenario",
+   "preset": "turn_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Keep as far left as possible",
+     "tone": "good"
+    },
+    {
+     "at": 0.5,
+     "text": "Signal your intention early",
+     "tone": "good"
+    }
+   ],
+   "narration": "When turning left, place your kombi or car as far to the left of the road as possible. Even when you are already in this correct position, the code states you must signal your intention to turn.",
+   "covers": [
+    "r4",
+    "r9"
+   ],
+   "audio": "lessons/l0301/e56d23db9e79.mp3",
+   "duration": 10.82
+  },
+  {
+   "type": "question",
+   "question": "Where is the correct position for a right turn?",
+   "options": [
+    "As far to the right of your side as possible",
+    "The exact middle of the entire road",
+    "As far to the left as possible"
+   ],
+   "answer_index": 0,
+   "narration": "Left turns are simple, but right turns require careful positioning. Think about where you should place your vehicle when preparing to turn right.",
+   "reveal_narration": "The code says you must be as far to the right of your side of the road as possible. If markings divide your side, follow them into the correct lane shown.",
+   "covers": [
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0301/735016b0c7b1.mp3",
+   "duration": 7.01,
+   "reveal_audio": "lessons/l0301/477dcec51135.mp3",
+   "reveal_duration": 8.14
+  },
+  {
+   "type": "rule",
+   "quote": "Do not deviate from the lane or stream of traffic you are in to move into your correct position before you have taken all the steps and precautions given for 'changing lane'.",
+   "section": "2.7 Road junctions",
+   "narration": "You cannot just swerve to reach your turning position. The code is strict that you must take all the steps and precautions given for changing lane. Do this before you deviate from your stream of traffic.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0301/fd3dd8951b51.mp3",
+   "duration": 10.68
+  },
+  {
+   "type": "points",
+   "heading": "Anticipating Traffic",
+   "items": [
+    {
+     "icon": "eye",
+     "text": "Keep a sharp lookout"
+    },
+    {
+     "icon": "sign",
+     "text": "Watch for indicator signals"
+    },
+    {
+     "icon": "car",
+     "text": "Anticipate cars ahead and behind"
+    }
+   ],
+   "narration": "Traffic movement at junctions is complicated, especially in busy Harare traffic. You must anticipate the course of vehicles ahead of and behind you. Do this by keeping a sharp lookout for signals indicating their intentions.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l0301/bb8e0a3a0f11.mp3",
+   "duration": 12.38
+  },
+  {
+   "type": "compare",
+   "heading": "Entering a Junction",
+   "wrong": {
+    "title": "Forcing your way",
+    "text": "Entering before you are satisfied it is safe."
+   },
+   "right": {
+    "title": "Yielding right of way",
+    "text": "Slowing down or stopping to give precedence."
+   },
+   "narration": "Before you enter the junction, slow down. You must even stop if necessary to give precedence to traffic that enjoys the right of way. Do not enter unless you are satisfied you have the right to do so and it is safe.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l0301/ba11ede799d4.mp3",
+   "duration": 11.35
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r2-yield-sign",
+   "facts": [
+    "Yield right of way",
+    "Look for >2 lanes",
+    "Overtaking exception"
+   ],
+   "narration": "It is an offence to overtake at a junction because your vision is partly obscured. However, an exception exists. You can overtake if the side road has a stop or yield sign, like this one, AND your road has more than two lanes.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l0301/35301ec6df9f.mp3",
+   "duration": 13.27
+  },
+  {
+   "type": "exam",
+   "question_id": "q027",
+   "narration": "Look at this real VID test question. Car C is attempting to overtake at an uncontrolled intersection. The code says it is an offence to overtake at a junction unless specific conditions are met. Since none apply here, Car C is breaking the law.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l0301/d59e32920fe6.mp3",
+   "duration": 14.04
+  },
+  {
+   "type": "question",
+   "question": "When is it legal to overtake at a junction if there are no yield signs?",
+   "options": [
+    "When traffic is controlled by a police officer",
+    "When the vehicle ahead is driving too slowly",
+    "When you sound your horn loudly"
+   ],
+   "answer_index": 0,
+   "narration": "We know overtaking at junctions is generally an offence because your vision is obscured. But think carefully, are there any exceptions to this rule?",
+   "reveal_narration": "Yes. The code says you may overtake if traffic is controlled by a normal traffic signal or police officer. You may also do so if the other driver has indicated their intention to turn.",
+   "covers": [
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l0301/2a58067a9e7d.mp3",
+   "duration": 7.46,
+   "reveal_audio": "lessons/l0301/df20763ed91c.mp3",
+   "reveal_duration": 9.74
+  },
+  {
+   "type": "scenario",
+   "preset": "turn_right",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Position to the right of your side",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Wait for oncoming traffic",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Never turn in front of them",
+     "tone": "bad"
+    }
+   ],
+   "narration": "When making a right turn, wait for oncoming traffic to pass. This applies to cars, cattle, or heavy trucks. The code explicitly states you must NEVER turn right in front of oncoming traffic.",
+   "covers": [
+    "r15"
+   ],
+   "audio": "lessons/l0301/0f1b007a9594.mp3",
+   "duration": 11.64
+  },
+  {
+   "type": "exam",
+   "question_id": "q006",
+   "narration": "In this test picture, Car B is trying to turn right while Car A comes straight towards it. Because the code says never turn right in front of oncoming traffic, Car B is breaking the law by not waiting.",
+   "covers": [
+    "r15"
+   ],
+   "audio": "lessons/l0301/6c0883eaaebb.mp3",
+   "duration": 10.97
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Overrun the junction if you decide too late",
+    "Position far left for left turns",
+    "Position to the right of your side for right turns",
+    "Always signal your intentions",
+    "Never turn right in front of oncoming traffic"
+   ],
+   "narration": "Let us quickly lock in the most important rules. Make decisions early, position yourself correctly for left and right turns, and always use your indicators. Finally, never cut across oncoming traffic when turning right.",
+   "covers": [
+    "r2",
+    "r4",
+    "r5",
+    "r9",
+    "r15"
+   ],
+   "audio": "lessons/l0301/4c045b7b659e.mp3",
+   "duration": 12.7
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must you do if you make a last-minute decision to turn at a junction?",
+   "options": [
+    "Overrun the junction and return to it",
+    "Brake sharply and make the turn anyway",
+    "Reverse slowly back to the turn"
+   ],
+   "answer_index": 0,
+   "why": "The code states you should never act on last-minute decisions; rather overrun the junction and return to it.",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "question": "Why is it generally an offence to overtake at a junction?",
+   "options": [
+    "Because your vision is usually partly obscured",
+    "Because it wastes fuel",
+    "Because there are always pedestrians crossing"
+   ],
+   "answer_index": 0,
+   "why": "The code explicitly says it is dangerous and an offence to overtake at a junction as your vision is usually partly obscured.",
+   "section": "2.7 Road junctions"
+  },
+  {
+   "question": "If you are already in the correct position to negotiate a turn at a junction, do you still need to signal?",
+   "options": [
+    "Yes, always signal your intention to turn",
+    "No, your position is enough warning",
+    "Only if there are cars behind you"
+   ],
+   "answer_index": 0,
+   "why": "The code says even when you are in your correct positions, you must signal your intention if you intend to turn.",
+   "section": "2.7 Road junctions"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Does the term 'road junction' include access points?",
+   "back": "Yes, road junctions include both intersections and access points."
+  },
+  {
+   "front": "Where should you position your vehicle for a left turn?",
+   "back": "As far to the left of the road as possible."
+  },
+  {
+   "front": "Where should you position your vehicle for a right turn?",
+   "back": "As far to the right of your side of the road as possible."
+  },
+  {
+   "front": "Must you signal if you are already in the correct lane for turning?",
+   "back": "Yes, always signal your intention to turn."
+  },
+  {
+   "front": "Is it legal to turn right in front of oncoming traffic?",
+   "back": "No, NEVER turn right in front of oncoming traffic."
+  },
+  {
+   "front": "When can you overtake at a junction without traffic lights or police?",
+   "back": "Only if the side road has a stop/yield sign AND your road has more than two lanes, OR the other driver indicates a turn."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

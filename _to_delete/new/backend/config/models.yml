@@ -1,0 +1,108 @@
+# ---------------------------------------------------------------------------
+# AI model configuration
+# ---------------------------------------------------------------------------
+# Two steps to change which AI the platform uses:
+#   1. Add (or edit) a model under `models:`. The `model:` value is a LiteLLM
+#      model string "<provider>/<model-id>", so any of LiteLLM's 100+ providers
+#      work: openai/, anthropic/, gemini/, vertex_ai/, bedrock/, azure/,
+#      ollama/, openrouter/, nvidia_nim/, groq/, mistral/, together_ai/ ...
+#      (full list: https://docs.litellm.ai/docs/providers)
+#   2. List it under a role in `roles:`. Each role tries its models in order
+#      and falls back to the next one if a model errors or times out.
+#
+# Models whose API key is missing are skipped automatically, so you can list
+# every provider here and only set the keys for the ones you pay for.
+#
+# Quick overrides without editing this file (comma-separated aliases):
+#   LLM_ROLE_TUTOR=gemini-flash,claude-haiku
+#   LLM_ROLE_EMBEDDING=ollama-embed
+#
+# Values like ${ENV_VAR} or ${ENV_VAR:-default} are read from the environment.
+# ---------------------------------------------------------------------------
+
+defaults:
+  timeout: 30          # seconds per attempt
+  retries: 1           # extra attempts on the same model before falling back
+  temperature: 0.2
+  max_tokens: 700
+  circuit_breaker:
+    failures: 5        # consecutive failures before a model is skipped...
+    cooldown: 60       # ...for this many seconds
+
+models:
+  # ---- Anthropic ----
+  claude-haiku:
+    model: anthropic/claude-haiku-5-5
+    api_key: ${ANTHROPIC_API_KEY:-}
+  claude-sonnet:
+    model: anthropic/claude-sonnet-5-5
+    api_key: ${ANTHROPIC_API_KEY:-}
+    max_tokens: 1200
+
+  # ---- OpenAI ----
+  gpt-luna:
+    model: openai/gpt-5.6-luna
+    api_key: ${OPENAI_API_KEY:-}
+    reasoning_effort: minimal   # "thinking" eats the token budget on short tasks
+
+  # ---- Google ----
+  gemini-flash:
+    model: gemini/gemini-3.5-flash
+    api_key: ${GEMINI_API_KEY:-}
+    reasoning_effort: minimal   # without this, short replies can come back empty
+    temperature: null           # Gemini 3+ is deprecating sampling params
+
+  # ---- OpenRouter (one key, hundreds of models) ----
+  openrouter-default:
+    model: openrouter/${OPENROUTER_MODEL:-meta-llama/llama-4-maverick}
+    api_key: ${OPENROUTER_API_KEY:-}
+
+  # ---- NVIDIA NIM ----
+  nim-default:
+    model: nvidia_nim/${NIM_MODEL:-meta/llama-3.3-70b-instruct}
+    api_key: ${NVIDIA_API_KEY:-}
+
+  # ---- Local (Ollama): no key needed, only a reachable server ----
+  ollama-chat:
+    model: ollama/${OLLAMA_CHAT_MODEL:-llama3.1}
+    api_base: ${OLLAMA_BASE_URL:-}
+    requires: api_base          # skipped unless OLLAMA_BASE_URL is set
+    timeout: 60
+
+  # ---- Embedding models (used to search the highway code) ----
+  # All embedding models listed in one role MUST produce vectors of the same
+  # size, and that size must equal EMBEDDING_DIM. Switching to a different size
+  # means re-running `llb ingest-highway-code`.
+  openai-embed:
+    model: openai/text-embedding-3-small
+    api_key: ${OPENAI_API_KEY:-}
+    dimensions: 1536
+  gemini-embed:
+    model: gemini/gemini-embedding-001
+    api_key: ${GEMINI_API_KEY:-}
+    dimensions: 1536
+  ollama-embed:
+    model: ollama/${OLLAMA_EMBED_MODEL:-nomic-embed-text}
+    api_base: ${OLLAMA_BASE_URL:-}
+    requires: api_base
+    dimensions: 768
+
+  # ---- Offline fake model for tests and local development without keys ----
+  fake:
+    model: fake/echo
+    dimensions: 1536
+
+roles:
+  # Answers learners' free-form questions using the highway code (RAG).
+  tutor: [claude-haiku, gemini-flash, gpt-luna, openrouter-default, nim-default, ollama-chat]
+  # Explains why an answer is right or wrong after a quiz question. Gets the question picture, so use
+  # vision-capable models here (Claude, Gemini, GPT and Llama 4 are; llama3.1 is not).
+  explain: [claude-haiku, gemini-flash, gpt-luna, openrouter-default, ollama-chat]
+  # Rewrites short follow-up messages ("and for trucks?") into full questions.
+  query_rewrite: [gemini-flash, claude-haiku, gpt-luna, ollama-chat]
+  # Decides whether a message is about driving at all (keeps the bot on topic).
+  guard: [gemini-flash, claude-haiku, gpt-luna, ollama-chat]
+  # Reads scanned pages (e.g. the highway code PDF) into text. Needs vision-capable models.
+  ocr: [gemini-flash, claude-sonnet, gpt-luna]
+  # Turns text into vectors for search. Same vector size across the list!
+  embedding: [openai-embed, gemini-embed]

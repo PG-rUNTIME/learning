@@ -1,0 +1,428 @@
+{
+ "id": "l0601",
+ "module_id": "m06",
+ "title": "Signals by other road users",
+ "summary": "You will know exactly how and when to signal your intentions clearly to other road users, using both indicators and correct hand signals.",
+ "sections": [
+  "2.12 Signals by other road-users"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Give clear and correct signals to show your intentions; do not just dangle your arm or hand out of the window.",
+   "anchor": "giving clear and correct signals—do not just dangle your arm",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r2",
+   "rule": "Signalling alone does not give you the right to execute your intention; you must also make sure it is safe to do so.",
+   "anchor": "signalling alone does not necessarily give you the right to carry out your intention",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r3",
+   "rule": "As a general rule, you must signal well before you begin to brake.",
+   "anchor": "As a general rule, signal well before you brake.",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r4",
+   "rule": "Signal what you intend to do before doing it, rather than signalling what you are already doing.",
+   "anchor": "it is no use signalling what you are already doing, you should signal",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r5",
+   "rule": "To signal slowing down, extend your right arm with the palm facing down, and move the arm slowly up and down with a loose wrist.",
+   "anchor": "extend the right arm with the palm of the hand turned downwards, and move the arm slowly",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r6",
+   "rule": "To signal a right turn, extend your right arm rigidly straight out horizontally with the palm facing forward.",
+   "anchor": "extend the right arm with the palm of the hand turned to the front and hold them rigid",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r7",
+   "rule": "To signal a left turn, extend your right arm and rotate it anti-clockwise from the shoulder.",
+   "anchor": "extend the right arm and rotate it from the shoulder in an anti-clockwise direction.",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r8",
+   "rule": "On a two-wheeled vehicle, signal a left turn by extending your left arm horizontally or keeping the upper arm down with the forearm horizontal.",
+   "anchor": "extending the left arm horizontally with the palm of the hand facing forward",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r9",
+   "rule": "Riders of two-wheeled vehicles should use their right arm to signal right turns.",
+   "anchor": "The right arm should be used for right turns.",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r10",
+   "rule": "To signal stopping, extend your right arm with the forearm and hand pointing vertically upwards and the palm facing forward.",
+   "anchor": "extend the right arm with the forearm and hand in a vertical position",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r11",
+   "rule": "To indicate following traffic may overtake on the right, extend your right arm below shoulder level and move it backwards and forwards.",
+   "anchor": "extending the right arm and hand below shoulder level and moving them backwards and forward.",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r12",
+   "rule": "If using direction indicators, ensure they work properly and return to neutral after you complete your turn.",
+   "anchor": "make sure they are in good working order and that they return to neutral",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r13",
+   "rule": "In ordinary city traffic, signal your intention to turn at least 50 metres before you turn.",
+   "anchor": "Signal at least 50 metres before you turn in ordinary city traffic",
+   "section": "2.12 Signals by other road-users (page 11)"
+  },
+  {
+   "id": "r14",
+   "rule": "When travelling at high speed on a main road, signal your intention to turn at least 100 metres before the turn.",
+   "anchor": "and 100 metres before you turn when travelling at high speed on a main road.",
+   "section": "2.12 Signals by other road-users (page 11)"
+  }
+ ],
+ "minutes_target": 4,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Mastering Road Signals",
+   "subheading": "Never be the driver who turns without a warning.",
+   "narration": "We have all seen a kombi suddenly turn without warning, causing chaos. Communicating on the road is vital. The code states you must let others know what you intend to do by giving clear and correct signals.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0601/f5b466e8781a.mp3",
+   "duration": 12.74
+  },
+  {
+   "type": "scenario",
+   "preset": "lane_change",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Signal before moving",
+     "tone": "good"
+    },
+    {
+     "at": 0.5,
+     "text": "Do not dangle your arm",
+     "tone": "bad"
+    }
+   ],
+   "narration": "The code says you must signal what you actually intend to do before you do it. It is no use signalling what you are already doing. Also, give proper signals; do not just casually dangle your arm or hand out the window.",
+   "covers": [
+    "r1",
+    "r4"
+   ],
+   "audio": "lessons/l0601/2f117d5a0cbd.mp3",
+   "duration": 12.43
+  },
+  {
+   "type": "rule",
+   "quote": "signalling alone does not necessarily give you the right to carry out your intention; you must be sure that it is safe to do so.",
+   "section": "2.12 Signals by other road-users",
+   "narration": "A flashing indicator is a request, not a command. The Highway Code strictly tells us that signalling alone does not give you the right to just execute your turn. You must always make sure the road is clear first.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0601/fad3c38c5a13.mp3",
+   "duration": 11.71
+  },
+  {
+   "type": "question",
+   "question": "When must you signal your intention if you need to brake?",
+   "options": [
+    "At the exact moment you press the brake",
+    "Well before you begin to brake",
+    "After you have started slowing down"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you are driving down Samora Machel Avenue and need to stop. When should you tell the traffic behind you about your plan?",
+   "reveal_narration": "As a general rule, you must signal well before you brake. Remember, you should signal what you are actually going to do, not what you are already doing.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0601/1f3badfceab6.mp3",
+   "duration": 7.08,
+   "reveal_audio": "lessons/l0601/9e03279427dd.mp3",
+   "reveal_duration": 8.18
+  },
+  {
+   "type": "points",
+   "heading": "Hand Signals: Speed and Stopping",
+   "items": [
+    {
+     "icon": "hand",
+     "text": "Slowing: Right arm palm down, moving up and down slowly"
+    },
+    {
+     "icon": "hand",
+     "text": "Stopping: Right arm and forearm vertical upwards, palm forward"
+    }
+   ],
+   "narration": "To signal slowing down, extend your right arm with the palm facing down, and move the arm slowly up and down with a loose wrist. To stop, point your right forearm vertically upwards with the palm facing forward.",
+   "covers": [
+    "r5",
+    "r10"
+   ],
+   "audio": "lessons/l0601/596d862ed381.mp3",
+   "duration": 12.07
+  },
+  {
+   "type": "scenario",
+   "preset": "turn_right",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Right arm rigid",
+     "tone": "good"
+    },
+    {
+     "at": 0.5,
+     "text": "Straight out horizontally",
+     "tone": "info"
+    }
+   ],
+   "narration": "If you are turning right at a busy intersection in Bulawayo and need to use a hand signal, extend your right arm rigidly straight out horizontally. Make sure your palm faces forward.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0601/34c640ebfbee.mp3",
+   "duration": 10.73
+  },
+  {
+   "type": "points",
+   "heading": "Turning Left",
+   "items": [
+    {
+     "icon": "car",
+     "text": "In a car: Extend right arm and rotate anti-clockwise"
+    },
+    {
+     "icon": "motorbike",
+     "text": "On a 2-wheeler: Extend left arm horizontally"
+    }
+   ],
+   "narration": "Turning left is different depending on your vehicle. In a car, extend your right arm out the window and rotate it anti-clockwise. But on a two-wheeled vehicle, simply extend your left arm out horizontally with the palm forward.",
+   "covers": [
+    "r7",
+    "r8"
+   ],
+   "audio": "lessons/l0601/d27ce0adabfc.mp3",
+   "duration": 11.71
+  },
+  {
+   "type": "question",
+   "question": "Which arm should a motorcyclist use to signal a right turn?",
+   "options": [
+    "The left arm",
+    "The right arm",
+    "Both arms alternating"
+   ],
+   "answer_index": 1,
+   "narration": "Motorcyclists and cyclists sit out in the open, which gives them different signalling options. Think about how a rider would show they are turning right.",
+   "reveal_narration": "The code clearly states that riders of two-wheeled vehicles should use their right arm to signal right turns.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0601/f6bc266c7f3f.mp3",
+   "duration": 7.78,
+   "reveal_audio": "lessons/l0601/35fb7e61acd3.mp3",
+   "reveal_duration": 6.02
+  },
+  {
+   "type": "dodont",
+   "heading": "Letting Others Overtake",
+   "do": [
+    "Extend right arm below shoulder",
+    "Move arm backwards and forwards"
+   ],
+   "dont": [
+    "Dangle hand aimlessly",
+    "Signal if unsafe"
+   ],
+   "narration": "Sometimes you are driving a heavy vehicle slowly and want to help traffic behind you. Indicate they can overtake on your right by extending your right arm below shoulder level, moving it backwards and forwards.",
+   "covers": [
+    "r1",
+    "r11"
+   ],
+   "audio": "lessons/l0601/d0d74009503d.mp3",
+   "duration": 11.62
+  },
+  {
+   "type": "exam",
+   "question_id": "q120",
+   "narration": "Here is a real VID test question. It asks why hand signals should be used. The correct answer is to let others know what you intend to do. The code says you must communicate clearly, rather than just dangling your arm.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0601/ddcdbc9709f0.mp3",
+   "duration": 11.83
+  },
+  {
+   "type": "rule",
+   "quote": "If your vehicle has direction indicators, you may signal with these, but make sure they are in good working order and that they return to neutral when your turn is complete.",
+   "section": "2.12 Signals by other road-users",
+   "narration": "Most of us use electric direction indicators. If you use these, ensure they work properly. Crucially, check that they return to neutral after your turn is complete so you do not confuse other drivers.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l0601/a38641efecd9.mp3",
+   "duration": 10.99
+  },
+  {
+   "type": "number",
+   "value": "50",
+   "unit": "metres",
+   "caption": "Signal distance in city traffic",
+   "narration": "Timing is everything. When navigating ordinary city traffic, like downtown Harare, you must signal your intention to turn at least 50 metres before you actually turn. This ensures everyone gets the message in time.",
+   "covers": [
+    "r13"
+   ],
+   "audio": "lessons/l0601/fade9301f0e3.mp3",
+   "duration": 12.24
+  },
+  {
+   "type": "scenario",
+   "preset": "overtaking",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "High speed needs early warning",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Signal 100m before turning",
+     "tone": "good"
+    }
+   ],
+   "narration": "Out on an open main road, speeds are much faster. The code requires that when travelling at high speed, you must signal your intention to turn at least 100 metres before the turn.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l0601/08230dfc4cfc.mp3",
+   "duration": 9.65
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Signal clearly before acting",
+    "Signalling does not guarantee right of way",
+    "Signal well before you brake",
+    "Cancel indicators after turning",
+    "Signal 50m in town, 100m on main roads"
+   ],
+   "narration": "Here are the main points. Always signal clearly before acting, but remember a signal does not give you the right of way. Know your proper hand signals, switch indicators off after turning, and signal early based on your speed.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r12",
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l0601/abcff7fa7448.mp3",
+   "duration": 12.84
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the correct hand signal for slowing down?",
+   "options": [
+    "Right arm straight up with palm forward",
+    "Right arm palm down, moving slowly up and down",
+    "Left arm horizontal with palm forward"
+   ],
+   "answer_index": 1,
+   "why": "The code states to signal slowing down, extend the right arm with the palm turned downwards, and move it slowly up and down keeping the wrist loose.",
+   "section": "2.12 Signals by other road-users"
+  },
+  {
+   "question": "When travelling at high speed on a main road, when should you signal a turn?",
+   "options": [
+    "At least 50 metres before turning",
+    "At least 100 metres before turning",
+    "Just as you begin to turn the wheel"
+   ],
+   "answer_index": 1,
+   "why": "The code requires you to signal your intention to turn at least 100 metres before the turn when travelling at high speed on a main road.",
+   "section": "2.12 Signals by other road-users"
+  },
+  {
+   "question": "What must you do with your direction indicators after completing a turn?",
+   "options": [
+    "Leave them on for 50 metres",
+    "Ensure they return to neutral",
+    "Use a hand signal to cancel them"
+   ],
+   "answer_index": 1,
+   "why": "If your vehicle has direction indicators, you must make sure that they return to neutral when your turn is complete.",
+   "section": "2.12 Signals by other road-users"
+  },
+  {
+   "question": "Does giving a clear signal give you the immediate right to carry out your turn?",
+   "options": [
+    "Yes, as long as you used the correct signal",
+    "Yes, if you signalled well before braking",
+    "No, you must still make sure it is safe to do so"
+   ],
+   "answer_index": 2,
+   "why": "The code warns that signalling alone does not necessarily give you the right to carry out your intention; you must be sure that it is safe.",
+   "section": "2.12 Signals by other road-users"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the general rule for signalling before you brake?",
+   "back": "You must signal well before you brake."
+  },
+  {
+   "front": "What is the hand signal for stopping?",
+   "back": "Extend the right arm upwards with the forearm vertical and palm facing forward."
+  },
+  {
+   "front": "What is the hand signal for turning right?",
+   "back": "Extend the right arm rigidly straight out horizontally, palm facing forward."
+  },
+  {
+   "front": "What is the hand signal for a left turn from a car?",
+   "back": "Extend the right arm and rotate it anti-clockwise from the shoulder."
+  },
+  {
+   "front": "How far in advance must you signal a turn in ordinary city traffic?",
+   "back": "At least 50 metres before you turn."
+  },
+  {
+   "front": "How far in advance must you signal a turn on a high-speed main road?",
+   "back": "At least 100 metres before you turn."
+  },
+  {
+   "front": "How do you hand signal that traffic may overtake you on the right?",
+   "back": "Extend the right arm below shoulder level and move it backwards and forwards."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

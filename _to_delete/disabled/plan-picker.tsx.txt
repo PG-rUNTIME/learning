@@ -1,0 +1,237 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import { useRouter } from 'next/navigation';
+import { toast } from 'sonner';
+
+import { Badge } from '@/components/ui/badge';
+import { Button } from '@/components/ui/button';
+import { Card, CardContent, CardDescription, CardHeader, CardTitle } from '@/components/ui/card';
+import { Input } from '@/components/ui/input';
+import { Spinner } from '@/components/ui/spinner';
+import { ApiRequestError, api, post } from '@/lib/api-client';
+import type { Payment, PlanOffer, Tier, Usage } from '@/lib/types';
+import { cn } from '@/lib/utils';
+
+const lim = (n: number | null, unit: string) => (n == null ? `Unlimited ${unit}` : `${n} ${unit}`);
+
+function features(t: Tier): string[] {
+  const mocks =
+    t.mock_tests == null
+      ? 'Unlimited mock tests'
+      : t.id === 'free'
+        ? `${t.mock_tests} mock test (25 questions)`
+        : `${t.mock_tests} mock tests every 30 days`;
+  return [
+    t.questions_per_day == null ? 'Unlimited practice questions' : `${t.questions_per_day} practice questions a day`,
+    mocks,
+    'Explanations for every mock test answer',
+    t.tutor_per_day == null ? 'Unlimited tutor questions' : `${lim(t.tutor_per_day, 'tutor questions a day')}`,
+    t.review_mistakes ? 'Review your mistakes' : 'No mistake review'
+  ];
+}
+
+/** Free / Basic / Pro cards. Choosing a paid plan asks for the EcoCash number, then waits for the payment. */
+export function PlanPicker({
+  tiers,
+  plans,
+  usage,
+  demo
+}: {
+  tiers: Tier[];
+  plans: PlanOffer[];
+  usage: Usage;
+  demo: boolean;
+}) {
+  const [switching, setSwitching] = useState<string | null>(null);
+  const demoSwitch = async (plan: string, label: string) => {
+    setSwitching(plan);
+    try {
+      await post('plans/demo-upgrade', { plan });
+      toast.success(`You are now on the ${label} plan (demo).`);
+      router.refresh();
+    } catch (e) {
+      toast.error((e as ApiRequestError).message ?? 'Could not change plan.');
+    } finally {
+      setSwitching(null);
+    }
+  };
+  const router = useRouter();
+  const [choice, setChoice] = useState<PlanOffer | null>(null);
+  const [phone, setPhone] = useState('');
+  const [busy, setBusy] = useState(false);
+  const [payment, setPayment] = useState<Payment | null>(null);
+  const timer = useRef<ReturnType<typeof setInterval> | null>(null);
+
+  const stop = () => {
+    if (timer.current) clearInterval(timer.current);
+    timer.current = null;
+  };
+  useEffect(() => stop, []);
+
+  const poll = (id: string) => {
+    stop();
+    let tries = 0;
+    timer.current = setInterval(async () => {
+      tries++;
+      try {
+        const p = await api<Payment>(`payments/${id}`);
+        setPayment(p);
+        if (p.status === 'paid') {
+          stop();
+          toast.success('Payment received. Your plan is active!');
+          router.refresh();
+        } else if (['failed', 'cancelled', 'disputed', 'refunded', 'amount_mismatch'].includes(p.status)) {
+          stop();
+        }
+      } catch {
+        /* keep trying */
+      }
+      if (tries > 60) stop(); // about 4 minutes
+    }, 4000);
+  };
+
+  const pay = async () => {
+    if (!choice) return;
+    setBusy(true);
+    try {
+      const p = await post<Payment>('payments', { plan: choice.id, method: 'ecocash', phone });
+      setPayment(p);
+      poll(p.id);
+    } catch (e) {
+      toast.error((e as ApiRequestError).message ?? 'Could not start the payment.');
+    } finally {
+      setBusy(false);
+    }
+  };
+
+  const reset = () => {
+    stop();
+    setPayment(null);
+    setChoice(null);
+  };
+
+  const waiting = payment && !['paid', 'failed', 'cancelled', 'disputed', 'refunded', 'amount_mismatch'].includes(payment.status);
+
+  return (
+    <div className='flex flex-col gap-6'>
+      <div className='grid gap-4 md:grid-cols-3'>
+        {tiers.map((t) => {
+          const offer = plans.find((p) => p.tier === t.id);
+          const current = usage.plan === t.id;
+          return (
+            <Card key={t.id} className={cn(current && 'border-primary', t.id === 'pro' && 'shadow-md')}>
+              <CardHeader>
+                <div className='flex items-center justify-between'>
+                  <CardTitle className='text-xl'>{t.label}</CardTitle>
+                  {current && <Badge>Your plan</Badge>}
+                </div>
+                <CardDescription className='text-foreground text-3xl font-bold'>
+                  {offer ? `$${Number(offer.amount).toFixed(0)}` : '$0'}
+                  <span className='text-muted-foreground text-sm font-normal'> / month</span>
+                </CardDescription>
+              </CardHeader>
+              <CardContent className='flex flex-col gap-4'>
+                <ul className='flex flex-col gap-2 text-sm'>
+                  {features(t).map((f) => (
+                    <li key={f} className={cn('flex gap-2', f.startsWith('No ') && 'text-muted-foreground')}>
+                      <span aria-hidden>{f.startsWith('No ') ? '–' : '✓'}</span>
+                      {f}
+                    </li>
+                  ))}
+                </ul>
+                {/* PAYMENTS DISABLED for now: the EcoCash checkout is commented out until Paynow is set up.
+                {offer ? (
+                  <Button
+                    variant={t.id === 'pro' ? 'default' : 'outline'}
+                    disabled={!!payment}
+                    onClick={() => setChoice(offer)}
+                  >
+                    {current ? 'Renew with EcoCash' : `Choose ${t.label}`}
+                  </Button>
+                ) : ( */}
+                {demo ? (
+                  <Button
+                    variant={current ? 'ghost' : t.id === 'pro' ? 'default' : 'outline'}
+                    disabled={current || switching !== null}
+                    onClick={() => demoSwitch(offer ? offer.id : 'free', t.label)}
+                  >
+                    {switching === (offer ? offer.id : 'free') && <Spinner />}
+                    {current ? 'Current plan' : `Switch to ${t.label} (demo)`}
+                  </Button>
+                ) : (
+                  <Button variant='ghost' disabled>
+                    {current ? 'Current plan' : offer ? 'Payments coming soon' : 'Free forever'}
+                  </Button>
+                )}
+                {/* )} */}
+              </CardContent>
+            </Card>
+          );
+        })}
+      </div>
+
+      {choice && (
+        <Card>
+          <CardHeader>
+            <CardTitle>
+              Pay ${Number(choice.amount).toFixed(2)} for {choice.label} with EcoCash
+            </CardTitle>
+            <CardDescription>
+              {usage.has_pass && usage.plan !== choice.tier
+                ? 'Switching plans starts the new plan now.'
+                : 'You will get a prompt on your phone to approve the payment.'}
+            </CardDescription>
+          </CardHeader>
+          <CardContent className='flex flex-col gap-4'>
+            {!payment && (
+              <div className='flex max-w-md flex-col gap-3 sm:flex-row'>
+                <Input
+                  inputMode='tel'
+                  placeholder='EcoCash number, e.g. 0771234567'
+                  value={phone}
+                  onChange={(e) => setPhone(e.target.value)}
+                  aria-label='EcoCash number'
+                />
+                <Button onClick={pay} disabled={busy || phone.replace(/\D/g, '').length < 9}>
+                  {busy && <Spinner />}
+                  Pay now
+                </Button>
+                <Button variant='ghost' onClick={reset} disabled={busy}>
+                  Cancel
+                </Button>
+              </div>
+            )}
+            {waiting && (
+              <div className='flex items-start gap-3 text-sm'>
+                <Spinner />
+                <div>
+                  <p className='font-medium'>Waiting for your approval…</p>
+                  <p className='text-muted-foreground'>
+                    {payment.instructions ?? 'Check your phone and enter your EcoCash PIN.'}
+                  </p>
+                </div>
+              </div>
+            )}
+            {payment?.status === 'paid' && (
+              <div className='flex items-center gap-3'>
+                <p className='text-success font-medium'>Paid. Thank you! Your plan is active.</p>
+                <Button variant='outline' onClick={reset}>
+                  Done
+                </Button>
+              </div>
+            )}
+            {payment && !waiting && payment.status !== 'paid' && (
+              <div className='flex items-center gap-3'>
+                <p className='text-destructive text-sm'>The payment was not completed ({payment.status}).</p>
+                <Button variant='outline' onClick={reset}>
+                  Try again
+                </Button>
+              </div>
+            )}
+          </CardContent>
+        </Card>
+      )}
+    </div>
+  );
+}

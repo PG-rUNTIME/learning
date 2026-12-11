@@ -1,0 +1,763 @@
+{
+ "id": "l1205",
+ "module_id": "m12",
+ "title": "Traffic lights and flashing signals",
+ "summary": "Learners will be able to identify all traffic light and lane signal configurations, understand the precise legal meanings of light sequences and arrows, and know when to yield or stop at intersections in Zimbabwe.",
+ "sections": [
+  "18.2 Road traffic signs-summary of symbols and signs › Signals",
+  "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications",
+  "18.2 Road traffic signs-summary of symbols and signs › Flashing Lights"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Sign S1 is a standard traffic light signal.",
+   "anchor": "[Sign: standard traffic light signal, S1]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r2",
+   "rule": "Sign S1(L) is a traffic light signal with an additional light section on the top right.",
+   "anchor": "[Sign: traffic light signal with additional light section on top right, S1(L)]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r3",
+   "rule": "Sign S1B is a traffic light signal that features bus symbols.",
+   "anchor": "[Sign: traffic light signal with bus symbols, S1B]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r4",
+   "rule": "Sign S1T is a traffic light signal that features tram symbols.",
+   "anchor": "[Sign: traffic light signal with tram symbols, S1T]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r5",
+   "rule": "Sign S1A is a traffic light signal displaying a green arrow pointing up.",
+   "anchor": "[Sign: traffic light signal with green arrow pointing up, S1A]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r6",
+   "rule": "Sign S1AR is a traffic light signal displaying green arrows pointing right.",
+   "anchor": "[Sign: traffic light signal with green arrows pointing right, S1AR]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r7",
+   "rule": "Sign S1AL is a traffic light signal displaying green arrows pointing left.",
+   "anchor": "[Sign: traffic light signal with green arrows pointing left, S1AL]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r8",
+   "rule": "Sign S2 is a traffic light signal displaying a green arrow pointing right.",
+   "anchor": "[Sign: traffic light signal with green arrow pointing right, S2]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r9",
+   "rule": "Sign S3 is a traffic light signal displaying a green arrow pointing left.",
+   "anchor": "[Sign: traffic light signal with green arrow pointing left, S3]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r10",
+   "rule": "Sign S4 is a traffic light signal displaying a green arrow pointing up.",
+   "anchor": "[Sign: traffic light signal with green arrow pointing up, S4]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r11",
+   "rule": "Sign S5 is a traffic light signal displaying green arrows pointing left and right.",
+   "anchor": "[Sign: traffic light signal with green arrows pointing left and right, S5]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r12",
+   "rule": "Sign S6 is a traffic light signal displaying a green arrow pointing left.",
+   "anchor": "[Sign: traffic light signal with green arrow pointing left, S6]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r13",
+   "rule": "Sign S7 is a traffic light signal displaying a green arrow pointing right.",
+   "anchor": "[Sign: traffic light signal with green arrow pointing right, S7]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r14",
+   "rule": "Sign S8 is an L-shaped traffic light signal.",
+   "anchor": "[Sign: L-shaped traffic light signal, S8]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r15",
+   "rule": "Sign S8B is an L-shaped traffic light signal that features bus symbols.",
+   "anchor": "[Sign: L-shaped traffic light signal with bus symbols, S8B]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r16",
+   "rule": "Sign S8T is an L-shaped traffic light signal that features tram symbols.",
+   "anchor": "[Sign: L-shaped traffic light signal with tram symbols, S8T]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r17",
+   "rule": "Sign S9 is a traffic light with red, amber, green circles and a green left arrow.",
+   "anchor": "[Sign: traffic light S9 with red, amber, green circles and green left arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r18",
+   "rule": "Sign S9B is a traffic light displaying red, amber, and green circles.",
+   "anchor": "[Sign: traffic light S9B with red, amber, green circles]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r19",
+   "rule": "Sign S9T is a traffic light with red, amber, green circles and a green right arrow.",
+   "anchor": "[Sign: traffic light S9T with red, amber, green circles and green right arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r20",
+   "rule": "Sign S10R is a traffic light displaying a green right arrow.",
+   "anchor": "[Sign: traffic light S10R with green right arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r21",
+   "rule": "Sign S10L is a traffic light displaying a green left arrow.",
+   "anchor": "[Sign: traffic light S10L with green left arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r22",
+   "rule": "Sign S11 is a traffic light signal that includes pedestrian symbols.",
+   "anchor": "[Sign: traffic light S11 with pedestrian symbols]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r23",
+   "rule": "Sign S12 is a traffic light signal displaying red and green circles.",
+   "anchor": "[Sign: traffic light S12 with red and green circles]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r24",
+   "rule": "Sign S13 is a traffic light with red, amber, green circles and a green right arrow.",
+   "anchor": "[Sign: traffic light S13 with red, amber, green circles and green right arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r25",
+   "rule": "Sign S14 is a traffic light with red, amber, green circles and green left and straight arrows.",
+   "anchor": "[Sign: traffic light S14 with red, amber, green circles and green left and straight arrows]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r26",
+   "rule": "Sign S15 features red, amber, green circles alongside green right and left arrows.",
+   "anchor": "[Sign: traffic light S15 with red, amber, green circles, green right arrow, and green left arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r27",
+   "rule": "Sign S16 is a lane signal displaying a green downward arrow.",
+   "anchor": "[Sign: lane signal S16 with green downward arrow]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r28",
+   "rule": "Sign S17 is a lane signal displaying a red cross.",
+   "anchor": "[Sign: lane signal S17 with red cross]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r29",
+   "rule": "Sign S18 is a lane signal with a yellow diagonal arrow pointing down and left.",
+   "anchor": "[Sign: lane signal S18 with yellow diagonal arrow pointing down and left]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r30",
+   "rule": "Sign S19 is a lane signal with a yellow diagonal arrow pointing down and right.",
+   "anchor": "[Sign: lane signal S19 with yellow diagonal arrow pointing down and right]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r31",
+   "rule": "Sign S20 is a signal displaying red and green circles.",
+   "anchor": "[Sign: signal S20 with red and green circles]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Signals (page 28)"
+  },
+  {
+   "id": "r32",
+   "rule": "A red traffic light means no vehicle facing it is permitted to cross the Stop line.",
+   "anchor": "no vehicle facing the signal shall cross the \"Stop\" line.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r33",
+   "rule": "A green light allows you to proceed straight ahead, left, or right with due care, unless a specific regulatory sign forbids it.",
+   "anchor": "proceed straight ahead or to the left or to the right",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r34",
+   "rule": "An amber light in a sequence means you must not cross the Stop line unless you are too close to stop safely when it appears.",
+   "anchor": "the vehicle is so close to the \"Stop\" line, that a stop cannot safely be made",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r35",
+   "rule": "A fixed or flashing amber light alone means proceed cautiously and give precedence to traffic approaching from the right.",
+   "anchor": "shall give precedence to traffic approaching on the road on the right hand side.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r36",
+   "rule": "A green arrow allows vehicles to proceed in the direction indicated, with due care, regardless of any other illuminated lights.",
+   "anchor": "proceed straight ahead, or to the left or to the right as indicated by the arrow",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r37",
+   "rule": "Sign S3 can be a traffic light configured with red, amber, and green left arrow lenses.",
+   "anchor": "[Sign: traffic light S3 with red, amber, and green left arrow lenses]",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r38",
+   "rule": "When a green arrow is shown alongside a red light, you must give precedence to other traffic already within the intersection.",
+   "anchor": "illuminated in conjunction with the red lens, traffic facing the signal shall give precedence",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r39",
+   "rule": "A green arrow pointing left or right will not be lit with a green light unless all other traffic is facing a red light.",
+   "anchor": "shall be illuminated in conjunction with the green lens, unless all other traffic",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r40",
+   "rule": "If a traffic signal shows only an amber light during off-peak hours, you must exercise particular caution and yield to all right-hand traffic.",
+   "anchor": "shall give precedence to all traffic approaching from a road on the right hand side.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r41",
+   "rule": "It is an offence to enter a traffic-light-controlled intersection in a straight ahead lane if you are unable to proceed through it without stopping.",
+   "anchor": "it is an offence to enter an intersection controlled by traffic lights in a straight ahead lane",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r42",
+   "rule": "When moving forward on a green light, you must give consideration to pedestrians crossing and stop if necessary.",
+   "anchor": "give consideration to pedestrians crossing with the lights, and stop if necessary.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r43",
+   "rule": "Disobeying a traffic light instruction or attempting to beat the red light are highly dangerous and criminally punishable violations of the law.",
+   "anchor": "Disobeying the instruction of a traffic light or trying to \"beat the red\" are violations",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications (page 29)"
+  },
+  {
+   "id": "r44",
+   "rule": "A flashing yellow light emphasizes a danger warning, regulatory sign, or signal, or serves on its own to warn road users to be cautious.",
+   "anchor": "emphasize the existence of a danger warning sign, a regulatory sign or a signal",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Flashing Lights (page 29)"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Traffic Lights and Flashing Signals",
+   "subheading": "Who really has the right of way late at night?",
+   "narration": "Ever wondered who has the right of way at a flashing amber light late at night in Harare? We are breaking down every traffic signal rule you need for your VID test.",
+   "covers": [],
+   "audio": "lessons/l1205/14000e6241da.mp3",
+   "duration": 8.76
+  },
+  {
+   "type": "scenario",
+   "preset": "traffic_lights",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Red light means stop",
+     "tone": "good"
+    },
+    {
+     "at": 0.6,
+     "text": "Green light allows movement",
+     "tone": "info"
+    }
+   ],
+   "narration": "When you approach an intersection and see a red light, the code says no vehicle facing it is permitted to cross the Stop line. A green light allows you to proceed straight ahead, left, or right with due care, unless a specific regulatory sign forbids it.",
+   "covers": [
+    "r32",
+    "r33"
+   ],
+   "audio": "lessons/l1205/e21e5e2828b5.mp3",
+   "duration": 12.7
+  },
+  {
+   "type": "points",
+   "heading": "The Two Meanings of Amber",
+   "items": [
+    {
+     "icon": "light",
+     "text": "In sequence: stop unless too close"
+    },
+    {
+     "icon": "warning",
+     "text": "Alone/flashing: caution, yield to right"
+    }
+   ],
+   "narration": "An amber light in a sequence means you must not cross the Stop line unless you are too close to stop safely. However, a fixed or flashing amber light alone means you must proceed cautiously and give precedence to traffic approaching from the right.",
+   "covers": [
+    "r34",
+    "r35"
+   ],
+   "audio": "lessons/l1205/a8c4603b9085.mp3",
+   "duration": 13.22
+  },
+  {
+   "type": "signs",
+   "heading": "Standard Signals",
+   "signs": [
+    "s1",
+    "s1-l",
+    "s1b",
+    "s1t"
+   ],
+   "narration": "Here are standard traffic lights. Sign S1 is the basic signal. Sign S1(L) has an additional light section on the top right. Watch for S1B showing bus symbols, and S1T for trams.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l1205/cf15e4aef866.mp3",
+   "duration": 11.52
+  },
+  {
+   "type": "rule",
+   "quote": "Disobeying the instruction of a traffic light or trying to \"beat the red\" are violations of the law, and amongst the most criminally dangerous actions that can be perpetrated on the road.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications",
+   "narration": "Some kombi drivers rush through a late amber, causing fatal crashes. The code states that disobeying a traffic light instruction or attempting to beat the red light are highly dangerous and criminally punishable violations of the law.",
+   "covers": [
+    "r43"
+   ],
+   "audio": "lessons/l1205/026c46203302.mp3",
+   "duration": 12.26
+  },
+  {
+   "type": "signs",
+   "heading": "Green Directional Arrows",
+   "signs": [
+    "s1a",
+    "s1ar",
+    "s1al"
+   ],
+   "narration": "Green arrows direct specific lanes. Sign S1A displays a green arrow pointing up for straight traffic. S1AR shows green arrows pointing right, and S1AL displays green arrows pointing left.",
+   "covers": [
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1205/d62148568c8c.mp3",
+   "duration": 12.36
+  },
+  {
+   "type": "sign_focus",
+   "sign": "s3",
+   "facts": [
+    "Includes a red lens",
+    "Includes an amber lens",
+    "Green left arrow lens"
+   ],
+   "narration": "Sign S3 is a traffic light configured specifically with red, amber, and green left arrow lenses. It tells left-turning traffic exactly when they may proceed.",
+   "covers": [
+    "r9",
+    "r37"
+   ],
+   "audio": "lessons/l1205/228235d14d6b.mp3",
+   "duration": 10.46
+  },
+  {
+   "type": "question",
+   "question": "If a green arrow points left alongside a red light, what must you do before proceeding?",
+   "options": [
+    "Go immediately without checking",
+    "Yield to traffic within the intersection",
+    "Wait for the green lens to illuminate"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you want to turn left. The left green arrow lights up, but the main lens is still solid red. What must you do before turning?",
+   "reveal_narration": "The code says when a green arrow is shown alongside a red light, you must give precedence to other traffic already within the intersection. Only then can you proceed.",
+   "covers": [
+    "r38"
+   ],
+   "audio": "lessons/l1205/331ef477fe6a.mp3",
+   "duration": 7.58,
+   "reveal_audio": "lessons/l1205/eb256a5b67ad.mp3",
+   "reveal_duration": 9.22
+  },
+  {
+   "type": "signs",
+   "heading": "More Directional Signals",
+   "signs": [
+    "s2",
+    "s4",
+    "s5"
+   ],
+   "narration": "Here are more configurations. Sign S2 displays a green arrow pointing right. Sign S4 has a green arrow pointing up. Sign S5 displays green arrows pointing both left and right.",
+   "covers": [
+    "r8",
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l1205/0489ed2558f7.mp3",
+   "duration": 12.84
+  },
+  {
+   "type": "exam",
+   "question_id": "q031",
+   "narration": "This real VID question asks what to do facing a red robot with an illuminated straight ahead Green arrow. The code says a green arrow allows vehicles to proceed in the indicated direction with due care, regardless of any other illuminated lights. The correct answer is to proceed straight ahead.",
+   "covers": [
+    "r36"
+   ],
+   "audio": "lessons/l1205/9ee102c2cb10.mp3",
+   "duration": 16.06
+  },
+  {
+   "type": "signs",
+   "heading": "L-Shaped and Arrow Signals",
+   "signs": [
+    "s6",
+    "s7",
+    "s8"
+   ],
+   "narration": "Sign S6 has a green arrow pointing left, and S7 points right. Notice the shape of Sign S8. The code identifies this as an L-shaped traffic light signal.",
+   "covers": [
+    "r12",
+    "r13",
+    "r14"
+   ],
+   "audio": "lessons/l1205/ec5957b64fa3.mp3",
+   "duration": 9.34
+  },
+  {
+   "type": "dodont",
+   "heading": "Blocked Intersections",
+   "do": [
+    "Wait behind the Stop line",
+    "Ensure your exit is clear"
+   ],
+   "dont": [
+    "Enter going straight if blocked",
+    "Stop inside the intersection"
+   ],
+   "narration": "Traffic in Harare gets heavy. The code says it is an offence to enter a traffic-light-controlled intersection in a straight ahead lane if you are unable to proceed through it without stopping.",
+   "covers": [
+    "r41"
+   ],
+   "audio": "lessons/l1205/ea6b72adf137.mp3",
+   "duration": 9.79
+  },
+  {
+   "type": "signs",
+   "heading": "Public Transport & Complex Signals",
+   "signs": [
+    "s8b",
+    "s8t",
+    "s9"
+   ],
+   "narration": "The L-shaped signals also cater for public transport. S8B features bus symbols, while S8T has tram symbols. Sign S9 is a traffic light with red, amber, green circles and a green left arrow.",
+   "covers": [
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "audio": "lessons/l1205/2c9b8129e9da.mp3",
+   "duration": 13.06
+  },
+  {
+   "type": "points",
+   "heading": "Pedestrians on a Green Light",
+   "items": [
+    {
+     "icon": "pedestrian",
+     "text": "Give consideration to pedestrians crossing with the lights"
+    },
+    {
+     "icon": "hand",
+     "text": "Stop if necessary"
+    }
+   ],
+   "narration": "When your robot turns green, your right of way is not absolute. The code says when moving forward on a green light, you must give consideration to pedestrians crossing with the lights, and stop if necessary.",
+   "covers": [
+    "r42"
+   ],
+   "audio": "lessons/l1205/495e69f6b1d9.mp3",
+   "duration": 12.1
+  },
+  {
+   "type": "signs",
+   "heading": "Combinations and Arrows",
+   "signs": [
+    "s9b",
+    "s9t",
+    "s10r"
+   ],
+   "narration": "Sign S9B shows the standard red, amber, and green circles. S9T adds a green right arrow to those circles. Sign S10R stands alone displaying just a green right arrow.",
+   "covers": [
+    "r18",
+    "r19",
+    "r20"
+   ],
+   "audio": "lessons/l1205/bf84cdbd6d41.mp3",
+   "duration": 12.1
+  },
+  {
+   "type": "exam",
+   "question_id": "q191",
+   "narration": "This test question shows a signal with a green left arrow. It asks what the light regulates. To answer correctly, remember the code states a green arrow allows vehicles to proceed in the indicated direction with due care.",
+   "covers": [
+    "r36"
+   ],
+   "audio": "lessons/l1205/6d76bde8b39a.mp3",
+   "duration": 12.36
+  },
+  {
+   "type": "signs",
+   "heading": "More Signal Configurations",
+   "signs": [
+    "s10l",
+    "s12",
+    "s13"
+   ],
+   "narration": "Sign S10L displays that green left arrow. Sign S12 is a two-light signal showing only red and green circles. Sign S13 includes red, amber, green circles and a green right arrow.",
+   "covers": [
+    "r21",
+    "r23",
+    "r24"
+   ],
+   "audio": "lessons/l1205/7a224660e6b7.mp3",
+   "duration": 13.7
+  },
+  {
+   "type": "sign_focus",
+   "sign": "s11",
+   "facts": [
+    "Traffic light signal",
+    "Pedestrian symbols",
+    "Listed in the code"
+   ],
+   "narration": "When driving near schools or busy streets, you may see this specific signal. The code states that Sign S11 is a traffic light signal that includes pedestrian symbols.",
+   "covers": [
+    "r22"
+   ],
+   "audio": "lessons/l1205/3163c5ca0e1c.mp3",
+   "duration": 9.46
+  },
+  {
+   "type": "signs",
+   "heading": "Complex Multi-Arrow Signals",
+   "signs": [
+    "s14",
+    "s15",
+    "s20"
+   ],
+   "narration": "Sign S14 combines red, amber, and green circles with left and straight green arrows. Sign S15 features the circles alongside right and left green arrows. Sign S20 simply displays red and green circles.",
+   "covers": [
+    "r25",
+    "r26",
+    "r31"
+   ],
+   "audio": "lessons/l1205/a00e9b37abcb.mp3",
+   "duration": 13.37
+  },
+  {
+   "type": "question",
+   "question": "If you see a green arrow illuminated alongside a green main lens, what must the other traffic be facing?",
+   "options": [
+    "A red light",
+    "A flashing amber light",
+    "A green left arrow"
+   ],
+   "answer_index": 0,
+   "narration": "You approach an intersection and see a green arrow pointing left, and the main lens is also green. What does this combination guarantee about the traffic crossing your path?",
+   "reveal_narration": "The code says a green arrow pointing left or right will not be illuminated in conjunction with a green lens unless all other traffic at the junction is facing a red light.",
+   "covers": [
+    "r39"
+   ],
+   "audio": "lessons/l1205/4c7a9d4ac3e2.mp3",
+   "duration": 8.98,
+   "reveal_audio": "lessons/l1205/28ff3f4ed5f8.mp3",
+   "reveal_duration": 10.3
+  },
+  {
+   "type": "signs",
+   "heading": "Overhead Lane Signals",
+   "signs": [
+    "s16",
+    "s17"
+   ],
+   "narration": "The code lists specific lane signals. Sign S16 is a lane signal displaying a green downward arrow. Alongside it in the code is Sign S17, which is a lane signal displaying a red cross.",
+   "covers": [
+    "r27",
+    "r28"
+   ],
+   "audio": "lessons/l1205/8b114a545d5d.mp3",
+   "duration": 11.95
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Flashing amber light",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Yield to right-hand traffic",
+     "tone": "good"
+    }
+   ],
+   "narration": "Late at night in Bulawayo, the full traffic light sequence might not run. The code says if a signal shows only an amber light during off-peak hours, you must exercise particular caution and yield to all right-hand traffic.",
+   "covers": [
+    "r40"
+   ],
+   "audio": "lessons/l1205/1f08c5489fc0.mp3",
+   "duration": 12.58
+  },
+  {
+   "type": "signs",
+   "heading": "Diagonal Arrow Signals",
+   "signs": [
+    "s18",
+    "s19"
+   ],
+   "narration": "Here are two more lane signals listed in the summary. Sign S18 is a lane signal with a yellow diagonal arrow pointing down and left. Sign S19 is a lane signal with a yellow diagonal arrow pointing down and right.",
+   "covers": [
+    "r29",
+    "r30"
+   ],
+   "audio": "lessons/l1205/0800190a45fa.mp3",
+   "duration": 13.39
+  },
+  {
+   "type": "sign_focus",
+   "sign": "ss3",
+   "facts": [
+    "Flashing yellow lights",
+    "Emphasizes danger",
+    "Warns to use caution"
+   ],
+   "narration": "Sign SS3 features flashing yellow lights above a sign. The code states the purpose of this flashing yellow light is to emphasize a danger warning or regulatory sign, or on its own, to warn road users to be cautious.",
+   "covers": [
+    "r44"
+   ],
+   "audio": "lessons/l1205/b28c5c1cbe2e.mp3",
+   "duration": 13.37
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Red means do not cross the Stop line",
+    "Amber in sequence means stop unless too close",
+    "Green arrow lets you proceed in that direction",
+    "Give precedence to pedestrians on green",
+    "Beating the red light is a criminal offence",
+    "Flashing amber means caution and yield right"
+   ],
+   "narration": "Let us lock in the most critical facts. Red means no crossing the stop line unless directed by a green arrow. A green arrow gives you permission to proceed with care, and beating a red light is a severe crime.",
+   "covers": [],
+   "audio": "lessons/l1205/4083d5f7eeb4.mp3",
+   "duration": 11.47
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must you do if a green arrow points left but the main lens is red?",
+   "options": [
+    "Give precedence to other traffic already within the intersection",
+    "Stop and wait for the green lens to illuminate",
+    "Proceed immediately without checking for traffic"
+   ],
+   "answer_index": 0,
+   "why": "The code says when a green arrow pointing left or right is illuminated with a red lens, traffic facing the signal shall give precedence to other traffic within the intersection.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications"
+  },
+  {
+   "question": "It is an offence to enter a traffic-light-controlled intersection in a straight ahead lane if:",
+   "options": [
+    "The green light has been on for more than ten seconds",
+    "You are unable to proceed through it without having to stop",
+    "There are pedestrians waiting on the sidewalk"
+   ],
+   "answer_index": 1,
+   "why": "The code states it is an offence to enter an intersection in a straight ahead lane if traffic conditions are such that you are unlikely to be able to proceed through without having to stop.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Meaning of light indications"
+  },
+  {
+   "question": "What is the purpose of the flashing yellow light shown in Sign SS3?",
+   "options": [
+    "To indicate that the road ahead is closed",
+    "To give public transport vehicles absolute right of way",
+    "To emphasize a danger warning or warn users to exercise caution"
+   ],
+   "answer_index": 2,
+   "why": "The code says the purpose of the flashing yellow light is to emphasize the existence of a danger warning sign, a regulatory sign, or on its own, to warn road users to exercise caution.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › Flashing Lights"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does a red traffic light mean?",
+   "back": "No vehicle facing the signal shall cross the Stop line."
+  },
+  {
+   "front": "What does a fixed or flashing amber light alone mean?",
+   "back": "Proceed with caution and give precedence to traffic approaching from the right."
+  },
+  {
+   "front": "What symbol is shown on lane signal S17?",
+   "back": "A red cross.",
+   "sign": "s17"
+  },
+  {
+   "front": "What must you do when moving forward on a green light?",
+   "back": "Give consideration to pedestrians crossing with the lights, and stop if necessary."
+  },
+  {
+   "front": "What does Sign S11 indicate?",
+   "back": "It is a traffic light signal that includes pedestrian symbols.",
+   "sign": "s11"
+  },
+  {
+   "front": "What is the consequence of trying to 'beat the red' light?",
+   "back": "It is a violation of the law and a criminally dangerous action."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

@@ -1,0 +1,728 @@
+{
+ "id": "l1401",
+ "module_id": "m14",
+ "title": "Keeping your vehicle roadworthy",
+ "summary": "You will know how to keep your vehicle roadworthy and comply with safety requirements for components like brakes, tyres, and trailers.",
+ "sections": [
+  "20. The condition of your vehicle",
+  "20. The condition of your vehicle › All vehicles",
+  "20. The condition of your vehicle › Motor vehicles drawing trailers and caravans",
+  "20. The condition of your vehicle › Steering",
+  "20. The condition of your vehicle › Brakes",
+  "20. The condition of your vehicle › Tyres",
+  "20. The condition of your vehicle › Exhaust and Silencer",
+  "20. The condition of your vehicle › Hooter",
+  "20. The condition of your vehicle › Rear View Mirror",
+  "20. The condition of your vehicle › Windscreen, windows and wipers",
+  "20. The condition of your vehicle › Lights",
+  "20. The condition of your vehicle › Direction indicators",
+  "20. The condition of your vehicle › Reflectors",
+  "20. The condition of your vehicle › Projecting loads",
+  "20. The condition of your vehicle › Doors",
+  "20. The condition of your vehicle › Safety belts",
+  "20. The condition of your vehicle › Couplings",
+  "20. The condition of your vehicle › Identification",
+  "20. The condition of your vehicle › Connections",
+  "20. The condition of your vehicle › Suspension"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "It is a legal offence to drive a vehicle that is unroadworthy.",
+   "anchor": "it is against the law to drive an unroadworthy vehicle",
+   "section": "20. The condition of your vehicle › All vehicles (page 32)"
+  },
+  {
+   "id": "r2",
+   "rule": "You must ensure you use vehicle parts that have been approved by a recognised standards body.",
+   "anchor": "use vehicle parts that have been approved by a recognised standards body",
+   "section": "20. The condition of your vehicle › All vehicles (page 32)"
+  },
+  {
+   "id": "r3",
+   "rule": "A vehicle is strictly prohibited from drawing more than three trailers.",
+   "anchor": "No vehicle may draw more than three trailers.",
+   "section": "20. The condition of your vehicle › Motor vehicles drawing trailers and caravans (page 32)"
+  },
+  {
+   "id": "r4",
+   "rule": "The steering wheel of your vehicle must not have more than 45 degrees of free play.",
+   "anchor": "Your steering wheel must not have more than 45 degrees of free play.",
+   "section": "20. The condition of your vehicle › Steering (page 32)"
+  },
+  {
+   "id": "r5",
+   "rule": "Your vehicle's brakes must always be effective and efficient.",
+   "anchor": "Brakes must be effective and efficient.",
+   "section": "20. The condition of your vehicle › Brakes (page 32)"
+  },
+  {
+   "id": "r6",
+   "rule": "Your vehicle's tyres must have a minimum tread depth of 1mm.",
+   "anchor": "have sufficient tread (a minimum of 1mm tread depth)",
+   "section": "20. The condition of your vehicle › Tyres (page 32)"
+  },
+  {
+   "id": "r7",
+   "rule": "Tyres must be correctly inflated according to the specifications provided by the manufacturer.",
+   "anchor": "correctly inflated, as per the manufacturer's specifications.",
+   "section": "20. The condition of your vehicle › Tyres (page 32)"
+  },
+  {
+   "id": "r8",
+   "rule": "Hard-braking, fast cornering, and rapid acceleration will damage your vehicle's tyres.",
+   "anchor": "Hard-braking, fast cornering and rapid acceleration damage your tyres.",
+   "section": "20. The condition of your vehicle › Tyres (page 32)"
+  },
+  {
+   "id": "r9",
+   "rule": "You should periodically change your tyres round according to the manufacturer's recommendations.",
+   "anchor": "changing them round periodically, as per the manufacturer's recommendation.",
+   "section": "20. The condition of your vehicle › Tyres (page 32)"
+  },
+  {
+   "id": "r10",
+   "rule": "Exhaust gases resulting from leaks in the system are odourless but highly poisonous.",
+   "anchor": "Beware of leaks in the exhaust system. Exhaust gases are odourless but poisonous.",
+   "section": "20. The condition of your vehicle › Exhaust and Silencer (page 32)"
+  },
+  {
+   "id": "r11",
+   "rule": "Your vehicle must be fitted with an efficient exhaust silencer.",
+   "anchor": "Be considerate to yourself and others and have an efficient silencer.",
+   "section": "20. The condition of your vehicle › Exhaust and Silencer (page 32)"
+  },
+  {
+   "id": "r12",
+   "rule": "Make sure your hooter works, but only use it when it is absolutely necessary.",
+   "anchor": "See that it works, but only use it when absolutely necessary.",
+   "section": "20. The condition of your vehicle › Hooter (page 32)"
+  },
+  {
+   "id": "r13",
+   "rule": "Ensure that your rear view mirror is clean and properly adjusted at all times.",
+   "anchor": "See that it is clean and properly adjusted.",
+   "section": "20. The condition of your vehicle › Rear View Mirror (page 33)"
+  },
+  {
+   "id": "r14",
+   "rule": "If your central mirror's view is obscured, you are required to fit both left and right-hand wing mirrors.",
+   "anchor": "you require both left- and right-hand wing mirrors.",
+   "section": "20. The condition of your vehicle › Rear View Mirror (page 33)"
+  },
+  {
+   "id": "r15",
+   "rule": "Do not obscure your view by placing stickers on the glass of your vehicle.",
+   "anchor": "Do not obscure your view by putting stickers on the glass.",
+   "section": "20. The condition of your vehicle › Windscreen, windows and wipers (page 33)"
+  },
+  {
+   "id": "r16",
+   "rule": "Your headlamps must be properly adjusted and the dipping mechanism must function correctly.",
+   "anchor": "Your headlamps MUST be correctly adjusted and your dipping mechanism MUST function properly.",
+   "section": "20. The condition of your vehicle › Lights (page 33)"
+  },
+  {
+   "id": "r17",
+   "rule": "The front direction indicators on your vehicle must be either white or amber.",
+   "anchor": "Front indicators must be white or amber",
+   "section": "20. The condition of your vehicle › Direction indicators (page 33)"
+  },
+  {
+   "id": "r18",
+   "rule": "The rear direction indicators on your vehicle must be either red or amber.",
+   "anchor": "whilst rear indicators must be red or amber.",
+   "section": "20. The condition of your vehicle › Direction indicators (page 33)"
+  },
+  {
+   "id": "r19",
+   "rule": "Your vehicle must have efficient white reflectors at the front and red ones at the rear.",
+   "anchor": "efficient reflectors: white ones at the front, and red ones at the rear.",
+   "section": "20. The condition of your vehicle › Reflectors (page 33)"
+  },
+  {
+   "id": "r20",
+   "rule": "During the day, any load projecting behind your vehicle must be marked with a red cloth.",
+   "anchor": "projecting behind your vehicle must be marked with a red cloth by day",
+   "section": "20. The condition of your vehicle › Projecting loads (page 33)"
+  },
+  {
+   "id": "r21",
+   "rule": "At night, any load projecting behind your vehicle must be marked with a red lamp or red reflective material.",
+   "anchor": "and a red lamp or red reflective material at night.",
+   "section": "20. The condition of your vehicle › Projecting loads (page 33)"
+  },
+  {
+   "id": "r22",
+   "rule": "You must check the security of all door catches on your vehicle.",
+   "anchor": "Check the security of all door catches.",
+   "section": "20. The condition of your vehicle › Doors (page 33)"
+  },
+  {
+   "id": "r23",
+   "rule": "You must wear safety belts, and they must be approved by a recognised standards body.",
+   "anchor": "you MUST wear them. Use safety belts approved by a recognised standards body.",
+   "section": "20. The condition of your vehicle › Safety belts (page 33)"
+  },
+  {
+   "id": "r24",
+   "rule": "Safety belts are compulsory for cars registered on or after 1 January 1980.",
+   "anchor": "Safety belts are compulsory for cars registered on or after 1 January 1980.",
+   "section": "20. The condition of your vehicle › Safety belts (page 33)"
+  },
+  {
+   "id": "r25",
+   "rule": "When towing a trailer or caravan, safety chains must be fitted in addition to the draw-bar.",
+   "anchor": "In addition to the draw-bar, safety chains MUST be fitted.",
+   "section": "20. The condition of your vehicle › Couplings (page 33)"
+  },
+  {
+   "id": "r26",
+   "rule": "A towed vehicle must display a reflective white \"T\" on its extreme right front panel.",
+   "anchor": "reflective white \"T\" that you are required to display on the extreme right panel",
+   "section": "20. The condition of your vehicle › Identification (page 33)"
+  },
+  {
+   "id": "r27",
+   "rule": "You must display a red reflective \"T\" on the right side at the rear of any trailer.",
+   "anchor": "display a red reflective \"T\" on the right side at the rear of the trailer.",
+   "section": "20. The condition of your vehicle › Identification (page 33)"
+  },
+  {
+   "id": "r28",
+   "rule": "All trailers must have adequate brakes, except for light two-wheeled trailers.",
+   "anchor": "All trailers (except for light two-wheeled trailers) must have adequate brakes.",
+   "section": "20. The condition of your vehicle › Identification (page 33)"
+  },
+  {
+   "id": "r29",
+   "rule": "If trailer brakes aren't operated by the towing vehicle or overrun brakes, someone must ride the trailer to operate them.",
+   "anchor": "Unless these types are fitted, someone must be carried on the trailer specifically to operate its brakes.",
+   "section": "20. The condition of your vehicle › Identification (page 33)"
+  },
+  {
+   "id": "r30",
+   "rule": "Broken, splayed, worn, or leaking suspension parts must not be used on your vehicle.",
+   "anchor": "Broken, splayed, worn or leaking suspension parts should not be used.",
+   "section": "20. The condition of your vehicle › Suspension (page 33)"
+  }
+ ],
+ "minutes_target": 7,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Keeping Your Vehicle Roadworthy",
+   "subheading": "Badly kept vehicles are incredibly dangerous.",
+   "narration": "Good drivers take care of their vehicles. It is against the law to drive an unroadworthy vehicle, and badly kept vehicles are dangerous. The code says many collisions happen simply because a mechanical fault made a car go out of control.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1401/d232f1ea4057.mp3",
+   "duration": 12.24
+  },
+  {
+   "type": "scenario",
+   "preset": "breakdown",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Regular VID inspections",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Standards approved parts",
+     "tone": "info"
+    }
+   ],
+   "narration": "See that your vehicle is regularly inspected at a Vehicle Inspection Depot. They offer a thorough check for a nominal fee. If your kombi or car needs repairs, the code says you must ensure you use parts approved by a recognised standards body.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1401/0cb961fe5f00.mp3",
+   "duration": 12.89
+  },
+  {
+   "type": "number",
+   "value": "45",
+   "unit": "degrees",
+   "caption": "Maximum steering free play",
+   "narration": "With faulty steering, you are in danger, and without steering you have no control over your vehicle. The highway code strictly states that your steering wheel must not have more than 45 degrees of free play.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1401/95e70c84ad3c.mp3",
+   "duration": 11.11
+  },
+  {
+   "type": "exam",
+   "question_id": "q185",
+   "narration": "Let us check how this rule appears in a real VID exam. The question asks for the maximum allowed steering free play.",
+   "reveal_narration": "The correct answer is 45 degrees. As the code explains, too much free play means you lose direct control, so this specific limit is strictly enforced.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1401/1d7e1b91f579.mp3",
+   "duration": 7.01,
+   "reveal_audio": "lessons/l1401/627db0223803.mp3",
+   "reveal_duration": 8.88
+  },
+  {
+   "type": "scenario",
+   "preset": "animals",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Animals on the road",
+     "tone": "bad"
+    },
+    {
+     "at": 0.7,
+     "text": "Effective brakes",
+     "tone": "good"
+    }
+   ],
+   "narration": "When cattle suddenly cross a rural road, you need to stop quickly. This is why the code states your brakes must be effective and efficient. Never delay fixing a faulty brake pedal.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1401/d843353a0731.mp3",
+   "duration": 9.38
+  },
+  {
+   "type": "number",
+   "value": "1",
+   "unit": "millimetre",
+   "caption": "Minimum tyre tread depth",
+   "narration": "Blow-outs at high speed have resulted in many deaths and injuries on our roads. Ensure that your tyres have sufficient tread. The law requires a minimum of 1 millimetre of tread depth.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l1401/37df58d8dc39.mp3",
+   "duration": 10.25
+  },
+  {
+   "type": "points",
+   "heading": "Looking After Your Tyres",
+   "items": [
+    {
+     "icon": "speed",
+     "text": "Inflate to manufacturer specs"
+    },
+    {
+     "icon": "tool",
+     "text": "Change them round periodically"
+    }
+   ],
+   "narration": "To get the most out of your tyres, keep them correctly inflated according to the manufacturer's specifications. The code also recommends changing them round periodically to ensure they wear evenly.",
+   "covers": [
+    "r7",
+    "r9"
+   ],
+   "audio": "lessons/l1401/11e610a323d3.mp3",
+   "duration": 10.85
+  },
+  {
+   "type": "dodont",
+   "heading": "Avoid Damaging Your Tyres",
+   "do": [
+    "Drive smoothly",
+    "Brake gently"
+   ],
+   "dont": [
+    "Hard-braking",
+    "Fast cornering",
+    "Rapid acceleration"
+   ],
+   "narration": "Treat your tyres with care. The highway code clearly warns that hard-braking, fast cornering, and rapid acceleration will damage your tyres. Smooth driving protects your vehicle and saves you money.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1401/401fd638d28b.mp3",
+   "duration": 11.86
+  },
+  {
+   "type": "compare",
+   "heading": "Exhaust and Silencer",
+   "wrong": {
+    "title": "Exhaust Leaks",
+    "text": "Odourless but highly poisonous gases"
+   },
+   "right": {
+    "title": "Efficient Silencer",
+    "text": "Be considerate to yourself and others"
+   },
+   "narration": "Beware of leaks in your exhaust system, because exhaust gases are completely odourless but highly poisonous. You must also fit your vehicle with an efficient silencer to be considerate to yourself and others.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l1401/ff9fce304b94.mp3",
+   "duration": 11.26
+  },
+  {
+   "type": "question",
+   "question": "When are you allowed to use your vehicle's hooter?",
+   "options": [
+    "When a kombi cuts you off",
+    "When greeting a friend",
+    "Only when absolutely necessary"
+   ],
+   "answer_index": 2,
+   "narration": "You are driving in busy Bulawayo traffic and someone blocks your path. What does the code say about using your hooter?",
+   "reveal_narration": "When you need your hooter, you need it badly, so see that it works. However, the code insists you must only use it when absolutely necessary.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l1401/1d6ee043cc00.mp3",
+   "duration": 6.5,
+   "reveal_audio": "lessons/l1401/49e7b8300336.mp3",
+   "reveal_duration": 8.54
+  },
+  {
+   "type": "points",
+   "heading": "Clear Visibility and Security",
+   "items": [
+    {
+     "icon": "eye",
+     "text": "Clean rear view mirror"
+    },
+    {
+     "icon": "x",
+     "text": "No stickers on glass"
+    },
+    {
+     "icon": "check",
+     "text": "Secure door catches"
+    }
+   ],
+   "narration": "Good visibility is of primary importance. Ensure your rear view mirror is clean and properly adjusted, and do not obscure your view by putting stickers on the glass. Also, always check the security of all door catches.",
+   "covers": [
+    "r13",
+    "r15",
+    "r22"
+   ],
+   "audio": "lessons/l1401/143e1d038da4.mp3",
+   "duration": 12.98
+  },
+  {
+   "type": "compare",
+   "heading": "When Your View is Blocked",
+   "wrong": {
+    "title": "Obscured Central Mirror",
+    "text": "When drawing a trailer or load"
+   },
+   "right": {
+    "title": "Wing Mirrors",
+    "text": "Required on both left and right"
+   },
+   "narration": "If your central mirror does not give you a clear view to the rear because you are drawing a trailer or carrying a load, you require both left- and right-hand wing mirrors.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l1401/d7bb7549e2e7.mp3",
+   "duration": 8.93
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Clean lamps and reflectors",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Correctly adjusted headlamps",
+     "tone": "info"
+    }
+   ],
+   "narration": "Good lighting prevents accidents at night. Make sure all your lights, including stop lights, are lighting up efficiently. Your headlamps must be correctly adjusted, and your dipping mechanism must function properly.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l1401/6bbc42c650db.mp3",
+   "duration": 12.58
+  },
+  {
+   "type": "points",
+   "heading": "Direction Indicators",
+   "items": [
+    {
+     "icon": "light",
+     "text": "Front must be white or amber"
+    },
+    {
+     "icon": "light",
+     "text": "Rear must be red or amber"
+    },
+    {
+     "icon": "warning",
+     "text": "Check that they work"
+    }
+   ],
+   "narration": "Front direction indicators must be white or amber, whilst rear indicators must be red or amber. Make sure they work, or you may mislead yourself and others, with serious consequences.",
+   "covers": [
+    "r17",
+    "r18"
+   ],
+   "audio": "lessons/l1401/05317035b5b5.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "exam",
+   "question_id": "q223",
+   "narration": "Here is a VID test question about visibility on your vehicle. It asks what colour your reflectors should be.",
+   "reveal_narration": "The correct answer is white at the front and red at the back. The code says you must see that your vehicle is fitted with efficient reflectors in exactly these colours.",
+   "covers": [
+    "r19"
+   ],
+   "audio": "lessons/l1401/cf4fc3a74871.mp3",
+   "duration": 6.6,
+   "reveal_audio": "lessons/l1401/a99665e2cc82.mp3",
+   "reveal_duration": 9.0
+  },
+  {
+   "type": "compare",
+   "heading": "Marking Projecting Loads",
+   "wrong": {
+    "title": "Nighttime Marking",
+    "text": "Red lamp or red reflective material"
+   },
+   "right": {
+    "title": "Daytime Marking",
+    "text": "Marked with a red cloth"
+   },
+   "narration": "If a load projects behind your vehicle, road-users behind you need a warning. The code states it must be marked with a red cloth by day, and a red lamp or red reflective material at night.",
+   "covers": [
+    "r20",
+    "r21"
+   ],
+   "audio": "lessons/l1401/73656d78dca2.mp3",
+   "duration": 10.54
+  },
+  {
+   "type": "points",
+   "heading": "Safety Belts",
+   "items": [
+    {
+     "icon": "seatbelt",
+     "text": "Must be standards approved"
+    },
+    {
+     "icon": "info",
+     "text": "Save lives in collisions"
+    },
+    {
+     "icon": "car",
+     "text": "Compulsory from 1 January 1980"
+    }
+   ],
+   "narration": "Safety belts often save drivers and passengers from the worst effects of collisions, so you must wear them. They are compulsory for cars registered on or after 1 January 1980 and must be approved by a recognised standards body.",
+   "covers": [
+    "r23",
+    "r24"
+   ],
+   "audio": "lessons/l1401/6217121296dc.mp3",
+   "duration": 12.53
+  },
+  {
+   "type": "number",
+   "value": "3",
+   "unit": "trailers",
+   "caption": "Maximum allowed to be drawn",
+   "narration": "Moving on to towing on Zimbabwe's roads. Note that no vehicle is permitted to draw more than three trailers at any one time.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1401/f4cdbe72ce62.mp3",
+   "duration": 7.2
+  },
+  {
+   "type": "rule",
+   "quote": "In addition to the draw-bar, safety chains MUST be fitted.",
+   "section": "20. The condition of your vehicle › Couplings",
+   "narration": "Connections for brakes and lighting between a towing vehicle and trailer should be sound and firmly fixed. The caravan must be securely attached, and safety chains must be fitted alongside the draw-bar.",
+   "covers": [
+    "r25"
+   ],
+   "audio": "lessons/l1401/844e0f1bdf92.mp3",
+   "duration": 11.76
+  },
+  {
+   "type": "sign_focus",
+   "sign": "towed-vehicle",
+   "facts": [
+    "Reflective white 'T'",
+    "Extreme right front panel",
+    "Warns drivers at night"
+   ],
+   "narration": "Unless other road-users know you are towing, they may make serious errors of judgment, especially at night. You must display a reflective white 'T' on the extreme right front panel of the towed vehicle to warn approaching drivers.",
+   "covers": [
+    "r26"
+   ],
+   "audio": "lessons/l1401/36eae27ca70a.mp3",
+   "duration": 12.53
+  },
+  {
+   "type": "exam",
+   "question_id": "q250",
+   "narration": "This real VID test question asks where warning reflective 'T' plates are fitted. Think about the white and red 'T' signs we just discussed.",
+   "reveal_narration": "They are fitted on a towed trailer. While the white 'T' sits at the front, you are also required to display a red reflective 'T' on the right side at the rear of the trailer.",
+   "covers": [
+    "r27"
+   ],
+   "audio": "lessons/l1401/c74f0690190a.mp3",
+   "duration": 8.83,
+   "reveal_audio": "lessons/l1401/97087a8b6b3e.mp3",
+   "reveal_duration": 8.95
+  },
+  {
+   "type": "points",
+   "heading": "Trailer Brakes",
+   "items": [
+    {
+     "icon": "check",
+     "text": "Adequate brakes required"
+    },
+    {
+     "icon": "truck",
+     "text": "Can be overrun or towing vehicle operated"
+    },
+    {
+     "icon": "pedestrian",
+     "text": "Otherwise someone must operate them"
+    }
+   ],
+   "narration": "All trailers, except for light two-wheeled ones, must have adequate brakes. If they are not operated from the towing vehicle or by the trailer's pressure on the draw-bar, someone must be carried on the trailer specifically to operate its brakes.",
+   "covers": [
+    "r28",
+    "r29"
+   ],
+   "audio": "lessons/l1401/818a79dac1cf.mp3",
+   "duration": 13.49
+  },
+  {
+   "type": "question",
+   "question": "Which condition makes suspension parts illegal to use on your vehicle?",
+   "options": [
+    "Being painted black",
+    "Broken, splayed or leaking",
+    "Made of coilspring"
+   ],
+   "answer_index": 1,
+   "narration": "All types of suspension, whether leaf spring, coil spring, rubber or pneumatic, should be in efficient working order. What specific damage makes them illegal?",
+   "reveal_narration": "The code is strict. Broken, splayed, worn, or leaking suspension parts should not be used. If your suspension is compromised, your vehicle is unroadworthy.",
+   "covers": [
+    "r30"
+   ],
+   "audio": "lessons/l1401/5fac768f1529.mp3",
+   "duration": 9.0,
+   "reveal_audio": "lessons/l1401/77cc64bca2ff.mp3",
+   "reveal_duration": 9.38
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Check tyres and steering",
+    "Use approved parts",
+    "Ensure lights and brakes work",
+    "Mark loads and trailers clearly"
+   ],
+   "narration": "A roadworthy vehicle protects you and everyone else. Always check your tyres, brakes, and steering. Use approved parts, ensure all lights and reflectors are clean, and mark trailers clearly with safety chains and T-plates.",
+   "covers": [
+    "r1",
+    "r6",
+    "r15",
+    "r25",
+    "r27"
+   ],
+   "audio": "lessons/l1401/4baddee21feb.mp3",
+   "duration": 11.74
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the maximum allowed free play for a steering wheel?",
+   "options": [
+    "10 degrees",
+    "45 degrees",
+    "90 degrees"
+   ],
+   "answer_index": 1,
+   "why": "Your steering wheel must not have more than 45 degrees of free play.",
+   "section": "20. The condition of your vehicle › Steering"
+  },
+  {
+   "question": "How must a projecting load be marked during the day?",
+   "options": [
+    "With a red lamp",
+    "With a yellow flag",
+    "With a red cloth"
+   ],
+   "answer_index": 2,
+   "why": "Any load projecting behind your vehicle must be marked with a red cloth by day and a red lamp or reflective material at night.",
+   "section": "20. The condition of your vehicle › Projecting loads"
+  },
+  {
+   "question": "What colour must the reflective 'T' on the extreme right front panel of a towed vehicle be?",
+   "options": [
+    "Red",
+    "White",
+    "Amber"
+   ],
+   "answer_index": 1,
+   "why": "The reflective white 'T' that you are required to display on the extreme right panel of the towed vehicle serves to warn approaching drivers at night.",
+   "section": "20. The condition of your vehicle › Identification"
+  },
+  {
+   "question": "Which of these actions will damage your tyres?",
+   "options": [
+    "Driving on rural roads",
+    "Fast cornering",
+    "Changing them round periodically"
+   ],
+   "answer_index": 1,
+   "why": "Hard-braking, fast cornering and rapid acceleration damage your tyres.",
+   "section": "20. The condition of your vehicle › Tyres"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the minimum tyre tread depth required?",
+   "back": "1mm"
+  },
+  {
+   "front": "What colour reflectors must you fit on the front and rear?",
+   "back": "White at the front, and red at the rear."
+  },
+  {
+   "front": "What type of exhaust gases come from system leaks?",
+   "back": "Odourless but poisonous gases."
+  },
+  {
+   "front": "For which cars are safety belts compulsory?",
+   "back": "Cars registered on or after 1 January 1980."
+  },
+  {
+   "front": "What is the maximum number of trailers a vehicle may draw?",
+   "back": "Three trailers."
+  },
+  {
+   "front": "If your central mirror view is obscured by a trailer, what must you fit?",
+   "back": "Both left and right-hand wing mirrors."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

@@ -1,0 +1,393 @@
+{
+ "id": "l1102",
+ "module_id": "m11",
+ "title": "Railway level crossings",
+ "summary": "You will know how to safely approach a railway crossing, interpret sign W318, and avoid fatal mistakes when trains are present.",
+ "sections": [
+  "17. Railway level crossings"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Approach and cross railway level crossings with due care.",
+   "anchor": "Approach and cross a level crossing with due care.",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r2",
+   "rule": "Always reduce your speed when approaching a railway level crossing.",
+   "anchor": "Always reduce speed and if you have to stop",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r3",
+   "rule": "If you must stop, do so at least 3 metres from the track or immediately behind the stop line.",
+   "anchor": "stop at least 3 metres away from the track",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r4",
+   "rule": "Never drive onto a railway level crossing until the road ahead is completely clear.",
+   "anchor": "Never drive onto a level crossing until the road",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r5",
+   "rule": "You must never attempt to race a train to a railway level crossing.",
+   "anchor": "Never try to race a train to a level crossing.",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r6",
+   "rule": "If a train is stopped at a multiple-track crossing, actively look and listen for hidden trains.",
+   "anchor": "look and listen for any other train that might",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r7",
+   "rule": "Always watch out for trains at level crossings where there are double tracks.",
+   "anchor": "Watch out for trains where there are double tracks.",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r8",
+   "rule": "Sign W318 is the official railway crossing sign.",
+   "anchor": "Railway crossing sign: W318\nCOLOURS:",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r9",
+   "rule": "The railway crossing sign has a red retro-reflective triangle, black semi-matt symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective\nSymbol: Black semi-matt",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "id": "r10",
+   "rule": "The W318 sign warns road users that a railway crossing is ahead.",
+   "anchor": "This sign warns a road user that a railway",
+   "section": "17. Railway level crossings"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Railway Level Crossings",
+   "subheading": "A moving train cannot stop quickly for you.",
+   "narration": "A freight train travelling to Bulawayo weighs hundreds of tonnes and takes ages to stop. Your vehicle stands no chance if you miscalculate. You must approach and cross every railway level crossing with serious care.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1102/d909f894392c.mp3",
+   "duration": 12.12
+  },
+  {
+   "type": "sign_focus",
+   "sign": "w318-railway-crossing-sign",
+   "facts": [
+    "Red retro-reflective triangle",
+    "White retro-reflective background",
+    "Black semi-matt train symbol",
+    "Warns of railway crossing ahead"
+   ],
+   "narration": "Long before the tracks, you will spot sign W318. The code dictates it features a red retro-reflective triangle, a white retro-reflective background, and a black semi-matt train symbol. It simply warns that a railway crossing is ahead.",
+   "covers": [
+    "r8",
+    "r9",
+    "r10"
+   ],
+   "audio": "lessons/l1102/ac500c3becb2.mp3",
+   "duration": 14.74
+  },
+  {
+   "type": "exam",
+   "question_id": "q028",
+   "narration": "In your VID test, you will see this exact red and white sign. Because it clearly shows a train engine inside a warning triangle, the code says it warns a road user that a railway crossing is ahead, pointing to the rail-road level crossing answer.",
+   "covers": [
+    "r8",
+    "r10"
+   ],
+   "audio": "lessons/l1102/8a0b17c3c1b1.mp3",
+   "duration": 14.16
+  },
+  {
+   "type": "scenario",
+   "preset": "railway_crossing",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Approach with due care",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Reduce your speed",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Stop behind the line",
+     "tone": "good"
+    }
+   ],
+   "narration": "Whenever you spot that warning, always reduce your speed immediately. Even if the crossing looks empty, slow right down. If a train approaches, stop immediately behind the painted stop line.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l1102/aa67f6afb738.mp3",
+   "duration": 10.34
+  },
+  {
+   "type": "number",
+   "value": "3",
+   "unit": "metres",
+   "caption": "Minimum distance to stop from track",
+   "narration": "If there is no painted line on the road, the Highway Code says you must stop at least three metres away from the nearest track. This provides safe clearance, protecting your car from being clipped by wide train carriages.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1102/2c9f78e8eae7.mp3",
+   "duration": 10.9
+  },
+  {
+   "type": "rule",
+   "quote": "Never try to race a train to a level crossing.",
+   "section": "17. Railway level crossings",
+   "narration": "Some drivers see a train coming and accelerate, hoping to beat it across. This is a deadly mistake. The Highway Code strictly states you must never try to race a train to a level crossing.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1102/624d6ce87293.mp3",
+   "duration": 10.63
+  },
+  {
+   "type": "question",
+   "question": "What must you do if heavy traffic is moving slowly over a crossing?",
+   "options": [
+    "Drive onto the tracks and wait.",
+    "Wait until the road ahead is clear.",
+    "Sound your horn to speed up cars."
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you are following heavy Harare traffic, and cars are moving at a crawl over a railway crossing. The vehicle in front of you crosses, leaving empty tracks, but stops right on the other side. What must you do?",
+   "reveal_narration": "You must wait. The rules say never drive onto a level crossing until the road ahead is completely clear. If you drive forward and traffic stops, you will be trapped on the tracks.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1102/e09e1dfd1760.mp3",
+   "duration": 13.56,
+   "reveal_audio": "lessons/l1102/4941043959ee.mp3",
+   "reveal_duration": 9.41
+  },
+  {
+   "type": "scenario",
+   "preset": "box_junction",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Wait before the crossing",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Ensure exit is completely clear",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Cross without stopping",
+     "tone": "good"
+    }
+   ],
+   "narration": "Think of a railway crossing like a yellow box junction in the city. Keep your vehicle safely behind the line until there is enough space for your car on the other side. Do not let a slow ZUPCO bus trap you on the rails.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1102/989325ba4fbf.mp3",
+   "duration": 11.81
+  },
+  {
+   "type": "points",
+   "heading": "Double Track Dangers",
+   "items": [
+    {
+     "icon": "eye",
+     "text": "Watch out for trains"
+    },
+    {
+     "icon": "warning",
+     "text": "Look and listen for hidden trains"
+    },
+    {
+     "icon": "train",
+     "text": "Multiple tracks mean multiple hazards"
+    }
+   ],
+   "narration": "Many rural crossings have double or multiple tracks. The code warns that if a train has stopped nearby, you must actively look and listen. That stationary train might be hiding another fast-moving train approaching on the second track.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1102/7f527736fa5a.mp3",
+   "duration": 12.36
+  },
+  {
+   "type": "question",
+   "question": "A train stops at a multiple-track crossing. What is the biggest hazard?",
+   "options": [
+    "It might reverse suddenly.",
+    "It might block your view of another train.",
+    "Pedestrians might cross the tracks."
+   ],
+   "answer_index": 1,
+   "narration": "You are waiting at a crossing where two sets of rails run side by side. A long freight train has stopped on the nearest track. What is the primary hazard you need to watch for before moving?",
+   "reveal_narration": "A stopped train can block your view completely. You must look and listen for hidden trains approaching on the other track before you even think of crossing.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1102/6dd746c4ef7e.mp3",
+   "duration": 11.06,
+   "reveal_audio": "lessons/l1102/58ad088a2a66.mp3",
+   "reveal_duration": 8.18
+  },
+  {
+   "type": "exam",
+   "question_id": "q193",
+   "narration": "The VID examiners frequently ask this. When you approach a rail-road crossing, the rules demand that you reduce speed. You must also be ready to stop your vehicle at least three metres back from the track.",
+   "covers": [
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l1102/b2675d9dce36.mp3",
+   "duration": 11.5
+  },
+  {
+   "type": "dodont",
+   "heading": "Crossing Survival Rules",
+   "do": [
+    "Approach with due care",
+    "Reduce your speed early",
+    "Stop 3 metres from the track"
+   ],
+   "dont": [
+    "Race an approaching train",
+    "Drive onto a blocked crossing"
+   ],
+   "narration": "Let us lock in these vital rules. Drop your speed early and stay a minimum of three metres back when stopping. Never try to race a train, and never enter the crossing if traffic is blocking your exit.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l1102/b3125571dca5.mp3",
+   "duration": 11.78
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Reduce speed when approaching crossings",
+    "Stop 3m away or at the stop line",
+    "Wait until the road ahead is completely clear",
+    "Never try to race a train",
+    "Watch out for hidden trains on double tracks"
+   ],
+   "narration": "Mistakes at a level crossing are often fatal. Keep your speed down, respect the stopping distances, and wait for a clear path before crossing. Always expect the unexpected, especially where multiple tracks cross the road.",
+   "covers": [
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r7"
+   ],
+   "audio": "lessons/l1102/a626e67b8fa7.mp3",
+   "duration": 11.88
+  }
+ ],
+ "checks": [
+  {
+   "question": "If there is no stop line provided at a level crossing, where must you stop?",
+   "options": [
+    "Right next to the track",
+    "At least 3 metres away from the track",
+    "At least 10 metres away from the track"
+   ],
+   "answer_index": 1,
+   "why": "The code requires you to stop at least 3 metres away from the track or immediately behind the stop line, where provided.",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "question": "What is the colour of the symbol on the railway crossing sign W318?",
+   "options": [
+    "Red retro-reflective",
+    "White retro-reflective",
+    "Black semi-matt"
+   ],
+   "answer_index": 2,
+   "why": "Sign W318 has a red retro-reflective triangle, white retro-reflective background, and a black semi-matt symbol.",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "question": "At a rail level crossing with open booms a driver should:",
+   "options": [
+    "Drive through as fast as possible",
+    "Look both sides and cross",
+    "Wait for a flagman"
+   ],
+   "answer_index": 1,
+   "why": "You must approach and cross a level crossing with due care. Open booms do not guarantee safety; you must still look both sides and ensure the road is clear.",
+   "section": "17. Railway level crossings"
+  },
+  {
+   "question": "When can you safely drive onto a level crossing?",
+   "options": [
+    "When the booms are halfway up",
+    "Only when the road ahead is completely clear",
+    "As soon as the car in front starts moving"
+   ],
+   "answer_index": 1,
+   "why": "The rules state you must never drive onto a level crossing until the road is clear, preventing you from getting trapped on the tracks.",
+   "section": "17. Railway level crossings"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does sign W318 warn of?",
+   "back": "A railway crossing ahead.",
+   "sign": "w318-railway-crossing-sign"
+  },
+  {
+   "front": "What is the minimum stopping distance from a railway track?",
+   "back": "3 metres (if there is no stop line)."
+  },
+  {
+   "front": "What must you never try to do if a train is approaching?",
+   "back": "Race the train to the crossing."
+  },
+  {
+   "front": "Before driving onto any railway crossing, what must you ensure?",
+   "back": "That the road ahead is completely clear."
+  },
+  {
+   "front": "If a train is stopped on double tracks, what is the main hazard?",
+   "back": "It might hide another train approaching on the other track."
+  },
+  {
+   "front": "What must you always do when approaching a railway crossing?",
+   "back": "Reduce speed and be ready to stop."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

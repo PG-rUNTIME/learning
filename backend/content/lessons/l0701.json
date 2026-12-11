@@ -1,0 +1,411 @@
+{
+ "id": "l0701",
+ "module_id": "m07",
+ "title": "Pedestrians",
+ "summary": "The learner will understand how to walk along roads, safely cross traffic, and protect children and passengers as a pedestrian.",
+ "sections": [
+  "4. Specific rules for pedestrians"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Pedestrians must use a pavement or suitable verge if one is available.",
+   "anchor": "Where there is a pavement or suitable verge, pedestrians should use it.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r2",
+   "rule": "If there is no pavement, walk on the right side of the road facing oncoming traffic.",
+   "anchor": "walk on the right side of the road facing on-coming traffic.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r3",
+   "rule": "Walk in a single file on narrow roads or when visibility is poor.",
+   "anchor": "walk in a single file, especially on narrow roads or in poor light.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r4",
+   "rule": "Pedestrians must use designated crossing points whenever they are provided.",
+   "anchor": "Use designated crossing points, where these are provided.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r5",
+   "rule": "If no designated crossing exists, safely cross at straight stretches of the road.",
+   "anchor": "cross at straight stretches of the road when/where it is safe",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r6",
+   "rule": "Pedestrians must always give right of way to vehicular traffic when crossing.",
+   "anchor": "Always yield to vehicular traffic.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r7",
+   "rule": "Wear brightly coloured or reflective clothing at night or in failing light to be more visible.",
+   "anchor": "make yourself more visible by wearing bright coloured clothing or reflective material.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r8",
+   "rule": "Never allow young children to be on the road unsupervised.",
+   "anchor": "Do not allow young children onto the road on their own.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r9",
+   "rule": "Hold young children's hands firmly and position yourself between them and the traffic.",
+   "anchor": "hold their hands firmly, and ensure that you keep between them and traffic.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r10",
+   "rule": "Do not cross the road in front of a stationary vehicle or behind a reversing vehicle.",
+   "anchor": "Avoid crossing the road in front of any stationary vehicle or behind",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r11",
+   "rule": "It is extremely dangerous to cross the road in front of or too close behind a bus.",
+   "anchor": "dangerous to cross a road in front of a bus. It is equally",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r12",
+   "rule": "Passengers getting off a bus must wait for the bus to drive away before crossing the road.",
+   "anchor": "wait for the bus to move off before crossing the road.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r13",
+   "rule": "Do not use cellphones or allow yourself to be distracted when walking or crossing roads.",
+   "anchor": "Avoid distractions of any kind, including using cellphones when crossing",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r14",
+   "rule": "Never board or hold onto a moving vehicle.",
+   "anchor": "Do not get onto or hold on to a moving vehicle.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r15",
+   "rule": "Do not enter the roadway if you are not in the proper state of mind.",
+   "anchor": "Do not venture onto the road if you are not in the right",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "id": "r16",
+   "rule": "Pedestrians must always watch out for turning traffic.",
+   "anchor": "Beware of turning traffic.",
+   "section": "4. Specific rules for pedestrians"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Pedestrian Safety Rules",
+   "subheading": "Walking near traffic is just as dangerous as driving.",
+   "narration": "You might not be behind the wheel yet, but knowing the rules for pedestrians is vital. A simple walk down the road can turn fatal if you ignore the Highway Code.",
+   "covers": [],
+   "audio": "lessons/l0701/03623bdf456e.mp3",
+   "duration": 7.94
+  },
+  {
+   "type": "compare",
+   "heading": "Where should you walk?",
+   "wrong": {
+    "title": "Walking on the left",
+    "text": "If there is no pavement, never walk with your back to the oncoming vehicles."
+   },
+   "right": {
+    "title": "Walk on the right",
+    "text": "Always walk on the right side facing oncoming traffic if there is no verge."
+   },
+   "narration": "Whenever there is a pavement or a suitable verge, you should use it. If there is no pavement, like on many rural roads, walk on the right side of the road facing oncoming traffic. This way, you can easily see vehicles approaching.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0701/1ab42b19d5f5.mp3",
+   "duration": 12.48
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Bright clothing saves lives",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Single file on narrow roads",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you walk at night or in failing light, make yourself visible by wearing brightly coloured clothing or reflective material. On narrow roads or in poor visibility, always be prepared to walk in a single file to give passing cars enough room.",
+   "covers": [
+    "r3",
+    "r7"
+   ],
+   "audio": "lessons/l0701/a6909d00e3e0.mp3",
+   "duration": 13.1
+  },
+  {
+   "type": "question",
+   "question": "Where should you cross the road if there is no designated pedestrian crossing available?",
+   "options": [
+    "At a blind corner",
+    "At a straight stretch of the road",
+    "Directly in front of a bus"
+   ],
+   "answer_index": 1,
+   "narration": "Think about where it is safest to cross a busy street in Harare or Bulawayo. What does the Highway Code say about choosing a spot?",
+   "reveal_narration": "The code says you must use designated crossing points where provided. If none exist, cross at straight stretches of the road where you have a clear view of approaching vehicles, and only when it is safe to do so.",
+   "covers": [
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l0701/35e1e86ffdb2.mp3",
+   "duration": 7.46,
+   "reveal_audio": "lessons/l0701/0558b1e46e95.mp3",
+   "reveal_duration": 11.38
+  },
+  {
+   "type": "rule",
+   "quote": "Always yield to vehicular traffic.",
+   "section": "4. Specific rules for pedestrians",
+   "narration": "Even at straight stretches, remember who has the right of way. The code specifically demands that pedestrians always give way to cars, kombis, and trucks before stepping onto the roadway.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0701/c1e10c2bcae0.mp3",
+   "duration": 10.85
+  },
+  {
+   "type": "scenario",
+   "preset": "turn_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Look out for turning cars",
+     "tone": "bad"
+    },
+    {
+     "at": 0.8,
+     "text": "Beware at junctions",
+     "tone": "info"
+    }
+   ],
+   "narration": "When crossing at intersections, you must beware of turning traffic. A driver turning left into a side street might be watching oncoming cars and fail to notice you stepping off the pavement.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l0701/7a609a1886d7.mp3",
+   "duration": 10.15
+  },
+  {
+   "type": "steps",
+   "heading": "Walking with young children",
+   "steps": [
+    "Do not let them on the road alone",
+    "Accompany them at all times",
+    "Hold their hands firmly",
+    "Keep yourself between them and the traffic"
+   ],
+   "narration": "Never let young children onto the road on their own. You must accompany them, hold their hands firmly, and always position yourself between the child and the passing traffic to physically shield them.",
+   "covers": [
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l0701/01a63523f54d.mp3",
+   "duration": 10.15
+  },
+  {
+   "type": "exam",
+   "question_id": "q205",
+   "narration": "Look at this official VID test question. Imagine you just got off a ZUPCO bus and need to cross the road to go home. Does the code say you should rush across? No, it clearly states passengers should wait for the bus to move off before crossing. So, the correct answer is to wait until the bus takes off.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l0701/47b5f6c9e2f3.mp3",
+   "duration": 16.49
+  },
+  {
+   "type": "points",
+   "heading": "Blind spots are deadly",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Avoid crossing in front of stationary vehicles"
+    },
+    {
+     "icon": "car",
+     "text": "Avoid crossing behind a reversing vehicle"
+    },
+    {
+     "icon": "bus",
+     "text": "Do not cross dangerously close to buses"
+    }
+   ],
+   "narration": "Avoid crossing the road in front of any stationary vehicle or behind a reversing one. It is also extremely dangerous to cross in front of a bus, or from too close behind it, because oncoming drivers will not see you in time.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l0701/919468b6bd5d.mp3",
+   "duration": 12.94
+  },
+  {
+   "type": "question",
+   "question": "Is it acceptable to use your cellphone while walking along a busy road?",
+   "options": [
+    "Yes, if you use a hands-free kit",
+    "Yes, as long as you walk on the right",
+    "No, you must avoid all distractions"
+   ],
+   "answer_index": 2,
+   "narration": "We all check our phones constantly, but what happens when you do it near traffic? Can you text and walk safely?",
+   "reveal_narration": "The code warns against distractions of any kind, including using cellphones when crossing or walking along the road. A single moment of distraction can put you directly into the path of danger.",
+   "covers": [
+    "r13"
+   ],
+   "audio": "lessons/l0701/1c748d59dd62.mp3",
+   "duration": 6.05,
+   "reveal_audio": "lessons/l0701/0efb3e4fb403.mp3",
+   "reveal_duration": 10.78
+  },
+  {
+   "type": "dodont",
+   "heading": "Respect moving vehicles",
+   "do": [
+    "Stay alert and sober",
+    "Wait for cars to pass completely"
+   ],
+   "dont": [
+    "Get onto a moving vehicle",
+    "Hold on to a moving vehicle",
+    "Venture onto the road if impaired"
+   ],
+   "narration": "Never attempt to board or hold onto a moving vehicle. Furthermore, you must not venture onto the road if you are not in the right frame of mind, such as being intoxicated, as this severely slows your reaction time.",
+   "covers": [
+    "r14",
+    "r15"
+   ],
+   "audio": "lessons/l0701/9b2c199d4e2f.mp3",
+   "duration": 11.3
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Walk on the pavement or right side facing traffic",
+    "Always yield right of way to vehicular traffic",
+    "Keep young children shielded from traffic",
+    "Wait for buses to move off before crossing",
+    "Put your cellphone away when crossing"
+   ],
+   "narration": "Let us lock in the facts. Walk on the pavement or face oncoming traffic. Cross safely and yield to vehicles. Keep kids secure, wait for buses to depart before you cross, and never let a phone distract you on the road.",
+   "covers": [
+    "r1",
+    "r2",
+    "r6",
+    "r8",
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l0701/c6809d06f970.mp3",
+   "duration": 11.81
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must pedestrians do when they cross the road at a place with no designated crossing point?",
+   "options": [
+    "Expect vehicles to stop for them",
+    "Always yield to vehicular traffic",
+    "Cross at a blind curve for speed"
+   ],
+   "answer_index": 1,
+   "why": "The Highway Code explicitly states that when pedestrians cross where there is no designated crossing point, they must always yield to vehicular traffic.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "question": "If there is no pavement available, which side of the road should a pedestrian walk on?",
+   "options": [
+    "The left side, moving with the traffic",
+    "The right side, facing oncoming traffic",
+    "The center of the road, in a single file"
+   ],
+   "answer_index": 1,
+   "why": "If there is no pavement or suitable verge, you must walk on the right side of the road so that you face oncoming traffic.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "question": "When accompanying young children on the road, where should you position yourself?",
+   "options": [
+    "Between the children and the traffic",
+    "Directly in front of the children",
+    "Walking slightly behind the children"
+   ],
+   "answer_index": 0,
+   "why": "You must hold their hands firmly and ensure that you keep yourself between them and the traffic.",
+   "section": "4. Specific rules for pedestrians"
+  },
+  {
+   "question": "Why is it dangerous to cross the road immediately after disembarking from a bus?",
+   "options": [
+    "The bus doors might hit you",
+    "Oncoming drivers cannot see you behind or in front of the bus",
+    "You might drop your belongings"
+   ],
+   "answer_index": 1,
+   "why": "The code warns it is very dangerous to cross in front of or from too close behind a bus because it blocks visibility. Passengers must wait for the bus to move off before crossing.",
+   "section": "4. Specific rules for pedestrians"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Where should you walk if there is no pavement?",
+   "back": "Walk on the right side of the road, facing oncoming traffic."
+  },
+  {
+   "front": "How should pedestrians walk on narrow roads or in poor visibility?",
+   "back": "Be prepared to walk in a single file."
+  },
+  {
+   "front": "Who has the right of way when pedestrians cross outside designated crossing points?",
+   "back": "Vehicular traffic. Pedestrians must always yield."
+  },
+  {
+   "front": "What should you wear when walking at night or in failing light?",
+   "back": "Bright coloured clothing or reflective material."
+  },
+  {
+   "front": "How should you position yourself when walking with young children?",
+   "back": "Between the children and the traffic."
+  },
+  {
+   "front": "What must passengers do before crossing the road after getting off a bus?",
+   "back": "Wait for the bus to move off before crossing."
+  },
+  {
+   "front": "Can you use your cellphone while crossing or walking along the road?",
+   "back": "No, you must avoid distractions of any kind."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

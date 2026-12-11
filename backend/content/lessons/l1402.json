@@ -1,0 +1,362 @@
+{
+ "id": "l1402",
+ "module_id": "m14",
+ "title": "General tips and a final thought",
+ "summary": "You will know your responsibilities in preserving public roads, obeying police signals, and keeping the road environment safe for everyone.",
+ "sections": [
+  "19. General tips",
+  "21. A final thought for all"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "You must give clear signals and watch out for signals from other road users.",
+   "anchor": "Give clear signals and also watch out for signals",
+   "section": "19. General tips (page 32)"
+  },
+  {
+   "id": "r2",
+   "rule": "You must obey signals given by police officers and traffic officers.",
+   "anchor": "MUST obey signals given by police officers and traffic officers",
+   "section": "19. General tips (page 32)"
+  },
+  {
+   "id": "r3",
+   "rule": "You must not sound your hooter in an offensive manner.",
+   "anchor": "MUST not sound your hooter in an offensive manner",
+   "section": "19. General tips (page 32)"
+  },
+  {
+   "id": "r4",
+   "rule": "Roads belong to the Nation and are an investment of large sums of public funds.",
+   "anchor": "roads belong to the Nation and represent the investment",
+   "section": "21. A final thought for all (page 34)"
+  },
+  {
+   "id": "r5",
+   "rule": "Steel wheels, bare rims, and wheel chains cause permanent damage to tarred surfaces.",
+   "anchor": "Steel wheel, bare rims and wheel chains all cause permanent damage",
+   "section": "21. A final thought for all (page 34)"
+  },
+  {
+   "id": "r6",
+   "rule": "It is a criminal offence to deliberately subject roads to traffic that causes permanent damage.",
+   "anchor": "Wantonly subjecting roads to such traffic is criminal",
+   "section": "21. A final thought for all (page 34)"
+  },
+  {
+   "id": "r7",
+   "rule": "Spilling petrol, lubricating oil, or fuel oil on tarred surfaces damages the road.",
+   "anchor": "Spilling petrol, lubricating and fuel oil on such surfaces",
+   "section": "21. A final thought for all (page 34)"
+  },
+  {
+   "id": "r8",
+   "rule": "Everyone must play their part in keeping roads clean and preserving the road environment and signs.",
+   "anchor": "keeping them clean and tidy, and preserving the road environment",
+   "section": "21. A final thought for all (page 34)"
+  },
+  {
+   "id": "r9",
+   "rule": "You must report any cases of vandalism to the authorities.",
+   "anchor": "If cases of vandalism come to your notice, report them",
+   "section": "21. A final thought for all (page 34)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "A Final Thought",
+   "subheading": "Who really pays for the tarmac?",
+   "narration": "Think about the smooth tarmac stretching from Harare to Bulawayo. Who owns it? The Highway Code says our roads belong to the Nation. They represent a massive investment of public funds.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1402/7591ac4424a5.mp3",
+   "duration": 10.66
+  },
+  {
+   "type": "scenario",
+   "preset": "police_control",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Officer stops traffic",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Obey instantly",
+     "tone": "good"
+    }
+   ],
+   "narration": "At a busy intersection in Harare where traffic is heavy, a police officer steps in to direct vehicles. The rule is very simple: you must always obey signals given by police officers and traffic officers.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1402/cad7f133044e.mp3",
+   "duration": 12.29
+  },
+  {
+   "type": "dodont",
+   "heading": "Signals and Hooters",
+   "do": [
+    "Give clear signals",
+    "Watch for others' signals"
+   ],
+   "dont": [
+    "Sound your hooter offensively",
+    "Ignore traffic officers"
+   ],
+   "narration": "Communication keeps chaos away. Always give clear signals to others and watch closely for theirs. And if a kombi cuts you off, keep your cool. You must not sound your hooter in an offensive manner.",
+   "covers": [
+    "r1",
+    "r3"
+   ],
+   "audio": "lessons/l1402/1a557625268a.mp3",
+   "duration": 11.5
+  },
+  {
+   "type": "rule",
+   "quote": "Our roads belong to the Nation and represent the investment of large sums of public funds.",
+   "section": "21. A final thought for all",
+   "narration": "Every pothole fixed and every new highway built comes from public money. When roads are damaged unnecessarily, it costs the entire country. That is why the rules are so strict about protecting them.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1402/4b47b519eb10.mp3",
+   "duration": 10.73
+  },
+  {
+   "type": "question",
+   "question": "Which of these actions on a tarred road is a criminal offence?",
+   "options": [
+    "Driving a heavy haulage truck",
+    "Driving with steel wheels or bare rims",
+    "Spilling a cup of drinking water"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you see a tractor or an old ox-cart heading for the main road. What kind of wheels are illegal on the tar? Think about what causes lasting damage.",
+   "reveal_narration": "The code says that steel wheels, bare rims, and wheel chains cause permanent damage to tarred surfaces. Wantonly subjecting roads to this kind of traffic is a criminal offence.",
+   "covers": [
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l1402/a37b95bbbf7c.mp3",
+   "duration": 9.89,
+   "reveal_audio": "lessons/l1402/2146a4b9c9f6.mp3",
+   "reveal_duration": 11.02
+  },
+  {
+   "type": "points",
+   "heading": "Protecting the Tar",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Spilling petrol damages roads"
+    },
+    {
+     "icon": "tool",
+     "text": "Lubricating oil is injurious"
+    },
+    {
+     "icon": "warning",
+     "text": "Fuel oil destroys tar"
+    }
+   ],
+   "narration": "It is not just metal wheels that destroy the road. Spilling petrol, lubricating oil, or fuel oil on tarred surfaces is equally injurious. These chemicals eat away at the tar, creating severe potholes.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l1402/9f124d040a38.mp3",
+   "duration": 12.24
+  },
+  {
+   "type": "scenario",
+   "preset": "lane_change",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Check your mirrors",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Signal clearly",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Watch other drivers",
+     "tone": "good"
+    }
+   ],
+   "narration": "Before changing lanes, you must give clear signals. But do not just flash your indicator and move blindly. You must also watch out for signals given by other road-users who might be doing the same.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1402/3b8ee8be0d1a.mp3",
+   "duration": 10.32
+  },
+  {
+   "type": "compare",
+   "heading": "Our Shared Responsibility",
+   "wrong": {
+    "title": "Vandalism",
+    "text": "Destroying signs or littering the environment."
+   },
+   "right": {
+    "title": "Preservation",
+    "text": "Keeping roads clean, tidy, and protecting signs."
+   },
+   "narration": "Much has been done to make our roads safer. But this only works if everyone plays their part. We must keep our roads clean and preserve the road environment and signs for everyone's benefit.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1402/049abc65d40a.mp3",
+   "duration": 10.85
+  },
+  {
+   "type": "question",
+   "question": "What must you do if you notice cases of vandalism to road signs?",
+   "options": [
+    "Fix the sign yourself",
+    "Report them to the authorities",
+    "Ignore the damage and drive on"
+   ],
+   "answer_index": 1,
+   "narration": "You are driving down a rural road and notice someone has stolen a stop sign for scrap metal. What is your legal responsibility as a driver?",
+   "reveal_narration": "The code requires you to report any cases of vandalism to the authorities. Stolen or damaged signs cause fatal crashes. Reporting vandalism helps save lives and protects our public investment.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1402/a41a6a7dd030.mp3",
+   "duration": 7.66,
+   "reveal_audio": "lessons/l1402/07d074322217.mp3",
+   "reveal_duration": 11.62
+  },
+  {
+   "type": "steps",
+   "heading": "Playing Your Part",
+   "steps": [
+    "Keep the roads clean and tidy",
+    "Preserve the road environment",
+    "Protect and preserve road signs",
+    "Report vandalism to the authorities"
+   ],
+   "narration": "Improving the road environment is achievable only if everyone helps. Keep the roads clean, preserve the signs, and step up when you see damage. Reporting vandalism ensures vital warnings remain in place for the next driver.",
+   "covers": [
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l1402/9110514a8291.mp3",
+   "duration": 11.04
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Obey police signals instantly",
+    "No offensive hooting allowed",
+    "Roads belong to the Nation",
+    "Steel wheels permanently damage tar",
+    "Always report sign vandalism"
+   ],
+   "narration": "Let us all play our role to keep our roads safe. Give clear signals, obey the police, protect the tarred surfaces from chemical spills and steel wheels, and always report vandalism to the authorities.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7",
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l1402/4b1681598e09.mp3",
+   "duration": 10.92
+  }
+ ],
+ "checks": [
+  {
+   "question": "Whose investment do the national roads represent?",
+   "options": [
+    "The local city council",
+    "The Nation's public funds",
+    "Private toll operators"
+   ],
+   "answer_index": 1,
+   "why": "The code states that our roads belong to the Nation and represent the investment of large sums of public funds.",
+   "section": "21. A final thought for all"
+  },
+  {
+   "question": "What type of equipment causes permanent damage to tarred surfaces?",
+   "options": [
+    "Heavy rubber tyres",
+    "Steel wheels and bare rims",
+    "Mudflaps and bullbars"
+   ],
+   "answer_index": 1,
+   "why": "Steel wheels, bare rims, and wheel chains cause permanent damage to tarred surfaces, and doing so wantonly is a criminal offence.",
+   "section": "21. A final thought for all"
+  },
+  {
+   "question": "What is the rule regarding the use of your vehicle's hooter?",
+   "options": [
+    "You must not sound it in an offensive manner",
+    "You must sound it to greet other drivers",
+    "You must sound it whenever you pass a kombi"
+   ],
+   "answer_index": 0,
+   "why": "The Highway Code specifically states that you MUST not sound your hooter in an offensive manner.",
+   "section": "19. General tips"
+  },
+  {
+   "question": "What liquids are mentioned as being injurious to tarred road surfaces?",
+   "options": [
+    "Rainwater and muddy water",
+    "Petrol, lubricating oil, and fuel oil",
+    "Windscreen washer fluid"
+   ],
+   "answer_index": 1,
+   "why": "Spilling petrol, lubricating and fuel oil on tarred surfaces is injurious and damages the road.",
+   "section": "21. A final thought for all"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Who must you obey even if the traffic lights are working?",
+   "back": "You MUST obey signals given by police officers and traffic officers."
+  },
+  {
+   "front": "What chemical spills cause damage to tarred surfaces?",
+   "back": "Spilling petrol, lubricating oil, and fuel oil."
+  },
+  {
+   "front": "Is it legal to drive a vehicle with bare steel rims on a tarred road?",
+   "back": "No, wantonly subjecting roads to steel wheels and bare rims is criminal."
+  },
+  {
+   "front": "Who do the national roads belong to?",
+   "back": "The roads belong to the Nation."
+  },
+  {
+   "front": "What should you do about road sign vandalism?",
+   "back": "You must report any cases of vandalism to the authorities."
+  },
+  {
+   "front": "How should you use your indicators and signals?",
+   "back": "Give clear signals and watch out for signals given by other road-users."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

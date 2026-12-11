@@ -1,0 +1,179 @@
+# The learner's licence course, built from Zimbabwe's Highway Code.
+# Each lesson lists the highway code sections it teaches (matched by the start of the section name).
+# `llb build-course` turns this outline into lesson scripts; `llb narrate-course` records the voiceover.
+
+modules:
+  - id: m01
+    title: The road and you
+    summary: Why the rules exist, keeping left and everyday driving habits.
+    lessons:
+      - id: l0101
+        title: Why the highway code matters
+        sections: ["Executive summary", "1. Introduction", "2. Road traffic system", "2.1 "]
+      - id: l0102
+        title: Your everyday driving
+        sections: ["2.2 "]
+      - id: l0103
+        title: Rules for drivers and learner drivers
+        sections: ["7. Rules for drivers", "3.1 "]
+
+  - id: m02
+    title: Sharing the road
+    summary: Meeting oncoming traffic, following safely, lanes and being overtaken.
+    lessons:
+      - id: l0201
+        title: Meeting other vehicles
+        sections: ["2.3 "]
+      - id: l0202
+        title: Following distance
+        sections: ["2.4 ", "Shortest stopping distances"]
+      - id: l0203
+        title: Lanes and being overtaken
+        sections: ["2.5 ", "2.6 "]
+
+  - id: m03
+    title: Junctions and right of way
+    summary: The rules that most VID test pictures are about.
+    lessons:
+      - id: l0301
+        title: Approaching and turning at junctions
+        sections: ["2.7 Road junctions"]
+        exclude: ["Box Junctions", "Traffic circles"]
+      - id: l0302
+        title: Who goes first? Yielding precedence
+        sections: ["2.8 "]
+      - id: l0303
+        title: Traffic circles and box junctions
+        sections: ["2.7 Road junctions › Traffic circles", "2.7 Road junctions › Box Junctions"]
+
+  - id: m04
+    title: Overtaking
+    summary: When you may overtake, how to do it, and when it is forbidden.
+    lessons:
+      - id: l0401
+        title: Overtaking safely
+        sections: ["2.9 "]
+
+  - id: m05
+    title: Speed
+    summary: Speed limits, stopping distances and when to slow down.
+    lessons:
+      - id: l0501
+        title: Speed limits and de-restriction
+        sections: ["2.10 Speed", "2.10 Speed › R201", "2.10 Speed › (R)600"]
+      - id: l0502
+        title: When to reduce speed
+        sections: ["2.10 Speed › Obligations", "2.10 Speed › Reduce Speed", "Shortest stopping distances"]
+
+  - id: m06
+    title: Signals
+    summary: Hand signals, indicators and police control.
+    lessons:
+      - id: l0601
+        title: Signals by other road users
+        sections: ["2.12 "]
+      - id: l0602
+        title: Police control signals
+        sections: ["18.4 "]
+
+  - id: m07
+    title: Pedestrians, animals and passengers
+    summary: Protecting the people and animals who share the road.
+    lessons:
+      - id: l0701
+        title: Pedestrians
+        sections: ["4. "]
+      - id: l0702
+        title: Animals on the road
+        sections: ["5. "]
+      - id: l0703
+        title: Passengers, refuelling and pushing vehicles
+        sections: ["8. ", "2.11 "]
+
+  - id: m08
+    title: Cyclists and motor cyclists
+    summary: Rules for two wheels, and how drivers keep them safe.
+    lessons:
+      - id: l0801
+        title: Pedal cyclists
+        sections: ["6.1 "]
+      - id: l0802
+        title: Motor cyclists
+        sections: ["6.2 "]
+
+  - id: m09
+    title: Special vehicles
+    summary: Heavy vehicles, abnormal loads, motorcades and emergency vehicles.
+    lessons:
+      - id: l0901
+        title: Heavy vehicles and abnormal loads
+        sections: ["9. ", "10. ", "10.1 ", "10.2 "]
+      - id: l0902
+        title: Motorcades and emergency vehicles
+        sections: ["11.1 ", "11.2 ", "12. "]
+
+  - id: m10
+    title: Parking, breakdowns and emergencies
+    summary: Parking legally, what to do after a breakdown or collision, and first aid.
+    lessons:
+      - id: l1001
+        title: Parking
+        sections: ["13. ", "13.1 "]
+      - id: l1002
+        title: Breakdowns and collisions
+        sections: ["14. "]
+      - id: l1003
+        title: First aid on the road
+        sections: ["15.1 ", "15.2 "]
+
+  - id: m11
+    title: Road works and railway crossings
+    summary: Two places where a mistake can be deadly.
+    lessons:
+      - id: l1101
+        title: Road works
+        sections: ["16. "]
+      - id: l1102
+        title: Railway level crossings
+        sections: ["17. "]
+
+  - id: m12
+    title: Road signs
+    summary: The classes of signs, their shapes and colours, and what each one means.
+    lessons:
+      - id: l1201
+        title: How road signs are grouped
+        sections: ["18.1 Road traffic signs are divided into the following classes", "18.2 Road traffic signs-summary of symbols and signs"]
+        only_exact: true
+      - id: l1202
+        title: Command and prohibition signs
+        sections: ["18.2 Road traffic signs-summary of symbols and signs › R121", "18.2 Road traffic signs-summary of symbols and signs › R227", "18.2 Road traffic signs-summary of symbols and signs › R1", "18.2 Road traffic signs-summary of symbols and signs › R2 ", "18.2 Road traffic signs-summary of symbols and signs › (i) Stop", "18.2 Road traffic signs-summary of symbols and signs › Stop Sign", "18.2 Road traffic signs-summary of symbols and signs › R101", "18.2 Road traffic signs-summary of symbols and signs › R201"]
+      - id: l1203
+        title: Reservation and secondary signs
+        rest_of: "18.2 "   # also takes every other 18.2 symbol not used by another lesson
+        sections: ["18.2 Road traffic signs-summary of symbols and signs › R301", "18.2 Road traffic signs-summary of symbols and signs › (R)560", "18.2 Road traffic signs-summary of symbols and signs › Daytime", "18.2 Road traffic signs-summary of symbols and signs › Nighttime", "18.2 Road traffic signs-summary of symbols and signs › Bus", "18.2 Road traffic signs-summary of symbols and signs › Taxi", "18.2 Road traffic signs-summary of symbols and signs › Minibus", "18.2 Road traffic signs-summary of symbols and signs › Midi bus", "18.2 Road traffic signs-summary of symbols and signs › Goods", "18.2 Road traffic signs-summary of symbols and signs › Delivery", "18.2 Road traffic signs-summary of symbols and signs › A goods"]
+      - id: l1204
+        title: Warning and guidance signs
+        sections: ["18.2 Road traffic signs-summary of symbols and signs › W3", "18.2 Road traffic signs-summary of symbols and signs › GD1", "2. Road traffic system › W308", "2.2 Your everyday driving › W101"]
+      - id: l1205
+        title: Traffic lights and flashing signals
+        sections: ["18.2 Road traffic signs-summary of symbols and signs › Signals", "18.2 Road traffic signs-summary of symbols and signs › Meaning of light", "18.2 Road traffic signs-summary of symbols and signs › Flashing"]
+
+  - id: m13
+    title: Road markings
+    summary: Lines, arrows and words painted on the road.
+    lessons:
+      - id: l1301
+        title: Road markings
+        sections: ["18.3 "]
+
+  - id: m14
+    title: Your vehicle and staying safe
+    summary: A roadworthy vehicle, general tips and a final thought.
+    lessons:
+      - id: l1401
+        title: Keeping your vehicle roadworthy
+        sections: ["20. "]
+      - id: l1402
+        title: General tips and a final thought
+        sections: ["19. ", "21. "]

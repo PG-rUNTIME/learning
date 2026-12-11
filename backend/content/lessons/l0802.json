@@ -1,0 +1,504 @@
+{
+ "id": "l0802",
+ "module_id": "m08",
+ "title": "Motor cyclists",
+ "summary": "Learners will know the mandatory safety equipment, passenger limits, night driving rules, and maintenance requirements for riding a motorcycle safely.",
+ "sections": [
+  "6.2 Rules for motor cyclists"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Motorcyclists and their passengers must always wear protective crash helmets.",
+   "anchor": "Motor cyclists and their passengers MUST always wear protective crash",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r2",
+   "rule": "Crash helmets must comply with safety regulations and be securely fastened when worn.",
+   "anchor": "Helmets MUST comply with regulations and should be fastened securely.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r3",
+   "rule": "Motorcyclists must always wear reflective clothing at night to ensure they are visible.",
+   "anchor": "At night, always wear reflective clothing for visibility.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r4",
+   "rule": "Passengers must only be carried in a side car or astride the pillion.",
+   "anchor": "Passengers should be carried only in the side car or astride",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r5",
+   "rule": "A side car is permitted to carry a maximum of two passengers.",
+   "anchor": "A maximum of two passengers can be carried in a side",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r6",
+   "rule": "Only one passenger may ride on the pillion, and foot rests are required.",
+   "anchor": "only one passenger can be carried on the pillion and foot rests",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r7",
+   "rule": "A motorcycle must have a maximum of two headlamps, at least one tail lamp, and one rear stop light.",
+   "anchor": "motorcycle is fitted with not more than two headlamps and at least",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r8",
+   "rule": "Any side car attached to a motorcycle must be fitted with at least one tail lamp.",
+   "anchor": "A side car MUST be fitted with at least one tail lamp.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r9",
+   "rule": "Motorcycles must have effective silencers to prevent distraction or offense caused by noisy acceleration.",
+   "anchor": "Have effective silencers and avoid causing distraction or offence",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r10",
+   "rule": "A motorcycle's brakes must work properly and be fully effective.",
+   "anchor": "The brakes must work properly and be effective.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r11",
+   "rule": "The bearings on a motorcycle must not be slack.",
+   "anchor": "The bearings should not be slack.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r12",
+   "rule": "Motorcycle wheels must be properly aligned and straight, with no loose or missing spokes.",
+   "anchor": "Wheels should be properly aligned and straight, with no spokes missing",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r13",
+   "rule": "Motorcycle tyres must always be in good condition and properly inflated.",
+   "anchor": "The tyres should be in good condition and properly inflated.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r14",
+   "rule": "The mudguards on a motorcycle must be firmly secured.",
+   "anchor": "Mudguards should be firmly secured.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r15",
+   "rule": "A motorcycle's chain must be sufficiently taut.",
+   "anchor": "The chain should be sufficiently taut.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r16",
+   "rule": "The pedals or foot-rests on a motorcycle must be secure.",
+   "anchor": "The pedals or foot-rests should be secure.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r17",
+   "rule": "The motorcycle's pillion or carrier must be firmly fixed in position.",
+   "anchor": "The pillion or carrier should be firmly fixed in position.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r18",
+   "rule": "The motorcycle saddle must be properly adjusted to suit the rider.",
+   "anchor": "The saddle should be properly adjusted to suit you.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r19",
+   "rule": "The motorcycle handlebars must be securely fixed and properly adjusted.",
+   "anchor": "The handlebars should be properly adjusted and secure.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r20",
+   "rule": "Every motorcycle must be equipped with indicators, a stop light, and a red reflex reflector.",
+   "anchor": "A motor cycle must have indicators, a stop light and a red",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r21",
+   "rule": "Crash bars must be fitted on any motorcycle with an engine capacity of 350cc or more.",
+   "anchor": "engine capacity of 350 cubic centimetres or more must be fitted with crash bars",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r22",
+   "rule": "A red tail light is a mandatory requirement for motorcycles at night.",
+   "anchor": "A red tail light is necessary at night.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "id": "r23",
+   "rule": "A white front light is a mandatory requirement for motorcycles at night.",
+   "anchor": "A white light in front is also necessary at night.",
+   "section": "6.2 Rules for motor cyclists"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Motorcycle Rules",
+   "subheading": "Mastering the rules of the road on two wheels",
+   "narration": "A motorbike gets you through Harare rush hour fast, but one mistake can cost you your life. Knowing exactly what the law requires is essential before you kickstart that engine.",
+   "covers": [],
+   "audio": "lessons/l0802/d3a2f9777a4a.mp3",
+   "duration": 10.08
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "White front light",
+     "tone": "good"
+    },
+    {
+     "at": 0.6,
+     "text": "Red tail light",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Reflective gear on rider",
+     "tone": "good"
+    }
+   ],
+   "narration": "The code says you must always wear reflective clothing at night for visibility. A white light in front and a red tail light are strictly necessary when the sun goes down.",
+   "covers": [
+    "r3",
+    "r22",
+    "r23"
+   ],
+   "audio": "lessons/l0802/0780e1572a05.mp3",
+   "duration": 8.59
+  },
+  {
+   "type": "rule",
+   "quote": "Motor cyclists and their passengers MUST always wear protective crash helmets. Helmets MUST comply with regulations and should be fastened securely.",
+   "section": "6.2 Rules for motor cyclists",
+   "narration": "This is non-negotiable. Whether you are popping down to the local shops or riding cross-country, both the rider and passenger must have a securely fastened, approved crash helmet.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0802/cb7becab861f.mp3",
+   "duration": 10.01
+  },
+  {
+   "type": "exam",
+   "question_id": "q069",
+   "narration": "Try this real VID exam question. What must you wear when riding? The highway code clearly states that a crash helmet is a mandatory safety requirement for riders.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0802/16f213718a93.mp3",
+   "duration": 9.43
+  },
+  {
+   "type": "points",
+   "heading": "Carrying Passengers",
+   "items": [
+    {
+     "icon": "hand",
+     "text": "Only one passenger on the pillion"
+    },
+    {
+     "icon": "check",
+     "text": "Foot rests are necessary"
+    },
+    {
+     "icon": "car",
+     "text": "Maximum two passengers in a side car"
+    }
+   ],
+   "narration": "If you want to carry passengers, the code gives strict limits. You can only carry one passenger on the pillion, and foot rests are necessary. A side car can carry a maximum of two passengers.",
+   "covers": [
+    "r4",
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0802/79803ee6507a.mp3",
+   "duration": 11.09
+  },
+  {
+   "type": "sign_focus",
+   "sign": "motor-cycle",
+   "facts": [
+    "Bikes must have indicators",
+    "Must have a stop light",
+    "Needs a red reflex reflector"
+   ],
+   "narration": "To ride safely on any road, your bike needs a stop light, a red reflex reflector, and working indicators.",
+   "covers": [
+    "r20"
+   ],
+   "audio": "lessons/l0802/7294d77af5fe.mp3",
+   "duration": 6.43
+  },
+  {
+   "type": "number",
+   "value": "350",
+   "unit": "cc",
+   "caption": "Engine capacity requiring crash bars",
+   "narration": "Heavy bikes need extra protection. The code says a motorcycle with an engine capacity of 350 cubic centimetres or more must be fitted with crash bars.",
+   "covers": [
+    "r21"
+   ],
+   "audio": "lessons/l0802/2b99770f737a.mp3",
+   "duration": 9.36
+  },
+  {
+   "type": "question",
+   "question": "What must you ensure if you carry a passenger behind you on the pillion?",
+   "options": [
+    "They must wear reflective gear during the day",
+    "Foot rests are necessary and the pillion firmly fixed",
+    "They can sit sideways if they want"
+   ],
+   "answer_index": 1,
+   "narration": "Think about picking up a friend on your bike. What does the law say about them riding on the back?",
+   "reveal_narration": "The correct answer is B. The code says passengers must sit astride the pillion. The pillion must be firmly fixed, and foot rests are absolutely necessary.",
+   "covers": [
+    "r4",
+    "r6",
+    "r17"
+   ],
+   "audio": "lessons/l0802/27eed7212538.mp3",
+   "duration": 4.2,
+   "reveal_audio": "lessons/l0802/1262b595f9d2.mp3",
+   "reveal_duration": 9.5
+  },
+  {
+   "type": "dodont",
+   "heading": "Noise and Headlamps",
+   "do": [
+    "Have effective silencers",
+    "Ensure a maximum of two headlamps",
+    "Fit at least one tail lamp"
+   ],
+   "dont": [
+    "Cause distraction by noisy acceleration",
+    "Offend others with loud exhausts",
+    "Exceed the permitted headlamp limit"
+   ],
+   "narration": "Loud, aggressive riding is dangerous. Have effective silencers and avoid causing distraction or offence by noisy acceleration. Also, ensure your bike is fitted with not more than two headlamps.",
+   "covers": [
+    "r7",
+    "r9"
+   ],
+   "audio": "lessons/l0802/bf46e75c2c88.mp3",
+   "duration": 11.45
+  },
+  {
+   "type": "scenario",
+   "preset": "breakdown",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Poor maintenance causes breakdowns",
+     "tone": "bad"
+    },
+    {
+     "at": 0.5,
+     "text": "Check tyre inflation",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Ensure chain is taut",
+     "tone": "info"
+    }
+   ],
+   "narration": "Failure to keep a motorcycle in good condition can have very serious consequences for the unprotected rider. Before riding, check that tyres are properly inflated and the chain is sufficiently taut.",
+   "covers": [
+    "r13",
+    "r15"
+   ],
+   "audio": "lessons/l0802/58b5cd784c3a.mp3",
+   "duration": 10.39
+  },
+  {
+   "type": "question",
+   "question": "What must you check on your motorcycle wheels before riding?",
+   "options": [
+    "They have reflective paint",
+    "They are aligned with no missing spokes",
+    "They are slightly deflated for grip"
+   ],
+   "answer_index": 1,
+   "narration": "Daily wear and tear on a bike can be extremely dangerous. Think about what the code strictly requires you to check regarding your wheels.",
+   "reveal_narration": "The correct answer is B. The code states that wheels should be properly aligned and straight, with no spokes missing or loose.",
+   "covers": [
+    "r12"
+   ],
+   "audio": "lessons/l0802/896451f90459.mp3",
+   "duration": 7.15,
+   "reveal_audio": "lessons/l0802/ae519f52e066.mp3",
+   "reveal_duration": 7.18
+  },
+  {
+   "type": "compare",
+   "heading": "Checking Your Equipment",
+   "wrong": {
+    "title": "Loose Parts",
+    "text": "Slack bearings and loose mudguards put you at risk."
+   },
+   "right": {
+    "title": "Secured Elements",
+    "text": "Mudguards, pedals, and handlebars firmly secured."
+   },
+   "narration": "An unprotected rider is highly vulnerable. Make sure your mudguards, pedals, and handlebars are secure, and your bearings are never slack.",
+   "covers": [
+    "r11",
+    "r14",
+    "r16",
+    "r19"
+   ],
+   "audio": "lessons/l0802/6edd4dd41ca9.mp3",
+   "duration": 7.85
+  },
+  {
+   "type": "exam",
+   "question_id": "q014",
+   "narration": "Here is another VID test question about passengers. When carrying a passenger, the code strictly requires you to have a pillion and foot rests firmly fixed. This keeps the passenger stable.",
+   "covers": [
+    "r6",
+    "r17"
+   ],
+   "audio": "lessons/l0802/b1d7e7ec2af7.mp3",
+   "duration": 10.54
+  },
+  {
+   "type": "steps",
+   "heading": "Final Safety Checks",
+   "steps": [
+    "Properly adjust the saddle to suit you",
+    "Ensure brakes work properly and are effective",
+    "Check that a side car has a tail lamp"
+   ],
+   "narration": "Finally, ensure your own setup is safe. Adjust the saddle to suit you. Check that your brakes work properly and are fully effective before hitting the road. A side car must also have at least one tail lamp.",
+   "covers": [
+    "r8",
+    "r10",
+    "r18"
+   ],
+   "audio": "lessons/l0802/da7d89147120.mp3",
+   "duration": 10.92
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Helmets must be compliant and securely fastened",
+    "Maximum of two headlamps",
+    "Brakes must work properly",
+    "Crash bars needed for 350cc or more",
+    "Reflective clothing required at night"
+   ],
+   "narration": "Riding a motorcycle means taking responsibility for your safety. Secure your helmet, maintain your bike, check your lights, and keep your passengers safe according to the rules.",
+   "covers": [
+    "r1",
+    "r3",
+    "r7",
+    "r10",
+    "r21"
+   ],
+   "audio": "lessons/l0802/b2c31fd4198f.mp3",
+   "duration": 9.67
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must a motorcycle with an engine capacity of 350 cubic centimetres or more be fitted with?",
+   "options": [
+    "A side car",
+    "Crash bars",
+    "At least three headlamps"
+   ],
+   "answer_index": 1,
+   "why": "The code explicitly states that a motorcycle with an engine capacity of 350 cubic centimetres or more must be fitted with crash bars.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "question": "What is the maximum number of headlamps permitted on a motorcycle?",
+   "options": [
+    "One",
+    "Two",
+    "Three"
+   ],
+   "answer_index": 1,
+   "why": "A motorcyclist must ensure that his or her motorcycle is fitted with not more than two headlamps.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "question": "What must a side car be fitted with?",
+   "options": [
+    "At least one tail lamp",
+    "Two front headlights",
+    "A red reflex reflector on the side"
+   ],
+   "answer_index": 0,
+   "why": "The code requires that a side car MUST be fitted with at least one tail lamp.",
+   "section": "6.2 Rules for motor cyclists"
+  },
+  {
+   "question": "At night, what must a motorcyclist always wear for visibility?",
+   "options": [
+    "A white crash helmet",
+    "Reflective clothing",
+    "Dark clothing to reduce glare"
+   ],
+   "answer_index": 1,
+   "why": "The code says at night, always wear reflective clothing for visibility.",
+   "section": "6.2 Rules for motor cyclists"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the maximum number of passengers allowed in a side car?",
+   "back": "Two passengers"
+  },
+  {
+   "front": "What clothing must motorcyclists wear at night?",
+   "back": "Reflective clothing"
+  },
+  {
+   "front": "Which motorcycles require crash bars?",
+   "back": "Those with an engine capacity of 350cc or more"
+  },
+  {
+   "front": "What lights must a motorcycle show at night?",
+   "back": "A white light in front and a red tail light"
+  },
+  {
+   "front": "What is required for a passenger riding on the pillion?",
+   "back": "Foot rests are necessary and the pillion firmly fixed"
+  },
+  {
+   "front": "What must you avoid doing with your exhaust?",
+   "back": "Causing distraction or offence by noisy acceleration"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

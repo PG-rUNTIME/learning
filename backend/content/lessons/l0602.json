@@ -1,0 +1,351 @@
+{
+ "id": "l0602",
+ "module_id": "m06",
+ "title": "Police control signals",
+ "summary": "You will know exactly how to interpret, approach, and respond to police officers controlling traffic at intersections.",
+ "sections": [
+  "18.4 Police control"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Police officer signals controlling traffic override all other signs and signals, and you must obey them.",
+   "anchor": "override all other signs and signals, and you should know and obey them.",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r2",
+   "rule": "Police may use different signals in special situations, such as when the State Motorcade is approaching.",
+   "anchor": "sometimes have to use others because of special circumstances",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r3",
+   "rule": "Once stopped by police, do not move or filter left until signalled to do so, even if the officer lowers their arm.",
+   "anchor": "Once stopped, you may not move on or filter to the left until you are signalled",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r4",
+   "rule": "Before you proceed or continue, you must be absolutely sure the police officer is signalling to you.",
+   "anchor": "before you do so, make sure the police officer is signalling to you.",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r5",
+   "rule": "As you approach a police officer directing traffic, use the correct signal to indicate your intentions.",
+   "anchor": "tell him or her what you intend to do by giving the correct signal.",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r6",
+   "rule": "To signal a left turn to an officer, clearly point your hand to the left so it is easily seen.",
+   "anchor": "point your hand to the left, making the movement sufficiently pronounced",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r7",
+   "rule": "To signal a right turn to an officer, give the standard right turn signal.",
+   "anchor": "When you intend to turn to the right, give the signal,",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r8",
+   "rule": "To signal going straight, raise your hand towards your shoulder and move your forearm forward and backward vertically.",
+   "anchor": "raise your hand towards your shoulder and move your forearm well forward and then back",
+   "section": "18.4 Police control"
+  },
+  {
+   "id": "r9",
+   "rule": "Never speak to a police officer controlling traffic if you can avoid it, because it distracts them and creates danger.",
+   "anchor": "Do not, if you can possibly avoid it, speak to a police officer controlling traffic.",
+   "section": "18.4 Police control"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Police Control Signals",
+   "subheading": "Red robot, but the officer says go?",
+   "narration": "Imagine rolling up to a busy Harare intersection. The traffic light is glowing red, but a police officer is waving you through. Do you stop or drive on?",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0602/2e905c6ebb5f.mp3",
+   "duration": 9.22
+  },
+  {
+   "type": "scenario",
+   "preset": "police_control",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Traffic light is red",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Officer signals to proceed",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Obey the officer immediately",
+     "tone": "good"
+    }
+   ],
+   "narration": "When a police officer is controlling traffic, their signals override all other signs and signals. You must obey them completely. If they wave you through a red traffic light, you keep moving.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0602/db93a9254644.mp3",
+   "duration": 10.37
+  },
+  {
+   "type": "exam",
+   "question_id": "q111",
+   "narration": "Remember that police signals override all other signs and signals. For example, a driver can proceed against a red robot when directed by a police officer. Their authority at an intersection always comes first.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0602/36fc29f07d57.mp3",
+   "duration": 12.34
+  },
+  {
+   "type": "signs",
+   "heading": "Police Control Stops",
+   "signs": [
+    "sign",
+    "sign-2"
+   ],
+   "narration": "The Highway Code outlines specific hand gestures officers use to stop traffic from the front or sides, from behind, or from front and rear. You must know these shapes. Whenever an officer holds up a hand to stop you, brake safely and wait.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0602/e8b38d55eaa3.mp3",
+   "duration": 13.63
+  },
+  {
+   "type": "dodont",
+   "heading": "When Stopped By Police",
+   "do": [
+    "Wait for a clear signal",
+    "Keep your vehicle stationary"
+   ],
+   "dont": [
+    "Filter to the left",
+    "Move if they drop their arm"
+   ],
+   "narration": "Once stopped, you must stay put. Even if the officer lowers their arm to rest, do not creep forward. The code says you may not move on or filter left until they explicitly signal you to go.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0602/62aad1351b29.mp3",
+   "duration": 11.47
+  },
+  {
+   "type": "scenario",
+   "preset": "motorcade",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "State motorcade approaches",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Officer uses unique signals",
+     "tone": "info"
+    },
+    {
+     "at": 0.9,
+     "text": "Traffic clears safely",
+     "tone": "good"
+    }
+   ],
+   "narration": "Normally, officers use standard signals. But in special circumstances, like a controlled intersection when the State Motorcade is approaching, they might use different gestures to quickly clear the area. Stay alert and obey these unique directions.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0602/c6e6ca28d0f2.mp3",
+   "duration": 13.42
+  },
+  {
+   "type": "question",
+   "question": "You want to ask the officer a quick question about road closures as you drive past. Should you do this?",
+   "options": [
+    "Yes, if you speak loudly",
+    "Yes, if the road is empty",
+    "No, if you can possibly avoid it"
+   ],
+   "answer_index": 2,
+   "narration": "You are a bit lost in Bulawayo traffic. You spot an officer directing cars in the centre of the road. Is it a good idea to quickly roll down your window and ask for directions as you pass?",
+   "reveal_narration": "No, do not speak to them if you can possibly avoid it. The Highway Code specifically warns that talking to a police officer controlling traffic distracts their attention. This single distraction can easily cause a dangerous collision or block other vehicles.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0602/ea510e3e1f04.mp3",
+   "duration": 9.67,
+   "reveal_audio": "lessons/l0602/f5cbf80261f4.mp3",
+   "reveal_duration": 13.51
+  },
+  {
+   "type": "points",
+   "heading": "Turn Signals to the Officer",
+   "items": [
+    {
+     "icon": "hand",
+     "text": "Left turn: Point hand clearly to the left"
+    },
+    {
+     "icon": "hand",
+     "text": "Right turn: Extend right arm horizontally"
+    }
+   ],
+   "narration": "When you approach an officer, you must tell them where you want to go using hand signals. To turn left, point your hand clearly to the left out the window. For a right turn, give the standard right arm extension.",
+   "covers": [
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0602/464f1aa774a1.mp3",
+   "duration": 10.49
+  },
+  {
+   "type": "rule",
+   "quote": "When you intend to go straight ahead, raise your hand towards your shoulder and move your forearm well forward and then back in a vertical plane",
+   "section": "18.4 Police control",
+   "narration": "Going straight requires a very specific movement. You must make this gesture sufficiently pronounced so the officer can easily see it from a distance. If they do not know your plan, they cannot direct the flow of traffic.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l0602/2e84b29bb2e1.mp3",
+   "duration": 10.51
+  },
+  {
+   "type": "steps",
+   "heading": "Signal Straight Ahead",
+   "steps": [
+    "Raise your hand towards your shoulder",
+    "Move your forearm well forward",
+    "Move your forearm back",
+    "Keep the movement vertical and visible"
+   ],
+   "narration": "Let us break down that straight-ahead signal. Raise your hand near your shoulder, then move your forearm well forward and then back in a vertical plane. Officers need these big, visible hand gestures.",
+   "covers": [
+    "r5",
+    "r8"
+   ],
+   "audio": "lessons/l0602/1f7717c9799a.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "question",
+   "question": "You are waiting in a pack of kombis. The officer waves a hand. What must you do before moving?",
+   "options": [
+    "Hoot to acknowledge the signal",
+    "Follow the kombi in front of you",
+    "Be absolutely sure the signal is for you"
+   ],
+   "answer_index": 2,
+   "narration": "Picture yourself stuck at a busy intersection surrounded by ZUPCO buses and kombis. The officer waves a hand to proceed. Do you just follow the vehicle in front, or do you need to confirm the signal?",
+   "reveal_narration": "You must be absolutely sure the signal is meant for you before you proceed or continue. If you guess wrong and jump ahead, you could cause a massive crash right in the middle of the intersection.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0602/9190ab803ab2.mp3",
+   "duration": 11.35,
+   "reveal_audio": "lessons/l0602/b3906ea2ed61.mp3",
+   "reveal_duration": 10.56
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Police signals override all other road signs",
+    "Never move until signalled, even if their arm drops",
+    "Use clear hand signals to show your intentions",
+    "Do not speak to the officer if you can possibly avoid it"
+   ],
+   "narration": "Let us pull it all together. Police signals beat robots and stop signs every time. Stay put until they actively wave you on, use big hand signals to show where you are going, and do not speak to the officer if you can possibly avoid it. Obey these rules and you will breeze through any controlled intersection.",
+   "covers": [
+    "r1",
+    "r3",
+    "r5",
+    "r9"
+   ],
+   "audio": "lessons/l0602/269d17eb454e.mp3",
+   "duration": 16.73
+  }
+ ],
+ "checks": [
+  {
+   "question": "When stopped by a police officer, when are you allowed to filter to the left?",
+   "options": [
+    "Anytime the lane is clear",
+    "When the officer lowers their arm",
+    "Only when explicitly signalled to do so"
+   ],
+   "answer_index": 2,
+   "why": "Once stopped, you may not move on or filter left until you are signalled to do so, even if the officer lowers their arm.",
+   "section": "18.4 Police control"
+  },
+  {
+   "question": "How must you signal to a police officer that you intend to go straight ahead?",
+   "options": [
+    "Flash your headlights twice",
+    "Raise hand to shoulder and move forearm vertically",
+    "Use your hazard warning lights"
+   ],
+   "answer_index": 1,
+   "why": "The code requires you to raise your hand towards your shoulder and move your forearm forward and back in a vertical plane.",
+   "section": "18.4 Police control"
+  },
+  {
+   "question": "Why does the Highway Code forbid speaking to a police officer controlling traffic?",
+   "options": [
+    "It is considered disrespectful",
+    "It distracts their attention and may cause danger",
+    "It slows down the movement of pedestrians"
+   ],
+   "answer_index": 1,
+   "why": "Speaking to an officer distracts their attention and may cause obstruction or danger in the intersection.",
+   "section": "18.4 Police control"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Whose signals override all traffic signs and robots?",
+   "back": "A police officer controlling traffic."
+  },
+  {
+   "front": "Can you proceed if a police officer lowers their arm after stopping you?",
+   "back": "No, you must wait until they explicitly signal you to go."
+  },
+  {
+   "front": "How do you signal a left turn to an officer?",
+   "back": "Point your hand clearly out the window to the left."
+  },
+  {
+   "front": "What must you do before moving when an officer beckons traffic?",
+   "back": "Make absolutely sure the officer is signalling to you."
+  },
+  {
+   "front": "What might happen at an intersection when the State Motorcade approaches?",
+   "back": "Police officers may use special or different signals."
+  },
+  {
+   "front": "Why must you never speak to an officer directing traffic?",
+   "back": "It distracts them and can cause dangerous obstructions."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

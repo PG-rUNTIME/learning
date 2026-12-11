@@ -1,0 +1,369 @@
+{
+ "id": "l1201",
+ "module_id": "m12",
+ "title": "How road signs are grouped",
+ "summary": "Learners will be able to classify road traffic signs into their three main classes and understand the purpose and shapes of regulatory signs.",
+ "sections": [
+  "18.1 Road traffic signs are divided into the following classes",
+  "18.2 Road traffic signs-summary of symbols and signs"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Road traffic signs are divided into three distinct classes: Road signs, Road markings, and Road traffic signals.",
+   "anchor": "Road traffic signs are divided into the following classes",
+   "section": "### 18.1 Road traffic signs are divided into the following classes (page 21)"
+  },
+  {
+   "id": "r2",
+   "rule": "Class I covers Road signs, which include regulatory signs, warning signs, and guidance signs.",
+   "anchor": "Class I: Road signs\n• Regulatory signs\n• Warning signs",
+   "section": "### 18.1 Road traffic signs are divided into the following classes (page 21)"
+  },
+  {
+   "id": "r3",
+   "rule": "Class II covers Road markings, which include regulatory markings, warning markings, and guidance markings.",
+   "anchor": "Class II: Road markings\n• Regulatory markings\n• Warning markings",
+   "section": "### 18.1 Road traffic signs are divided into the following classes (page 21)"
+  },
+  {
+   "id": "r4",
+   "rule": "Class III covers Road traffic signals, which consist of regulatory signals and warning signals.",
+   "anchor": "Class III: Road traffic signals\n• Regulatory signals\n• Warning signals",
+   "section": "### 18.1 Road traffic signs are divided into the following classes (page 21)"
+  },
+  {
+   "id": "r5",
+   "rule": "Learners must study road traffic signs until they can recognize and understand them both individually and by their class.",
+   "anchor": "Study them until you recognize and understand them individually and by class.",
+   "section": "### 18.1 Road traffic signs are divided into the following classes (page 21)"
+  },
+  {
+   "id": "r6",
+   "rule": "Drivers must constantly be on the lookout for road signs and heed the messages conveyed by the road authority.",
+   "anchor": "Be constantly on the lookout for them, and take heed of the message",
+   "section": "### 18.1 Road traffic signs are divided into the following classes (page 21)"
+  },
+  {
+   "id": "r7",
+   "rule": "The summary of symbols in the sign system is not exhaustive; it serves only as a short reference to their meanings.",
+   "anchor": "It is not exhaustive, and only serves as a short reference",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs (page 22)"
+  },
+  {
+   "id": "r8",
+   "rule": "Regulatory signs have specific shapes to indicate commands, prohibitions, reservations, and exclusive secondary signs.",
+   "anchor": "Regulatory signs have the following shapes for command, prohibition, reservation",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs (page 22)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Road Sign Classes",
+   "subheading": "One missed sign can cause chaos.",
+   "narration": "Imagine missing a crucial warning sign in busy Harare traffic. The road authority uses signs to guide, warn, and control us.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l1201/6e8aad29d056.mp3",
+   "duration": 7.68
+  },
+  {
+   "type": "scenario",
+   "preset": "speed_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Watch for upright road signs",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Heed the road authority's message",
+     "tone": "good"
+    }
+   ],
+   "narration": "Driving towards Bulawayo, you hit a sudden speed zone. The road authority uses these signs to communicate with you. The code says drivers must constantly be on the lookout for them and take heed of their messages.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l1201/f3ced357de62.mp3",
+   "duration": 11.11
+  },
+  {
+   "type": "points",
+   "heading": "The Three Classes",
+   "items": [
+    {
+     "icon": "sign",
+     "text": "Class I: Road signs"
+    },
+    {
+     "icon": "road",
+     "text": "Class II: Road markings"
+    },
+    {
+     "icon": "light",
+     "text": "Class III: Traffic signals"
+    }
+   ],
+   "narration": "Road traffic signs are divided into three distinct classes. We have Class I road signs on poles, Class II road markings painted on the tarmac, and Class III traffic signals like robots.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1201/c9b81b470ba2.mp3",
+   "duration": 10.82
+  },
+  {
+   "type": "rule",
+   "quote": "Class I: Road signs • Regulatory signs • Warning signs • Guidance signs",
+   "section": "18.1 Road traffic signs are divided into the following classes",
+   "narration": "Class I covers upright road signs. These are broken down into regulatory signs that give strict orders, warning signs that flag danger, and guidance signs that help you navigate.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1201/cf0f82cd3275.mp3",
+   "duration": 9.91
+  },
+  {
+   "type": "scenario",
+   "preset": "traffic_lights",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Traffic lights are Class III",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Road markings are Class II",
+     "tone": "info"
+    }
+   ],
+   "narration": "Now look at this busy intersection. Class II covers road markings. Class III covers road traffic signals, consisting of the regulatory and warning signals we call robots.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l1201/3e5751015771.mp3",
+   "duration": 10.99
+  },
+  {
+   "type": "question",
+   "question": "Which class includes the painted lines and arrows on the tarmac?",
+   "options": [
+    "Class I: Road signs",
+    "Class II: Road markings",
+    "Class III: Traffic signals"
+   ],
+   "answer_index": 1,
+   "narration": "Picture the tarmac at a bustling kombi rank. What class do those painted white lines belong to?",
+   "reveal_narration": "The code says Class II covers road markings. These include regulatory, warning, and guidance markings painted directly on the road surface to guide your vehicle.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1201/7a6a20695f1c.mp3",
+   "duration": 5.47,
+   "reveal_audio": "lessons/l1201/72b7c3594ab8.mp3",
+   "reveal_duration": 8.76
+  },
+  {
+   "type": "signs",
+   "heading": "Regulatory Signs",
+   "signs": [
+    "r121-command-signs",
+    "r227-prohibition-signs",
+    "r301-reservation-signs"
+   ],
+   "narration": "Regulatory signs give strict rules you must follow. According to the code, they have specific shapes to indicate commands, prohibitions, reservations, and exclusive secondary signs.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1201/e6d0e2c74232.mp3",
+   "duration": 10.34
+  },
+  {
+   "type": "exam",
+   "question_id": "q065",
+   "narration": "If you see a specific shape telling you what to do, it falls under the regulatory category. The correct answer is 'A regulatory sign'.",
+   "covers": [
+    "r2",
+    "r8"
+   ],
+   "audio": "lessons/l1201/c10d257e85c2.mp3",
+   "duration": 6.98
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r121-command-signs",
+   "facts": [
+    "Part of regulatory signs",
+    "Have specific shapes",
+    "Indicate commands"
+   ],
+   "narration": "Let's focus on command signs. As part of the regulatory family, they have specific shapes. The road authority uses these specific shapes to clearly indicate commands you must follow.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1201/609b16ed6634.mp3",
+   "duration": 9.46
+  },
+  {
+   "type": "scenario",
+   "preset": "animals",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Constantly be on the lookout",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Recognize signs by class",
+     "tone": "good"
+    }
+   ],
+   "narration": "When driving in rural areas where cattle cross, you might see warning signs. The code dictates you must study road traffic signs until you recognize and understand them individually and by class.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1201/3c61baef0359.mp3",
+   "duration": 10.1
+  },
+  {
+   "type": "question",
+   "question": "Does the short summary of symbols in the Code contain every single road sign?",
+   "options": [
+    "Yes, it is complete",
+    "No, it is not exhaustive",
+    "Only regulatory signs"
+   ],
+   "answer_index": 1,
+   "narration": "Think about the sheer number of unique signs on our roads. Do you think the short summary in the Highway Code covers every single one?",
+   "reveal_narration": "The code explicitly states this summary is not exhaustive. It only serves as a short reference, so you must keep studying until you understand them all.",
+   "covers": [
+    "r5",
+    "r7"
+   ],
+   "audio": "lessons/l1201/aa06096cc30e.mp3",
+   "duration": 7.66,
+   "reveal_audio": "lessons/l1201/01b9d1957e2c.mp3",
+   "reveal_duration": 7.27
+  },
+  {
+   "type": "dodont",
+   "heading": "Mastering the Code",
+   "do": [
+    "Study signs by their class",
+    "Heed road authority messages"
+   ],
+   "dont": [
+    "Ignore unusual shapes",
+    "Assume the summary is exhaustive"
+   ],
+   "narration": "When navigating past unexpected hazards, you cannot just guess what signs mean. You must study road traffic signs until you recognize and understand them individually and by their class.",
+   "covers": [
+    "r5",
+    "r7"
+   ],
+   "audio": "lessons/l1201/ceb48d90062d.mp3",
+   "duration": 10.54
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Divided into three distinct classes",
+    "Class I covers road signs",
+    "Class II covers road markings",
+    "Class III covers traffic signals",
+    "Study to recognize their specific class",
+    "Regulatory signs use specific shapes"
+   ],
+   "narration": "Ultimately, everything you encounter on the road falls into Class I signs, Class II markings, or Class III signals. Learn their specific shapes and classes so you can read the road like a book.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r8"
+   ],
+   "audio": "lessons/l1201/f29a4c9d8160.mp3",
+   "duration": 10.06
+  }
+ ],
+ "checks": [
+  {
+   "question": "Which of the following is considered a Class III road traffic signal?",
+   "options": [
+    "A painted stop line",
+    "A traffic light (robot)",
+    "A speed limit sign"
+   ],
+   "answer_index": 1,
+   "why": "Class III covers road traffic signals, which consist of regulatory and warning signals like robots.",
+   "section": "18.1 Road traffic signs are divided into the following classes"
+  },
+  {
+   "question": "What are the specific shapes of regulatory signs used for?",
+   "options": [
+    "Only to indicate directions to towns",
+    "To show commands, prohibitions, and reservations",
+    "To warn about approaching hazards"
+   ],
+   "answer_index": 1,
+   "why": "Regulatory signs have specific shapes for command, prohibition, reservation and exclusive secondary signs.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs"
+  },
+  {
+   "question": "How well must you study road traffic signs?",
+   "options": [
+    "Until you recognize them individually and by class",
+    "Only enough to pass the eye test",
+    "Just to know the shapes and colours"
+   ],
+   "answer_index": 0,
+   "why": "The code states you must study them until you recognize and understand them individually and by class.",
+   "section": "18.1 Road traffic signs are divided into the following classes"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What are the three classes of road traffic signs?",
+   "back": "Class I (Signs), Class II (Markings), and Class III (Signals)."
+  },
+  {
+   "front": "What types of signs fall under Class I?",
+   "back": "Regulatory signs, warning signs, and guidance signs."
+  },
+  {
+   "front": "Which class covers painted lines on the road?",
+   "back": "Class II: Road markings."
+  },
+  {
+   "front": "What do the specific shapes of regulatory signs indicate?",
+   "back": "Commands, prohibitions, reservations, and exclusive secondary signs."
+  },
+  {
+   "front": "Is the summary of symbols in the Highway Code exhaustive?",
+   "back": "No, it serves only as a short reference."
+  },
+  {
+   "front": "Which class of road traffic signs do robots (traffic lights) belong to?",
+   "back": "Class III: Road traffic signals."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

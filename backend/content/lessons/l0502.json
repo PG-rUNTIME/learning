@@ -1,0 +1,494 @@
+{
+ "id": "l0502",
+ "module_id": "m05",
+ "title": "When to reduce speed",
+ "summary": "You will know exactly when you are legally required to reduce your speed, understand reaction and stopping distances, and recognize how high speeds limit your control during emergencies.",
+ "sections": [
+  "Shortest stopping distances —",
+  "2.10 Speed › Obligations and Precautionary Measures by Drivers or Riders of all Classes of Vehicles",
+  "2.10 Speed › Reduce Speed"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "At 40 km/h, the reaction distance is 5.6 m, braking distance is 12.4 m, and overall stopping distance is 18 m.",
+   "anchor": "Over-all stopping distance 18 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r2",
+   "rule": "At 60 km/h, the reaction distance is 8.3 m, braking distance is 27.7 m, and overall stopping distance is 36 m.",
+   "anchor": "Over-all stopping distance 36 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r3",
+   "rule": "At 120 km/h, the reaction distance is 16.7 m, braking distance is 113.3 m, and overall stopping distance is 130 m.",
+   "anchor": "Over-all stopping distance 130 m",
+   "section": "Shortest stopping distances — (page 1)"
+  },
+  {
+   "id": "r4",
+   "rule": "You must adjust your speed to suit weather, lighting, road and traffic conditions, and your vehicle control ability.",
+   "anchor": "adjust your speed to suit the weather, light, road, traffic",
+   "section": "2.10 Speed › Obligations and Precautionary Measures by Drivers or Riders of all Classes of Vehicles (page 11)"
+  },
+  {
+   "id": "r5",
+   "rule": "You must reduce your speed when driving at night and during dusk.",
+   "anchor": "• at night and dusk;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r6",
+   "rule": "You must reduce your speed in rain, mist, smoke, windy weather, or dust.",
+   "anchor": "in rain, mist, smoke, windy weather or dust;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r7",
+   "rule": "You must reduce your speed if you are dazzled by bright sunlight.",
+   "anchor": "if dazzled by bright sunlight;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r8",
+   "rule": "You must reduce your speed as you approach an intersection.",
+   "anchor": "as you approach an intersection;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r9",
+   "rule": "You must reduce your speed at a level crossing or a bridge.",
+   "anchor": "at a level crossing or bridge;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r10",
+   "rule": "Reduce speed on narrow, winding roads, even if familiar with them, as you never know what is around the corner.",
+   "anchor": "on narrow, winding roads, even if you know them well,",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r11",
+   "rule": "You must reduce your speed when you meet another vehicle on a narrow or strip road.",
+   "anchor": "when you meet another vehicle on a narrow or strip",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r12",
+   "rule": "Reduce speed when approaching school entrances and exits, and always look out for school children.",
+   "anchor": "when approaching school entrances and exits, and be on the",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r13",
+   "rule": "You must reduce your speed as you approach a pedestrian crossing.",
+   "anchor": "as you approach a pedestrain crossing;",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r14",
+   "rule": "You must reduce your speed when you meet animals or when there is a possibility of meeting them.",
+   "anchor": "when you meet animals or there is the possibility of",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r15",
+   "rule": "When driving at a high speed, you require more room to safely bring your vehicle to a stop.",
+   "anchor": "At high speed, you need more room to stop.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r16",
+   "rule": "In an emergency, driving at high speed increases the risks of skids, roll-overs, and serious injuries.",
+   "anchor": "high speed increases the chances of skids, roll-overs and serious",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r17",
+   "rule": "Driving at high speed reduces your chances of successfully negotiating hazards and escaping emergencies.",
+   "anchor": "and reduces your chances of negotiation and escape.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r18",
+   "rule": "Upon registering danger, an average driver takes approximately half a second to begin applying the brakes.",
+   "anchor": "it takes the average driver about half of a second",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  },
+  {
+   "id": "r19",
+   "rule": "After starting to brake, the greater the vehicle's speed, the further it will travel before coming to a stop.",
+   "anchor": "Thereafter, the greater the speed, the further the vehicle travels.",
+   "section": "2.10 Speed › Reduce Speed (page 11)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "When to Reduce Speed",
+   "subheading": "You spot danger ahead. Can you stop in time?",
+   "narration": "A cow steps onto the Harare-Bulawayo highway. You slam on the brakes, but your car keeps moving. The code says your ability to stop safely depends heavily on your speed. Let us find out when you must slow down.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0502/e5e271fca561.mp3",
+   "duration": 12.36
+  },
+  {
+   "type": "question",
+   "question": "How long does it take to start braking after seeing danger?",
+   "options": [
+    "A quarter of a second",
+    "Half of a second",
+    "One full second"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you suddenly spot danger on the road. How long does it take for your brain to tell your foot to physically hit the brakes?",
+   "reveal_narration": "The code says upon registering danger, it takes the average driver about half of a second just to start applying the brakes. After that, the greater your speed, the further your vehicle travels before stopping.",
+   "covers": [
+    "r18",
+    "r19"
+   ],
+   "audio": "lessons/l0502/fb677547f8ef.mp3",
+   "duration": 6.55,
+   "reveal_audio": "lessons/l0502/d5ceaf7db1a7.mp3",
+   "reveal_duration": 11.42
+  },
+  {
+   "type": "scenario",
+   "preset": "following_distance",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "High speed needs space",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Risk of serious injury",
+     "tone": "bad"
+    },
+    {
+     "at": 0.8,
+     "text": "Reduced chance to escape",
+     "tone": "bad"
+    }
+   ],
+   "narration": "At high speed, you need much more room to stop. The code warns that in an emergency, high speed increases the chances of skids, roll-overs, and serious injury. It severely reduces your chances of safely negotiating hazards and escaping.",
+   "covers": [
+    "r15",
+    "r16",
+    "r17"
+   ],
+   "audio": "lessons/l0502/a8ae7fcb9c72.mp3",
+   "duration": 13.82
+  },
+  {
+   "type": "exam",
+   "question_id": "q174",
+   "narration": "Here is a real VID exam question. If you are cruising on the highway at 120 kilometres per hour, how much room do you need to stop? The code states your reaction distance is 16.7 meters and braking is 113.3 meters. Therefore, the total stopping distance is 130 meters.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0502/63722c43a598.mp3",
+   "duration": 18.82
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Reduce speed at night",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Slow down at dusk",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Beware dazzling light",
+     "tone": "info"
+    }
+   ],
+   "narration": "You cannot drive safely if you cannot see properly. The code says you must reduce speed at night and during dusk. You must also slow down immediately if you are dazzled by bright sunlight.",
+   "covers": [
+    "r5",
+    "r7",
+    "r4"
+   ],
+   "audio": "lessons/l0502/6dcc3b34f7de.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "points",
+   "heading": "Weather and Road Conditions",
+   "items": [
+    {
+     "icon": "rain",
+     "text": "Rain, mist, or smoke"
+    },
+    {
+     "icon": "warning",
+     "text": "Windy weather or dust"
+    },
+    {
+     "icon": "road",
+     "text": "Narrow, winding roads"
+    }
+   ],
+   "narration": "Heavy rain or dust from a truck can instantly block your view. The code mandates that you must reduce speed in rain, mist, smoke, wind, or dust. Slow down on narrow, winding roads too, because you never know what is round the corner.",
+   "covers": [
+    "r6",
+    "r10"
+   ],
+   "audio": "lessons/l0502/b448413cd6ca.mp3",
+   "duration": 12.58
+  },
+  {
+   "type": "question",
+   "question": "What is the over-all stopping distance at 60 km/h?",
+   "options": [
+    "18 meters",
+    "36 meters",
+    "130 meters"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine driving down Samora Machel Avenue at 60 kilometres per hour. If a kombi stops suddenly ahead, how far will your car travel before it stops completely?",
+   "reveal_narration": "The code says the over-all stopping distance at 60 kilometres per hour is 36 meters. This is made up of an 8.3 meter reaction distance while you think, and a 27.7 meter braking distance.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0502/5667b77f0ea3.mp3",
+   "duration": 9.07,
+   "reveal_audio": "lessons/l0502/d2551635c013.mp3",
+   "reveal_duration": 11.74
+  },
+  {
+   "type": "scenario",
+   "preset": "school_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Approaching school gates",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Look out for children",
+     "tone": "good"
+    },
+    {
+     "at": 0.9,
+     "text": "Slow for crossings",
+     "tone": "good"
+    }
+   ],
+   "narration": "Driving near local schools requires extra care and patience. The code says you must reduce speed when approaching school entrances and exits, and always be on the lookout for children. You must also slow down as you approach any pedestrian crossing.",
+   "covers": [
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l0502/53623e2f845f.mp3",
+   "duration": 13.44
+  },
+  {
+   "type": "rule",
+   "quote": "For safety reasons, you must adjust your speed to suit the weather, light, road, traffic conditions and your ability to control the vehicle.",
+   "section": "2.10 Speed › Obligations and Precautionary Measures by Drivers or Riders of all Classes of Vehicles",
+   "narration": "You are fully responsible for your vehicle. This rule means you cannot just drive the speed limit if the road is crowded with ZUPCO buses or the weather is terrible. Always match your speed to the conditions around you.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0502/d6053cbd7b4c.mp3",
+   "duration": 11.04
+  },
+  {
+   "type": "scenario",
+   "preset": "meeting_oncoming",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Narrow strip roads",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Meeting another vehicle",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Approaching an intersection",
+     "tone": "info"
+    }
+   ],
+   "narration": "Driving in rural areas often means using narrow strip roads. The code says you must reduce your speed when you meet another vehicle on a narrow or strip road. You must also slow down as you approach an intersection.",
+   "covers": [
+    "r11",
+    "r8"
+   ],
+   "audio": "lessons/l0502/17501f28ec91.mp3",
+   "duration": 11.38
+  },
+  {
+   "type": "exam",
+   "question_id": "q287",
+   "narration": "This is another real test question asking what must be avoided when it is raining. Think about how wet roads reduce your tyre grip. Because the code requires you to reduce speed in rain, driving at high speed is exactly what you must avoid.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0502/671a0cef7a82.mp3",
+   "duration": 13.27
+  },
+  {
+   "type": "dodont",
+   "heading": "Hidden Dangers",
+   "do": [
+    "Reduce speed for animals",
+    "Slow down at bridges",
+    "Slow down at level crossings"
+   ],
+   "dont": [
+    "Assume corners are clear",
+    "Maintain high speeds in danger"
+   ],
+   "narration": "You can never predict when danger will strike. The code states you must reduce speed at level crossings, bridges, and when you meet animals like stray cattle, or even if there is just a possibility of meeting them.",
+   "covers": [
+    "r9",
+    "r14",
+    "r10"
+   ],
+   "audio": "lessons/l0502/fb56bc87d068.mp3",
+   "duration": 12.0
+  },
+  {
+   "type": "number",
+   "value": "18",
+   "unit": "meters",
+   "caption": "Stopping distance at 40 km/h",
+   "narration": "Even at a slower speed of 40 kilometres per hour, stopping is not instant. The code says your reaction distance is 5.6 meters and braking is 12.4 meters. This makes your over-all stopping distance 18 meters.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0502/3abc1cb15695.mp3",
+   "duration": 12.6
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Adjust speed to weather and light",
+    "Slow down on narrow or winding roads",
+    "Reduce speed for schools and crossings",
+    "Slow down at intersections and bridges",
+    "High speed increases crash risks",
+    "Total stopping distance includes reaction time"
+   ],
+   "narration": "Let us lock in what we learned. Always adjust your speed to the road, weather, and lighting. Slower speeds give you the room you need to stop safely for hazards, school children, or animals in the road.",
+   "covers": [
+    "r4",
+    "r5",
+    "r6",
+    "r12",
+    "r15",
+    "r16"
+   ],
+   "audio": "lessons/l0502/54ac6fe6e950.mp3",
+   "duration": 11.06
+  }
+ ],
+ "checks": [
+  {
+   "question": "At 40 km/h, what is your reaction distance?",
+   "options": [
+    "5.6 meters",
+    "8.3 meters",
+    "12.4 meters"
+   ],
+   "answer_index": 0,
+   "why": "The code states that at 40 km/h, the reaction distance is 5.6 m.",
+   "section": "Shortest stopping distances —"
+  },
+  {
+   "question": "What does the code say you must do if you are dazzled by bright sunlight?",
+   "options": [
+    "Sound your horn to warn others",
+    "Reduce your speed",
+    "Pull off the road entirely"
+   ],
+   "answer_index": 1,
+   "why": "The code explicitly lists being dazzled by bright sunlight as a condition where you must reduce speed.",
+   "section": "2.10 Speed › Reduce Speed"
+  },
+  {
+   "question": "What must you do when meeting another vehicle on a narrow or strip road?",
+   "options": [
+    "Flash your headlights repeatedly",
+    "Reduce your speed",
+    "Stop completely and wait"
+   ],
+   "answer_index": 1,
+   "why": "The code specifically states you must reduce your speed when you meet another vehicle on a narrow or strip road.",
+   "section": "2.10 Speed › Reduce Speed"
+  },
+  {
+   "question": "What is a major risk of driving at high speed during an emergency?",
+   "options": [
+    "It increases the chances of skids and roll-overs",
+    "It makes your steering inputs smoother",
+    "It improves your chances of negotiating hazards"
+   ],
+   "answer_index": 0,
+   "why": "The code warns that in an emergency, high speed increases the chances of skids, roll-overs and serious injury, and reduces chances of escape.",
+   "section": "2.10 Speed › Reduce Speed"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the over-all stopping distance at 40 km/h?",
+   "back": "18 meters"
+  },
+  {
+   "front": "What is the over-all stopping distance at 60 km/h?",
+   "back": "36 meters"
+  },
+  {
+   "front": "What is the over-all stopping distance at 120 km/h?",
+   "back": "130 meters"
+  },
+  {
+   "front": "How long is the average driver's reaction time to danger?",
+   "back": "About half of a second"
+  },
+  {
+   "front": "What must you do when approaching a school entrance or pedestrian crossing?",
+   "back": "Reduce speed"
+  },
+  {
+   "front": "What does high speed increase the risk of during an emergency?",
+   "back": "Skids, roll-overs, and serious injury"
+  },
+  {
+   "front": "What action must you take on narrow, winding roads?",
+   "back": "Reduce speed, even if you know them well"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

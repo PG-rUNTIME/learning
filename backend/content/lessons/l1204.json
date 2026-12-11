@@ -1,0 +1,507 @@
+{
+ "id": "l1204",
+ "module_id": "m12",
+ "title": "Warning and guidance signs",
+ "summary": "You will be able to identify warning and guidance signs, know their exact colours and meanings, and understand the vital rules for keeping children safe on the road.",
+ "sections": [
+  "2. Road traffic system › W308 – Children sign",
+  "2.2 Your everyday driving › W101 – Crossroad sign",
+  "18.2 Road traffic signs-summary of symbols and signs › W302 - Traffic control \"STOP\" Ahead Sign",
+  "18.2 Road traffic signs-summary of symbols and signs › W303 - Traffic control \"YIELD\" Ahead Sign",
+  "18.2 Road traffic signs-summary of symbols and signs › W339 - General warning sign",
+  "18.2 Road traffic signs-summary of symbols and signs › GD1 rural",
+  "18.2 Road traffic signs-summary of symbols and signs › GD1 urban 1 cross street name",
+  "18.2 Road traffic signs-summary of symbols and signs › GD1 urban 2 cross street names"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "The W308 Children sign has a red retro-reflective triangle, black semi-matt symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: Black semi-matt Background: White retro-reflective",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r2",
+   "rule": "The W308 sign warns road users of the possible presence of children near schools, playgrounds, sports fields, or other places ahead.",
+   "anchor": "This sign warns a road user of the possible presence of children near schools",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r3",
+   "rule": "Children are vulnerable on the road and need your protection and guidance in practicing safe road behavior.",
+   "anchor": "Children on the road are particularly vulnerable; they need your protection and guidance",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r4",
+   "rule": "Set a safe example for your children and encourage them to be careful, especially when crossing and walking along the road.",
+   "anchor": "set them a good and safe example. Encourage them to be careful, especially when crossing",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r5",
+   "rule": "Ensure children leave for school early enough so they do not have to hurry and are not tempted to take risks.",
+   "anchor": "children leave for school in good time so that they do not have to hurry",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r6",
+   "rule": "Ensure children play in safe places, and never on the road or on the pavement.",
+   "anchor": "Ensure that they play in safe places, and not on the road or on the pavement.",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r7",
+   "rule": "Never wait for your children on the far side of the road, as they may run across without checking for traffic.",
+   "anchor": "Never wait for your children on the far side of the road.",
+   "section": "### 2. Road traffic system › W308 – Children sign (page 5)"
+  },
+  {
+   "id": "r8",
+   "rule": "The W101 Crossroad sign has a red retro-reflective triangle, black semi-matt symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: Black semi-matt Background: White retro-reflective",
+   "section": "### 2.2 Your everyday driving › W101 – Crossroad sign (page 6)"
+  },
+  {
+   "id": "r9",
+   "rule": "The W101 sign warns a road user that there is a crossroad ahead.",
+   "anchor": "This sign warns a road user that there is a crossroad ahead.",
+   "section": "### 2.2 Your everyday driving › W101 – Crossroad sign (page 6)"
+  },
+  {
+   "id": "r10",
+   "rule": "The W302 STOP Ahead sign has a red retro-reflective triangle, white and red retro-reflective symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: White and red retro-reflective Background: White retro-reflective",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W302 - Traffic control \"STOP\" Ahead Sign (page 25)"
+  },
+  {
+   "id": "r11",
+   "rule": "The W302 sign warns a road user of the presence of a stop sign R1 ahead.",
+   "anchor": "This sign warns a road-user of the presence of a stop sign R1 ahead.",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W302 - Traffic control \"STOP\" Ahead Sign (page 25)"
+  },
+  {
+   "id": "r12",
+   "rule": "The W303 YIELD Ahead sign has a red retro-reflective triangle, white and red retro-reflective symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: White and red retro-reflective Background: White retro-reflective",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W303 - Traffic control \"YIELD\" Ahead Sign (page 25)"
+  },
+  {
+   "id": "r13",
+   "rule": "The W303 sign warns a road user of the presence of a yield sign R2 ahead.",
+   "anchor": "This sign warns a road user of the presence of a yield sign R2 ahead.",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W303 - Traffic control \"YIELD\" Ahead Sign (page 25)"
+  },
+  {
+   "id": "r14",
+   "rule": "The W339 General warning sign has a red retro-reflective triangle, black semi-matt symbol, and white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: Black semi-matt Background: White retro-reflective",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W339 - General warning sign (page 25)"
+  },
+  {
+   "id": "r15",
+   "rule": "The W339 sign warns a road user that there is a hazard of a general, random, or variable nature on the roadway ahead.",
+   "anchor": "warns a road user that there is a hazard of a general, random or variable nature",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W339 - General warning sign (page 25)"
+  },
+  {
+   "id": "r16",
+   "rule": "Guidance and Informative signs show destinations and other useful information to the driver.",
+   "anchor": "These signs show you destinations and other useful information.",
+   "section": "### 18.2 Road traffic signs-summary of symbols and signs › W339 - General warning sign (page 25)"
+  }
+ ],
+ "minutes_target": 5,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Warning and Guidance Signs",
+   "subheading": "Read the road to avoid sudden hazards.",
+   "narration": "A hazard can appear in a split second, from a kombi stopping abruptly to children running across a busy Harare street. Warning signs give you the precious seconds you need to react.",
+   "covers": [],
+   "audio": "lessons/l1204/66100e3ba565.mp3",
+   "duration": 9.84
+  },
+  {
+   "type": "scenario",
+   "preset": "school_zone",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Children are vulnerable on the road",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Provide protection and guidance",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Treat every child as your own",
+     "tone": "good"
+    }
+   ],
+   "narration": "Children on the road are particularly vulnerable. They need your protection and guidance in practicing safe road behaviour. The code states you must do for every child what you would for your own.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l1204/e3a7635fc857.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "sign_focus",
+   "sign": "w308-children-sign",
+   "facts": [
+    "Red retro-reflective triangle",
+    "Black semi-matt symbol",
+    "White retro-reflective background",
+    "Warns of children ahead"
+   ],
+   "narration": "This is the W308 Children sign. It warns a road user of the possible presence of children near schools, playgrounds, sports fields or other places ahead. Notice the red retro-reflective triangle and the black semi-matt symbol.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l1204/f07d5fe73d86.mp3",
+   "duration": 14.28
+  },
+  {
+   "type": "points",
+   "heading": "Setting a Safe Example",
+   "items": [
+    {
+     "icon": "pedestrian",
+     "text": "Set a good and safe example"
+    },
+    {
+     "icon": "child",
+     "text": "Encourage them to be careful"
+    },
+    {
+     "icon": "road",
+     "text": "Watch them crossing and walking along roads"
+    }
+   ],
+   "narration": "When you are walking with your children, set them a good and safe example. Encourage them to be careful, especially when crossing and walking along the road.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1204/469955a9186f.mp3",
+   "duration": 8.62
+  },
+  {
+   "type": "rule",
+   "quote": "See that children leave for school in good time so that they do not have to hurry, and are not tempted to take risks.",
+   "section": "2. Road traffic system › W308 – Children sign",
+   "narration": "Rushing causes tragic mistakes on busy morning streets. Ensuring your children leave early means they will not be tempted to take dangerous risks just to beat the school bell.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1204/4a42875536bd.mp3",
+   "duration": 9.7
+  },
+  {
+   "type": "dodont",
+   "heading": "Playtime and Pickups",
+   "do": [
+    "Ensure they play in safe places"
+   ],
+   "dont": [
+    "Never let them play on the road",
+    "Never let them play on the pavement",
+    "Never wait on the far side of the road"
+   ],
+   "narration": "Ensure children play in safe places, and not on the road or on the pavement. Also, never wait for your children on the far side of the road. In their excitement at seeing you, they may run across without checking for traffic.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1204/85d12b2f63c0.mp3",
+   "duration": 11.62
+  },
+  {
+   "type": "exam",
+   "question_id": "q214",
+   "narration": "In the VID test, you will see the W308 sign and be asked what it warns of. The correct answer matches the code perfectly: it warns of the possible presence of children near schools, playgrounds, sports fields or other places ahead.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l1204/f54499eaa8ce.mp3",
+   "duration": 13.73
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Retro-reflective backgrounds glow",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Spots hazards in the dark",
+     "tone": "good"
+    }
+   ],
+   "narration": "Warning signs use a white retro-reflective background and a red retro-reflective triangle. At night, your headlights bounce off these materials, giving you advance notice of hazards like a rural crossroad or a stop sign.",
+   "covers": [
+    "r1",
+    "r8",
+    "r10",
+    "r12",
+    "r14"
+   ],
+   "audio": "lessons/l1204/21e1beebcac6.mp3",
+   "duration": 12.5
+  },
+  {
+   "type": "sign_focus",
+   "sign": "w101-crossroad-sign",
+   "facts": [
+    "Red retro-reflective triangle",
+    "Black semi-matt symbol",
+    "White retro-reflective background",
+    "Warns of a crossroad ahead"
+   ],
+   "narration": "The W101 Crossroad sign warns a road user that there is a crossroad ahead. It shares the same colours as the children sign: a red retro-reflective triangle, a white retro-reflective background, and a black semi-matt symbol.",
+   "covers": [
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l1204/8601e8e73cb3.mp3",
+   "duration": 13.9
+  },
+  {
+   "type": "scenario",
+   "preset": "crossroads_yield_right",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Crossroad warning ahead",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Warns of a crossroad ahead",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you see the W101 sign, the code says it warns a road user that there is a crossroad ahead. You now have advance notice to safely prepare for the intersection.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1204/6b6378a02c7c.mp3",
+   "duration": 9.46
+  },
+  {
+   "type": "question",
+   "question": "Which warning sign has a white and red retro-reflective symbol instead of a black one?",
+   "options": [
+    "W101 Crossroad sign",
+    "W302 STOP Ahead sign",
+    "W308 Children sign"
+   ],
+   "answer_index": 1,
+   "narration": "Most warning triangles have black semi-matt symbols. But a couple of specific signs break this rule to match the regulatory signs they warn you about. Can you guess which one?",
+   "reveal_narration": "The W302 Traffic control STOP Ahead sign has a white and red retro-reflective symbol. This symbol is a mini version of the Stop sign itself. It warns a road-user of the presence of a stop sign R1 ahead.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l1204/942458e972eb.mp3",
+   "duration": 9.29,
+   "reveal_audio": "lessons/l1204/45cb93dd0554.mp3",
+   "reveal_duration": 12.89
+  },
+  {
+   "type": "signs",
+   "heading": "Stop and Yield Ahead Warnings",
+   "signs": [
+    "w302-traffic-control-stop-ahead-sign",
+    "w303-traffic-control-yield-ahead-sign"
+   ],
+   "narration": "The W302 sign warns a road-user of the presence of a stop sign R1 ahead. Similarly, the W303 sign warns a road user of the presence of a yield sign R2 ahead. Both feature a white and red retro-reflective symbol.",
+   "covers": [
+    "r11",
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l1204/15feb6032e53.mp3",
+   "duration": 15.17
+  },
+  {
+   "type": "sign_focus",
+   "sign": "w339-general-warning-sign",
+   "facts": [
+    "Red retro-reflective triangle",
+    "Black semi-matt exclamation mark",
+    "Hazard of general, random or variable nature"
+   ],
+   "narration": "Sometimes a hazard does not have its own specific picture. The W339 General warning sign warns a road user that there is a hazard of a general, random or variable nature on the roadway ahead.",
+   "covers": [
+    "r14",
+    "r15"
+   ],
+   "audio": "lessons/l1204/73999992c3fb.mp3",
+   "duration": 12.5
+  },
+  {
+   "type": "exam",
+   "question_id": "q100",
+   "narration": "In the VID test, they will show you the W339 exclamation mark sign. You must remember that this indicates a hazard of a general, random, or variable nature ahead. It could be anything from spilled cargo to sudden flooding.",
+   "covers": [
+    "r15"
+   ],
+   "audio": "lessons/l1204/ecebe1a02ed5.mp3",
+   "duration": 12.91
+  },
+  {
+   "type": "signs",
+   "heading": "Guidance and Informative Signs",
+   "signs": [
+    "gl1-harare-drive",
+    "gl2-entumbane",
+    "gl3-rusape"
+   ],
+   "narration": "Once you have navigated the hazards, you need to know where you are going. The code states that Guidance and Informative signs show you destinations and other useful information.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l1204/70b734d24db8.mp3",
+   "duration": 9.29
+  },
+  {
+   "type": "question",
+   "question": "What information do GD1 Direction signs provide to a driver?",
+   "options": [
+    "Mandatory speed limits",
+    "Destinations and route numbers",
+    "Warnings of variable hazards"
+   ],
+   "answer_index": 1,
+   "narration": "Think about large green rectangular signs you see at major intersections showing arrows to places like Bulawayo or Victoria Falls.",
+   "reveal_narration": "Guidance and Informative signs, like the GD1 rural and urban signs, show destinations and other useful information. They guide you safely through complex intersections toward your destination.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l1204/9909e596cc43.mp3",
+   "duration": 7.78,
+   "reveal_audio": "lessons/l1204/ca7b39f95d3f.mp3",
+   "reveal_duration": 10.54
+  },
+  {
+   "type": "recap",
+   "items": [
+    "W308 warns of children ahead",
+    "Never wait for children on the far side",
+    "W101 warns of a crossroad ahead",
+    "W302 and W303 warn of Stop and Yield signs",
+    "W339 warns of variable hazards",
+    "Guidance signs show destinations"
+   ],
+   "narration": "Remember, the W308 sign warns of children, and you must never wait for them across the street. The crossroad, Stop ahead, Yield ahead, and general warning signs all use a red retro-reflective triangle. Finally, guidance signs show your destinations.",
+   "covers": [
+    "r2",
+    "r7",
+    "r9",
+    "r11",
+    "r13",
+    "r15",
+    "r16"
+   ],
+   "audio": "lessons/l1204/290e97f9d98a.mp3",
+   "duration": 13.66
+  }
+ ],
+ "checks": [
+  {
+   "question": "What does the W308 Children sign warn a road user of?",
+   "options": [
+    "A mandatory speed limit near a school",
+    "A pedestrian crossing zone ahead",
+    "The possible presence of children near schools or playgrounds"
+   ],
+   "answer_index": 2,
+   "why": "The W308 sign warns a road user of the possible presence of children near schools, playgrounds, sports fields or other places ahead.",
+   "section": "2. Road traffic system › W308 – Children sign"
+  },
+  {
+   "question": "Why does the highway code say you should never wait for your children on the far side of the road?",
+   "options": [
+    "It blocks traffic on the opposite side",
+    "In their excitement, they may run across the road without checking for traffic",
+    "It is illegal to park near a school entrance"
+   ],
+   "answer_index": 1,
+   "why": "Never wait for your children on the far side of the road. In their excitement at seeing you, they may run across the road without checking for traffic.",
+   "section": "2. Road traffic system › W308 – Children sign"
+  },
+  {
+   "question": "What are the exact colours of the symbol on the W302 STOP Ahead sign?",
+   "options": [
+    "Black semi-matt",
+    "Red and black",
+    "White and red retro-reflective"
+   ],
+   "answer_index": 2,
+   "why": "The W302 Traffic control 'STOP' Ahead sign features a white and red retro-reflective symbol.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › W302 - Traffic control \"STOP\" Ahead Sign"
+  },
+  {
+   "question": "What does the W339 General warning sign indicate?",
+   "options": [
+    "A hazard of a general, random or variable nature ahead",
+    "An upcoming police roadblock",
+    "The end of a dual carriageway"
+   ],
+   "answer_index": 0,
+   "why": "The W339 sign warns a road user that there is a hazard of a general, random or variable nature on the roadway ahead.",
+   "section": "18.2 Road traffic signs-summary of symbols and signs › W339 - General warning sign"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does the W308 sign warn of?",
+   "back": "The possible presence of children near schools, playgrounds, sports fields or other places ahead.",
+   "sign": "w308-children-sign"
+  },
+  {
+   "front": "What does the W101 Crossroad sign warn a road user of?",
+   "back": "That there is a crossroad ahead.",
+   "sign": "w101-crossroad-sign"
+  },
+  {
+   "front": "What colour is the symbol on the W302 Traffic control 'STOP' Ahead sign?",
+   "back": "White and red retro-reflective.",
+   "sign": "w302-traffic-control-stop-ahead-sign"
+  },
+  {
+   "front": "What does the W303 Traffic control 'YIELD' ahead sign warn of?",
+   "back": "The presence of a yield sign R2 ahead.",
+   "sign": "w303-traffic-control-yield-ahead-sign"
+  },
+  {
+   "front": "What does the exclamation mark on the W339 sign indicate?",
+   "back": "A hazard of a general, random or variable nature on the roadway ahead.",
+   "sign": "w339-general-warning-sign"
+  },
+  {
+   "front": "What do Guidance and Informative signs show you?",
+   "back": "Destinations and other useful information.",
+   "sign": "gl1-harare-drive"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

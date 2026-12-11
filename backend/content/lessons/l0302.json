@@ -1,0 +1,364 @@
+{
+ "id": "l0302",
+ "module_id": "m03",
+ "title": "Who goes first? Yielding precedence",
+ "summary": "You will know exactly when to yield right of way at intersections and how to respond safely to emergency vehicles.",
+ "sections": [
+  "2.8 Yielding precedence"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "At an uncontrolled intersection, you must give right of way to vehicles and cycles approaching from your right.",
+   "anchor": "give precedence to vehicles (including cycles) approaching you on a road to your right",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "id": "r2",
+   "rule": "The yield to the right rule does not apply if the intersection is controlled by signs, traffic lights, or police.",
+   "anchor": "unless the intersection is controlled by a STOP or YIELD signs, TRAFFIC LIGHTS, or a police officer.",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "id": "r3",
+   "rule": "When entering a major road from a minor road, you must give right of way to all cross traffic.",
+   "anchor": "When you enter a major road from a minor one, give precedence to all cross traffic.",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "id": "r4",
+   "rule": "Never assume that another road user will yield the right of way to you, even if they are supposed to do so.",
+   "anchor": "assume that because another road-user should yield precedence to you, he or she will necessarily do so.",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "id": "r5",
+   "rule": "Red lights, yield signs, and stop signs only take away rights from facing traffic; they do not grant anyone the right of way.",
+   "anchor": "a red light, yield or stop sign does not give anyone a right of way",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "id": "r6",
+   "rule": "Emergency vehicles with active sirens or flashing beacons have right of way over all other traffic.",
+   "anchor": "A fire-engine, ambulance or police vehicle sounding its special warning device or operating its flashing beacon takes precedence",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "id": "r7",
+   "rule": "When an active emergency vehicle approaches, you must move out of its path, stop, and remain stationary until it has safely passed.",
+   "anchor": "move out of its course and stop. Remain stationary until it has passed.",
+   "section": "2.8 Yielding precedence"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Yielding Precedence",
+   "subheading": "You and a kombi reach a crossroads together. Who moves first?",
+   "narration": "Picture arriving at a crossroads at the exact same moment as another driver. If nobody knows who should go first, a crash is certain. Let us learn the exact rules for yielding precedence.",
+   "covers": [],
+   "audio": "lessons/l0302/b81549b498c2.mp3",
+   "duration": 10.32
+  },
+  {
+   "type": "scenario",
+   "preset": "crossroads_yield_right",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Check the right side",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Wait for right traffic",
+     "tone": "good"
+    }
+   ],
+   "narration": "Imagine driving through an unmarked intersection in Harare. The Highway Code says you must give precedence to vehicles and cycles approaching from your right. This prevents crashes when everyone arrives at once.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0302/5ed7c607d7c0.mp3",
+   "duration": 10.68
+  },
+  {
+   "type": "rule",
+   "quote": "Upon approaching an intersection, you must give precedence to vehicles (including cycles) approaching you on a road to your right, unless the intersection is controlled by a STOP or YIELD signs, TRAFFIC LIGHTS, or a police officer.",
+   "section": "2.8 Yielding precedence",
+   "narration": "This right-hand rule keeps uncontrolled junctions flowing smoothly. But the moment you see a police officer directing traffic, or a traffic light, those take over. You follow their instructions instead of the basic rule.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0302/f4a7ebf4c7f0.mp3",
+   "duration": 11.64
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r1-stop-sign",
+   "facts": [
+    "Takes away certain rights",
+    "Does not give right of way",
+    "Applies to facing traffic"
+   ],
+   "narration": "A stop or yield sign takes away your rights. But remember, the code says it does not give anyone else a right of way! It only takes away certain rights from traffic facing them.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l0302/f84ae73f9661.mp3",
+   "duration": 9.46
+  },
+  {
+   "type": "question",
+   "question": "You are turning from a quiet dirt road onto a busy major highway. Who has right of way?",
+   "options": [
+    "You, if you are turning left",
+    "All cross traffic on the major road",
+    "Whoever reaches the junction first"
+   ],
+   "answer_index": 1,
+   "narration": "You are leaving a dusty rural track and joining a wide, tarred highway. A heavy truck is coming down the main road. Think about who needs to wait before moving.",
+   "reveal_narration": "The code is clear: when entering a major road from a minor one, give precedence to all cross traffic. The truck is on the major road, so you must wait.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0302/b53a716b2429.mp3",
+   "duration": 9.26,
+   "reveal_audio": "lessons/l0302/010aefca8810.mp3",
+   "reveal_duration": 8.69
+  },
+  {
+   "type": "exam",
+   "question_id": "q390",
+   "narration": "In your VID test, you might see a yield sign with a question about precedence. The code states a yield sign only takes away certain rights from traffic facing it. However, when entering a major road from a minor road, you must always give precedence to all cross traffic. This principle guides you to the correct answer.",
+   "covers": [
+    "r3",
+    "r5"
+   ],
+   "audio": "lessons/l0302/03dae050c20f.mp3",
+   "duration": 16.54
+  },
+  {
+   "type": "scenario",
+   "preset": "major_minor",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Wait for cross traffic",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Enter when clear",
+     "tone": "info"
+    }
+   ],
+   "narration": "Here is a car waiting safely on a minor road. You might think an approaching driver sees you and will let you in. Never assume another road user will yield precedence to you, even if they should!",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l0302/bc14f400d395.mp3",
+   "duration": 10.3
+  },
+  {
+   "type": "question",
+   "question": "A police car sounds its siren behind you, but your lane is blocked. What must you do?",
+   "options": [
+    "Speed up to clear the way",
+    "Stop exactly where you are in the lane",
+    "Move out of its course and stop"
+   ],
+   "answer_index": 2,
+   "narration": "You are driving past a busy ZUPCO rank when a police vehicle flashes its beacons behind you. What is your legal duty according to the code?",
+   "reveal_narration": "Emergency vehicles sounding a siren or flashing a beacon take precedence over all other traffic. You must move out of its course and stop.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0302/ef3dcd523551.mp3",
+   "duration": 7.58,
+   "reveal_audio": "lessons/l0302/1dd9999d9803.mp3",
+   "reveal_duration": 7.92
+  },
+  {
+   "type": "scenario",
+   "preset": "emergency_vehicle",
+   "weather": "night",
+   "rotated": true,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Siren sounding",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Move out of its course",
+     "tone": "good"
+    }
+   ],
+   "narration": "Watch how these cars handle an approaching ambulance sounding a special warning device. The code says you must move out of its course and stop. Remain stationary until it has fully passed.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0302/08fa34d945c7.mp3",
+   "duration": 10.1
+  },
+  {
+   "type": "dodont",
+   "heading": "Handling Junctions Safely",
+   "do": [
+    "Give right of way to the right",
+    "Yield to major road traffic",
+    "Move out of its course"
+   ],
+   "dont": [
+    "Assume others will stop",
+    "Ignore flashing beacons",
+    "Push into cross traffic"
+   ],
+   "narration": "Your safety depends on defensive driving. Assume others might make mistakes, and yield when the code requires it. Do not force your way into cross traffic just because you feel impatient.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0302/e62045dbf562.mp3",
+   "duration": 10.37
+  },
+  {
+   "type": "points",
+   "heading": "When Emergency Vehicles Approach",
+   "items": [
+    {
+     "icon": "police",
+     "text": "Identify flashing beacons or sirens"
+    },
+    {
+     "icon": "road",
+     "text": "Move completely out of their course"
+    },
+    {
+     "icon": "hand",
+     "text": "Stop and remain stationary"
+    }
+   ],
+   "narration": "When a fire engine, ambulance, or police vehicle uses its special warning devices, follow these exact steps. Pulling over is your legal duty, not just a courtesy. Wait until they are fully gone before moving.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0302/999e1444ef4d.mp3",
+   "duration": 11.57
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Yield right at uncontrolled junctions",
+    "Follow signs, lights, or police first",
+    "Minor roads yield to major roads",
+    "Never assume others will yield",
+    "Stop for active emergency vehicles"
+   ],
+   "narration": "Knowing exactly who goes first prevents chaos on the roads. Remember to check your right, obey the signs, and clear the path for emergencies. Master these, and you will navigate intersections safely.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0302/e4d3f49a5b51.mp3",
+   "duration": 11.16
+  }
+ ],
+ "checks": [
+  {
+   "question": "What should you do at an uncontrolled intersection?",
+   "options": [
+    "Give precedence to vehicles from the left",
+    "Give precedence to vehicles from the right",
+    "Proceed immediately if going straight"
+   ],
+   "answer_index": 1,
+   "why": "At an uncontrolled intersection, you must give right of way to vehicles and cycles approaching from your right.",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "question": "Does a red traffic light give the right of way to crossing traffic?",
+   "options": [
+    "Yes, it guarantees the crossing traffic is safe",
+    "No, it only takes away rights from traffic facing it",
+    "Yes, but only during daylight hours"
+   ],
+   "answer_index": 1,
+   "why": "A red light, yield, or stop sign only takes away certain rights from traffic facing them; it does not grant anyone else a right of way.",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "question": "When must you yield to cross traffic?",
+   "options": [
+    "When leaving a major road to enter a minor road",
+    "When entering a major road from a minor road",
+    "Only when you see a stop sign"
+   ],
+   "answer_index": 1,
+   "why": "When you enter a major road from a minor one, you must give precedence to all cross traffic.",
+   "section": "2.8 Yielding precedence"
+  },
+  {
+   "question": "What is required when a fire engine sounds its siren?",
+   "options": [
+    "Move out of its course and keep driving slowly",
+    "Move out of its course and remain stationary",
+    "Speed up to clear the intersection ahead"
+   ],
+   "answer_index": 1,
+   "why": "You must move out of the emergency vehicle's course, stop, and remain stationary until it has passed.",
+   "section": "2.8 Yielding precedence"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Who has precedence at an uncontrolled intersection?",
+   "back": "Vehicles and cycles approaching from your right."
+  },
+  {
+   "front": "What overrides the give-way-to-the-right rule?",
+   "back": "Stop signs, yield signs, traffic lights, or a police officer."
+  },
+  {
+   "front": "What must you do when joining a major road from a minor road?",
+   "back": "Give precedence to all cross traffic."
+  },
+  {
+   "front": "Does a stop sign give other drivers the right of way?",
+   "back": "No, it only takes away your rights. You must still ensure it is safe."
+  },
+  {
+   "front": "Can you assume another driver will yield to you?",
+   "back": "No, never assume another road user will yield precedence."
+  },
+  {
+   "front": "How do you react to a police car with flashing beacons?",
+   "back": "Move out of its course, stop, and remain stationary until it passes."
+  },
+  {
+   "front": "r2-yield-sign",
+   "back": "Give precedence to all cross traffic.",
+   "sign": "r2-yield-sign"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

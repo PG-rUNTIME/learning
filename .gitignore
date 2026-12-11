@@ -1,0 +1,10 @@
+.DS_Store
+.env
+node_modules/
+.next/
+web/.git.bak/
+backend/.first-run-done
+backend/.highway-code-hash
+web/.claude/skills/shadcn
+web/.claude/skills/tanstack-form
+web/.claude/skills/tanstack-query

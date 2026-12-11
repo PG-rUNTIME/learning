@@ -1,0 +1,483 @@
+{
+ "id": "l0102",
+ "module_id": "m01",
+ "title": "Your everyday driving",
+ "summary": "You will know how to safely position your vehicle on the road, when it is illegal to cross to the opposite side, and how to identify the Keep left and Crossroad signs.",
+ "sections": [
+  "2.2 Your everyday driving",
+  "2.2 Your everyday driving › R103 – Keep left sign",
+  "2.2 Your everyday driving › W101 – Crossroad sign"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Before moving your vehicle, always check around and underneath it for children and animals.",
+   "anchor": "Make it a habit never to set your vehicle in motion until you have looked around",
+   "section": "### 2.2 Your everyday driving (page 5)"
+  },
+  {
+   "id": "r2",
+   "rule": "Ensure the road is clear and safe before moving your vehicle from a parking space.",
+   "anchor": "Do not move your vehicle from a parking place until the road is clear",
+   "section": "### 2.2 Your everyday driving (page 5)"
+  },
+  {
+   "id": "r3",
+   "rule": "Always keep to your side, which is the left side of the road.",
+   "anchor": "Keep to your side, the left side of the road",
+   "section": "### 2.2 Your everyday driving (page 5)"
+  },
+  {
+   "id": "r4",
+   "rule": "Stay as close to the left edge of the road as possible, especially when driving slowly, unless overtaking or turning right.",
+   "anchor": "keep as near to the left of it as possible, especially if you are driving slowly",
+   "section": "### 2.2 Your everyday driving (page 5)"
+  },
+  {
+   "id": "r5",
+   "rule": "You must never drive on the center or crown of the road.",
+   "anchor": "Never drive on the crown of the road.",
+   "section": "### 2.2 Your everyday driving (page 5)"
+  },
+  {
+   "id": "r6",
+   "rule": "You must never travel on the wrong side of the road.",
+   "anchor": "Never travel on the wrong side of the road.",
+   "section": "### 2.2 Your everyday driving (page 5)"
+  },
+  {
+   "id": "r7",
+   "rule": "The Keep left sign (R103) features a white retro-reflective border and arrow on a blue retro-reflective background.",
+   "anchor": "Border and arrow: White retro-reflective Background: Blue retro-reflective",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r8",
+   "rule": "The Keep left sign requires you to pass an obstacle on the roadway on the left-hand side only.",
+   "anchor": "This sign indicates to the driver of a vehicle to pass to the left-hand side only",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r9",
+   "rule": "Never encroach on the opposite side of the road unless directed by police, markings, or traffic controls.",
+   "anchor": "never cross from your side so as to encroach on the opposite side of the road",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r10",
+   "rule": "Do not encroach on the opposite side of the road in violation of road markings or other traffic controls.",
+   "anchor": "in violation of road markings or other traffic control devices;",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r11",
+   "rule": "You must not cross a continuous white line.",
+   "anchor": "Do not cross this continuous line.",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r12",
+   "rule": "Give way to oncoming traffic when passing an obstacle on your side of the road.",
+   "anchor": "Do not behave like B, give way like A has.",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r13",
+   "rule": "Do not encroach on the opposite side of the road in the face of oncoming traffic.",
+   "anchor": "in the face of oncoming traffic;",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r14",
+   "rule": "Do not encroach on the opposite side by making a right-hand turn or U-turn in front of oncoming traffic.",
+   "anchor": "by making a right-hand turn or U-turn in front of oncoming traffic;",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r15",
+   "rule": "Never cross to the opposite side if you lack clear visibility to safely return to the left if traffic suddenly appears.",
+   "anchor": "when you cannot see enough of the road ahead to be sure that you have ample time",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r16",
+   "rule": "You must not cut blind corners.",
+   "anchor": "Do not cut the blind corners.",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r17",
+   "rule": "Always keep well to the left side of the road on blind rises.",
+   "anchor": "Keep well left on blind rises.",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r18",
+   "rule": "Never encroach on the opposite side at or when approaching road intersections, railway crossings, bridges, or tunnels.",
+   "anchor": "at or on approaching any road intersection, railway level crossing, bridge, tunnel, etc.",
+   "section": "### 2.2 Your everyday driving › R103 – Keep left sign (page 6)"
+  },
+  {
+   "id": "r19",
+   "rule": "The Crossroad sign (W101) has a red retro-reflective triangle, a black semi-matt symbol, and a white retro-reflective background.",
+   "anchor": "Triangle: Red retro-reflective Symbol: Black semi-matt Background: White retro-reflective",
+   "section": "### 2.2 Your everyday driving › W101 – Crossroad sign (page 6)"
+  },
+  {
+   "id": "r20",
+   "rule": "The W101 warning sign indicates to a driver that there is a crossroad ahead.",
+   "anchor": "This sign warns a road user that there is a crossroad ahead.",
+   "section": "### 2.2 Your everyday driving › W101 – Crossroad sign (page 6)"
+  }
+ ],
+ "minutes_target": 4,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Your Everyday Driving",
+   "subheading": "Avoid daily driving disasters before you even start the engine.",
+   "narration": "Before you even turn the key, there are strict rules for moving your vehicle. We will explore how to position yourself safely on Zimbabwe's roads every single day.",
+   "covers": [],
+   "audio": "lessons/l0102/0346c0fe0430.mp3",
+   "duration": 8.5
+  },
+  {
+   "type": "exam",
+   "question_id": "q302",
+   "narration": "Imagine reversing your car in a busy Harare neighbourhood. Kids are playing nearby, or a stray dog is resting in the shade. To pass this test question, choose to get out of the car and check, because the highway code says you must always look around and under the vehicle for children and animals before setting it in motion.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0102/bb460f74b40a.mp3",
+   "duration": 17.76
+  },
+  {
+   "type": "points",
+   "heading": "Pulling Out Safely",
+   "items": [
+    {
+     "icon": "child",
+     "text": "Check under the car for children and animals"
+    },
+    {
+     "icon": "eye",
+     "text": "Wait until the road is clear"
+    },
+    {
+     "icon": "car",
+     "text": "Move without causing danger to others"
+    }
+   ],
+   "narration": "Before setting your vehicle in motion, make it a habit to check underneath it. When pulling out from a parking place, wait until the road is clear, or you are certain that you can do so safely without causing danger to kombis or other passing vehicles.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0102/53e555b4d688.mp3",
+   "duration": 12.74
+  },
+  {
+   "type": "scenario",
+   "preset": "keep_left",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Keep to the left side",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Only move right to overtake",
+     "tone": "info"
+    }
+   ],
+   "narration": "Zimbabwe drives on the left. Once you join the road, keep as near to the left edge as possible. This is especially important if you are driving slowly. The only exceptions are when you need to overtake or turn right.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l0102/a226f119ad79.mp3",
+   "duration": 11.06
+  },
+  {
+   "type": "dodont",
+   "heading": "Positioning on the Road",
+   "do": [
+    "Keep to your side of the road",
+    "Stay near the left edge"
+   ],
+   "dont": [
+    "Drive on the crown of the road",
+    "Travel on the wrong side"
+   ],
+   "narration": "Some drivers try to avoid potholes by riding right down the middle. But the code specifically warns you to never drive on the crown of the road. More importantly, never travel on the wrong side of the road, as it puts you directly in the path of oncoming traffic.",
+   "covers": [
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0102/d6ee606f57a6.mp3",
+   "duration": 13.54
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r103-keep-left-sign",
+   "facts": [
+    "Blue retro-reflective background",
+    "White retro-reflective border",
+    "White diagonal arrow",
+    "Pass obstacle on the left-hand side"
+   ],
+   "narration": "You will often spot this R103 Keep left sign at traffic islands or road works. It has a blue retro-reflective background with a white retro-reflective border and arrow. It tells you to pass an obstacle on the roadway only on the left-hand side.",
+   "covers": [
+    "r7",
+    "r8"
+   ],
+   "audio": "lessons/l0102/32d6a8a9402f.mp3",
+   "duration": 13.01
+  },
+  {
+   "type": "rule",
+   "quote": "Unless the police, road markings or other traffic controls specially require you to do so, never cross from your side so as to encroach on the opposite side of the road:",
+   "section": "2.2 Your everyday driving › R103 – Keep left sign",
+   "narration": "You must stay on your side of the road. You may cross over to overtake or turn right safely. You must not cross in dangerous situations, like against road markings or near intersections, unless police, road markings, or other traffic controls specially require you to do so.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0102/898a44bc1391.mp3",
+   "duration": 15.38
+  },
+  {
+   "type": "exam",
+   "question_id": "q095",
+   "narration": "Here is a common VID test question about your road position. The correct answer is to drive on the left within your lane. Encroaching on the opposite side in violation of road markings is forbidden by the code.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l0102/3e4bb61c6258.mp3",
+   "duration": 11.86
+  },
+  {
+   "type": "question",
+   "question": "Can you cross a continuous white line to overtake a slow vehicle?",
+   "options": [
+    "Yes, if the truck signals you",
+    "No, never cross a continuous line",
+    "Yes, if the road is clear"
+   ],
+   "answer_index": 1,
+   "narration": "You are stuck behind a very slow-moving truck. The road ahead seems clear, but there is a continuous white line down the middle. What does the highway code permit you to do?",
+   "reveal_narration": "The code dictates you must not cross a continuous white line.",
+   "covers": [
+    "r11"
+   ],
+   "audio": "lessons/l0102/2a48fde122b1.mp3",
+   "duration": 9.91,
+   "reveal_audio": "lessons/l0102/9dc6d0363d6d.mp3",
+   "reveal_duration": 3.7
+  },
+  {
+   "type": "scenario",
+   "preset": "meeting_oncoming",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Give way to oncoming traffic",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Pass safely on your side",
+     "tone": "good"
+    }
+   ],
+   "narration": "What if there is a broken-down ZUPCO bus on your side of the road? You must give way to oncoming traffic before passing it. The code says never encroach on the opposite side in the face of oncoming traffic. Do not force other drivers out of their lane.",
+   "covers": [
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l0102/28b875172cee.mp3",
+   "duration": 13.87
+  },
+  {
+   "type": "question",
+   "question": "When is it safe to make a U-turn or right-hand turn across oncoming traffic?",
+   "options": [
+    "When oncoming traffic slows down for you",
+    "When you drive a very large vehicle",
+    "Only when the road is completely clear"
+   ],
+   "answer_index": 2,
+   "narration": "Imagine you missed your turn in Bulawayo city centre and need to turn around. Can you just quickly swing your car through a gap in oncoming traffic? Think about what the code says before choosing your answer.",
+   "reveal_narration": "The code clearly states you must never encroach on the opposite side by making a right-hand turn or U-turn in front of oncoming traffic. You must wait patiently until the road is absolutely clear.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l0102/2b4108af234a.mp3",
+   "duration": 10.22,
+   "reveal_audio": "lessons/l0102/05e86f938b73.mp3",
+   "reveal_duration": 11.47
+  },
+  {
+   "type": "compare",
+   "heading": "Dealing with Blind Spots",
+   "wrong": {
+    "title": "Cutting Corners",
+    "text": "Driving across the opposite side on a sharp bend."
+   },
+   "right": {
+    "title": "Keeping Left",
+    "text": "Staying well to the left side on blind rises."
+   },
+   "narration": "Driving in rural areas often means dealing with winding roads and steep hills. You must not cut blind corners. Always keep well left on blind rises, because you cannot see if a speeding car will suddenly appear over the crest.",
+   "covers": [
+    "r16",
+    "r17"
+   ],
+   "audio": "lessons/l0102/704ad555ff8d.mp3",
+   "duration": 12.6
+  },
+  {
+   "type": "points",
+   "heading": "Never Encroach If",
+   "items": [
+    {
+     "icon": "eye",
+     "text": "You lack clear visibility to return safely"
+    },
+    {
+     "icon": "road",
+     "text": "Approaching road intersections"
+    },
+    {
+     "icon": "train",
+     "text": "Approaching railway level crossings"
+    },
+    {
+     "icon": "warning",
+     "text": "Entering bridges or tunnels"
+    }
+   ],
+   "narration": "Never cross to the opposite side if you lack clear visibility and cannot safely return if traffic suddenly appears. You must also stay strictly in your lane when approaching road intersections, railway crossings, bridges, or tunnels.",
+   "covers": [
+    "r15",
+    "r18"
+   ],
+   "audio": "lessons/l0102/6250830d269e.mp3",
+   "duration": 12.74
+  },
+  {
+   "type": "sign_focus",
+   "sign": "w101-crossroad-sign",
+   "facts": [
+    "Red retro-reflective triangle",
+    "White retro-reflective background",
+    "Black semi-matt cross symbol",
+    "Warns of a crossroad ahead"
+   ],
+   "narration": "As you approach intersections, look out for the W101 Crossroad sign. It features a red retro-reflective triangle with a black semi-matt cross symbol on a white retro-reflective background. It simply warns you that there is a crossroad ahead.",
+   "covers": [
+    "r19",
+    "r20"
+   ],
+   "audio": "lessons/l0102/c14785a01039.mp3",
+   "duration": 13.3
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Check for children and animals before moving",
+    "Keep as near to the left as possible",
+    "Never drive on the crown of the road",
+    "Do not cross a continuous white line",
+    "Never cut blind corners or U-turn into traffic"
+   ],
+   "narration": "Driving safely every day is about following the rules without exception. Check your surroundings, stick firmly to the left side of the road, and never cross into oncoming traffic on blind rises or at intersections.",
+   "covers": [],
+   "audio": "lessons/l0102/ba827b8afab9.mp3",
+   "duration": 10.94
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must you ensure before moving your vehicle from a parking space?",
+   "options": [
+    "That you sound your horn to alert others",
+    "That the road is clear and it is safe to do so",
+    "That you move quickly to join the traffic flow"
+   ],
+   "answer_index": 1,
+   "why": "The code says do not move your vehicle from a parking place until the road is clear, or you are certain that you can do so safely without causing danger.",
+   "section": "2.2 Your everyday driving"
+  },
+  {
+   "question": "When driving slowly, where should you position your vehicle on the road?",
+   "options": [
+    "On the crown of the road",
+    "As near to the left of it as possible",
+    "Slightly to the right to see ahead clearly"
+   ],
+   "answer_index": 1,
+   "why": "The code states you must keep as near to the left of the road as possible, especially if you are driving slowly, unless overtaking or turning right.",
+   "section": "2.2 Your everyday driving"
+  },
+  {
+   "question": "When are you allowed to encroach on the opposite side of the road in the face of oncoming traffic?",
+   "options": [
+    "Never",
+    "When avoiding a large pothole",
+    "If you flash your headlights first"
+   ],
+   "answer_index": 0,
+   "why": "You must never cross from your side so as to encroach on the opposite side of the road in the face of oncoming traffic.",
+   "section": "2.2 Your everyday driving"
+  },
+  {
+   "question": "What does a Keep left sign (R103) require you to do?",
+   "options": [
+    "Turn left at the next intersection",
+    "Pass an obstacle on the roadway on the left-hand side only",
+    "Move into the slow lane"
+   ],
+   "answer_index": 1,
+   "why": "The R103 Keep left sign indicates to a driver to pass an obstacle on the roadway on the left-hand side only.",
+   "section": "2.2 Your everyday driving › R103 – Keep left sign"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Before you set your vehicle in motion, what must you look for?",
+   "back": "Children and animals around and under the vehicle."
+  },
+  {
+   "front": "What part of the road must you never drive on?",
+   "back": "The crown of the road."
+  },
+  {
+   "front": "What does a continuous white line indicate?",
+   "back": "You must not cross it or encroach on the opposite side of the road."
+  },
+  {
+   "front": "When passing an obstacle on your side of the road, who has priority?",
+   "back": "You must give way to oncoming traffic."
+  },
+  {
+   "front": "What are the colours of the Keep left sign (R103)?",
+   "back": "A blue retro-reflective background with a white retro-reflective border and arrow.",
+   "sign": "r103-keep-left-sign"
+  },
+  {
+   "front": "What does the W101 warning sign indicate?",
+   "back": "It warns a road user that there is a crossroad ahead.",
+   "sign": "w101-crossroad-sign"
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

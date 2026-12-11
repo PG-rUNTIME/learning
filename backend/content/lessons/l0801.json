@@ -1,0 +1,667 @@
+{
+ "id": "l0801",
+ "module_id": "m08",
+ "title": "Pedal cyclists",
+ "summary": "Learners will know the exact positioning, carrying limits, safety gear, and road signs required to safely and legally ride a pedal cycle in Zimbabwe.",
+ "sections": [
+  "6.1 Rules for pedal cyclists",
+  "6.1 Rules for pedal cyclists › R111 – Pedal cycles only sign",
+  "6.1 Rules for pedal cyclists › R112, R113, R114 and R115 – Pedal cycles and pedestrians only sign"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Cyclists are especially vulnerable because they lack protection and share the road with larger vehicles, unlike pedestrians.",
+   "anchor": "All cyclists are especially vulnerable on the road since they have",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r2",
+   "rule": "Cyclists must behave judiciously to avoid causing or being involved in collisions.",
+   "anchor": "behave judiciously to avoid causing or being involved in collisions.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r3",
+   "rule": "On a road divided into lanes, a cyclist's correct position is on the left side of the appropriate lane.",
+   "anchor": "your correct position is on the left side of the appropriate lane.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r4",
+   "rule": "If no lanes are marked on the road, you should ride on the left side of motor traffic.",
+   "anchor": "If no lanes are marked, you should ride on the left",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r5",
+   "rule": "Maintain a regular course and do not weave in and out of traffic.",
+   "anchor": "Keep a regular course and do not \"weave\" in and out",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r6",
+   "rule": "In congested traffic, never ride down the space between stationary vehicles to gain a forward position.",
+   "anchor": "riding down the space between stationary vehicles in order to gain",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r7",
+   "rule": "Never ride more than two abreast; riding in single file is much safer.",
+   "anchor": "Never ride more than two abreast—SINGLE FILE IS MUCH SAFER.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r8",
+   "rule": "Do not ride out of a gate across a sidewalk; wheel your bicycle onto the road before mounting.",
+   "anchor": "riding your machine out of a gate and across a sidewalk",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r9",
+   "rule": "You must not hold onto other cyclists or vehicles while riding.",
+   "anchor": "Do not hold on to the other cyclists or vehicles.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r10",
+   "rule": "Avoid towing or being towed by others.",
+   "anchor": "Avoid towing or being towed.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r11",
+   "rule": "You must only sit on the saddle of your bicycle.",
+   "anchor": "Sit only on the saddle of your cycle.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r12",
+   "rule": "If wearing long trousers, use cycle-clips to prevent them from catching on projecting parts of the bicycle.",
+   "anchor": "cycle-clips will prevent them from catching on projecting parts",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r13",
+   "rule": "In windy weather, anticipate sudden gusts that might cause you to swerve.",
+   "anchor": "be prepared for sudden gusts that may cause you to swerve.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r14",
+   "rule": "You must use a cycle track where provided and are forbidden from using the main road.",
+   "anchor": "Where a cycle track is provided you are required to use it",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r15",
+   "rule": "Always wear a securely fastened crash helmet of the correct size.",
+   "anchor": "Always wear a crash helmet of the correct size",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r16",
+   "rule": "Cyclists are required to wear appropriate reflective clothing to ensure safety and visibility.",
+   "anchor": "Cyclists MUST wear appropriate reflective clothing for safety and visibility.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r17",
+   "rule": "At night, cyclists must have a lit white front light and may have red lamps fitted to the rear.",
+   "anchor": "cyclists MUST have a white front light lit",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r18",
+   "rule": "Keep both hands on the handlebars unless you are signaling or changing gears.",
+   "anchor": "Keep both hands on the handle bars except when signalling",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r19",
+   "rule": "Cyclists must always keep both feet on the pedals.",
+   "anchor": "Always keep both feet on the pedals.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r20",
+   "rule": "Maintain a safe following distance when riding behind another vehicle.",
+   "anchor": "Keep a safe following distance when riding behind another vehicle.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r21",
+   "rule": "Do not carry items that affect your balance or could tangle in the wheels or chain.",
+   "anchor": "Do not carry anything which will affect your balance",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r22",
+   "rule": "Cyclists must not carry a load or passenger weighing more than 40 kilograms on their cycles.",
+   "anchor": "MUST NOT carry any load or passenger greater than 40 kilogrammes",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r23",
+   "rule": "Cyclists under 16 years of age are strictly prohibited from carrying passengers.",
+   "anchor": "Cyclists under the age of 16 MUST NOT carry passengers.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r24",
+   "rule": "Loads must not project more than 60cm in front, 90cm to the rear, or 30cm on either side of the wheels.",
+   "anchor": "project more than 60 centimetres in front or more than 90",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r25",
+   "rule": "Cyclists must always remain aware of traffic approaching from behind.",
+   "anchor": "Always be aware of traffic coming up behind you.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r26",
+   "rule": "A bell is the only allowed warning device; it must be positioned so you can sound it and brake simultaneously.",
+   "anchor": "placed in such a way that you can sound it and brake",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r27",
+   "rule": "Display red reflective material as low as possible on the rear mudguard for nighttime visibility.",
+   "anchor": "display red reflective material on the rear mudguard as near to the bottom",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r28",
+   "rule": "Fitting an additional red tail-light on your bicycle is strongly recommended.",
+   "anchor": "An additional red tail-light is strongly recommended.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r29",
+   "rule": "Rear reflective material must be at least 35mm wide, showing a minimum of 4000 square millimetres of uninterrupted surface.",
+   "anchor": "at least 35mm wide and of such length that not less than",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r30",
+   "rule": "Bicycles with only one rear wheel must have two brakes operating on the front and rear wheels.",
+   "anchor": "equipped with two brakes which operate on the rear and front",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "id": "r31",
+   "rule": "The R111 Pedal cycles only sign features a white retro-reflective border and symbol on a blue retro-reflective background.",
+   "anchor": "Border and symbol: White retro-reflective",
+   "section": "6.1 Rules for pedal cyclists › R111 – Pedal cycles only sign"
+  },
+  {
+   "id": "r32",
+   "rule": "Sign R111 indicates a public road or portion exclusively set aside for pedal cyclists.",
+   "anchor": "indicates that the public road or a portion of the public road",
+   "section": "6.1 Rules for pedal cyclists › R111 – Pedal cycles only sign"
+  },
+  {
+   "id": "r33",
+   "rule": "Signs R112 to R115 feature a white retro-reflective border and symbol on a blue retro-reflective background.",
+   "anchor": "border and symbol white retro-reflective; background blue retro-reflective.",
+   "section": "6.1 Rules for pedal cyclists › R112, R113, R114 and R115 – Pedal cycles and pedestrians only sign"
+  },
+  {
+   "id": "r34",
+   "rule": "Signs R112 to R115 indicate a road or portion set aside exclusively for pedal cyclists and pedestrians.",
+   "anchor": "set aside for use by pedal cyclists and pedestrians",
+   "section": "6.1 Rules for pedal cyclists › R112, R113, R114 and R115 – Pedal cycles and pedestrians only sign"
+  }
+ ],
+ "minutes_target": 6,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Pedal Cyclists",
+   "subheading": "Share the road safely with the giants.",
+   "narration": "Riding a bicycle through busy streets means you share the road with giants. Let us look at the rules designed to keep you safe.",
+   "covers": [],
+   "audio": "lessons/l0801/bdea102a19bb.mp3",
+   "duration": 6.07
+  },
+  {
+   "type": "scenario",
+   "preset": "cyclist",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Vulnerable without protection",
+     "tone": "bad"
+    },
+    {
+     "at": 0.7,
+     "text": "Behave judiciously",
+     "tone": "good"
+    }
+   ],
+   "narration": "Picture riding near a busy kombi rank in Harare. The code states that all cyclists are especially vulnerable on the road since they have little protection. Unlike pedestrians, you share the road directly with larger vehicles, so you must behave judiciously to avoid collisions.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0801/413e8df0902c.mp3",
+   "duration": 14.9
+  },
+  {
+   "type": "compare",
+   "heading": "Riding Together",
+   "wrong": {
+    "title": "Two Abreast",
+    "text": "Riding more than two side-by-side"
+   },
+   "right": {
+    "title": "Single File",
+    "text": "Riding one behind the other is much safer"
+   },
+   "narration": "Friends love to chat while riding, but the code strictly warns you to never ride more than two abreast. In fact, riding in single file is much safer for you and passing drivers.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0801/c5b25a151c81.mp3",
+   "duration": 10.51
+  },
+  {
+   "type": "dodont",
+   "heading": "Road Positioning",
+   "do": [
+    "Ride on the left of motor traffic if no lanes exist.",
+    "Keep to the left side of the appropriate marked lane."
+   ],
+   "dont": [
+    "Ride directly in the middle of a motor traffic lane."
+   ],
+   "narration": "Where exactly should you position your bike? If your side of the road is divided into lanes, the code says your correct position is on the left side of the appropriate lane. If no lanes are marked, you should ride on the left side of motor traffic.",
+   "covers": [
+    "r3",
+    "r4"
+   ],
+   "audio": "lessons/l0801/e5563bacadc0.mp3",
+   "duration": 12.17
+  },
+  {
+   "type": "scenario",
+   "preset": "following_distance",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Maintain proper space",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Check traffic behind you",
+     "tone": "info"
+    }
+   ],
+   "narration": "Even when riding a bicycle, maintaining proper space is critical. Keep a safe following distance when riding behind another vehicle. The code also requires you to always be aware of traffic coming up behind you, keeping you safe from faster moving cars.",
+   "covers": [
+    "r20",
+    "r25"
+   ],
+   "audio": "lessons/l0801/a345c7d2c8a8.mp3",
+   "duration": 12.36
+  },
+  {
+   "type": "rule",
+   "quote": "When traffic becomes congested, do not endanger yourself and others by riding down the space between stationary vehicles in order to gain a forward position.",
+   "section": "6.1 Rules for pedal cyclists",
+   "narration": "When city traffic becomes heavily congested, it is tempting to squeeze past cars. However, the code warns you to never ride down the space between stationary vehicles. Keep a regular course and do not weave in and out of traffic.",
+   "covers": [
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0801/0379e5ff18ef.mp3",
+   "duration": 12.31
+  },
+  {
+   "type": "exam",
+   "question_id": "q054",
+   "narration": "Let us look at a real VID exam question without a picture. The test asks how cyclists should ride so they do not interfere with other road users. Because you share the road with large vehicles, the code says riding in single file is much safer.",
+   "covers": [
+    "r7"
+   ],
+   "audio": "lessons/l0801/1ecafd2c7a6e.mp3",
+   "duration": 13.06
+  },
+  {
+   "type": "points",
+   "heading": "Proper Riding Posture",
+   "items": [
+    {
+     "icon": "bike",
+     "text": "Sit only on the saddle of your cycle."
+    },
+    {
+     "icon": "hand",
+     "text": "Keep both hands on the handlebars unless signaling."
+    },
+    {
+     "icon": "check",
+     "text": "Always keep both feet firmly on the pedals."
+    }
+   ],
+   "narration": "For total control of your bicycle, the code requires you to sit only on the saddle. You must keep both feet on the pedals, and keep both hands on the handlebars except when signalling or changing gear.",
+   "covers": [
+    "r11",
+    "r18",
+    "r19"
+   ],
+   "audio": "lessons/l0801/507351a5f275.mp3",
+   "duration": 10.18
+  },
+  {
+   "type": "question",
+   "question": "Is it acceptable to hold onto a moving truck to save energy going up a steep hill?",
+   "options": [
+    "Yes, if the truck is moving slowly",
+    "No, it is strictly prohibited",
+    "Yes, if you have a proper tow rope"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine pedalling up a steep hill outside Mutare. A slow truck passes you. Is it ever acceptable to hold onto it?",
+   "reveal_narration": "The answer is no. The code explicitly states you must not hold on to other cyclists or vehicles. You must also avoid towing or being towed by others at all times.",
+   "covers": [
+    "r9",
+    "r10"
+   ],
+   "audio": "lessons/l0801/988412e84008.mp3",
+   "duration": 7.27,
+   "reveal_audio": "lessons/l0801/c10ad27e5122.mp3",
+   "reveal_duration": 9.82
+  },
+  {
+   "type": "dodont",
+   "heading": "Hazards and Clothing",
+   "do": [
+    "Wheel your bike onto the road before mounting.",
+    "Use cycle-clips for long trousers."
+   ],
+   "dont": [
+    "Ride out of a gate and across a sidewalk.",
+    "Let trousers catch on projecting parts."
+   ],
+   "narration": "Do not risk injuring pedestrians and children by riding your machine out of a gate and across a sidewalk. Wheel it onto the road before you mount. Also, if you wear long trousers, cycle-clips will prevent them from catching on projecting parts of the machine.",
+   "covers": [
+    "r8",
+    "r12"
+   ],
+   "audio": "lessons/l0801/a0760d525a0f.mp3",
+   "duration": 13.13
+  },
+  {
+   "type": "number",
+   "value": "40",
+   "unit": "kilogrammes",
+   "caption": "Maximum allowed load or passenger mass on a cycle.",
+   "narration": "Bicycles are not built like pickup trucks. The code mandates that pedal cyclists must not carry any load or passenger greater than 40 kilogrammes in mass on their cycles.",
+   "covers": [
+    "r22"
+   ],
+   "audio": "lessons/l0801/e1523c2b6e38.mp3",
+   "duration": 10.46
+  },
+  {
+   "type": "points",
+   "heading": "Carrying Loads Safely",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Do not carry items affecting balance or tangling in wheels."
+    },
+    {
+     "icon": "road",
+     "text": "Loads must not project more than 60cm in front or 90cm to the rear of the wheels."
+    },
+    {
+     "icon": "road",
+     "text": "Loads must not project more than 30cm on either side of the wheels."
+    }
+   ],
+   "narration": "When transporting goods, do not carry anything which will affect your balance or may get tangled up with your wheels or chain. The code strictly limits how far items can project: no more than 60 centimetres in front, 90 centimetres to the rear, or 30 centimetres on either side of the wheels of the cycle.",
+   "covers": [
+    "r21",
+    "r24"
+   ],
+   "audio": "lessons/l0801/5d3e13499bc4.mp3",
+   "duration": 16.56
+  },
+  {
+   "type": "exam",
+   "question_id": "q202",
+   "narration": "Here is a common exam question about carrying passengers. The rules are strict for young riders on the road. The highway code states clearly that cyclists under the age of 16 must not carry passengers at all.",
+   "covers": [
+    "r23"
+   ],
+   "audio": "lessons/l0801/0f434f73d6aa.mp3",
+   "duration": 12.89
+  },
+  {
+   "type": "scenario",
+   "preset": "night_driving",
+   "weather": "night",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Lit white front light",
+     "tone": "good"
+    },
+    {
+     "at": 0.6,
+     "text": "Reflective clothing required",
+     "tone": "info"
+    }
+   ],
+   "narration": "Riding at night requires extra visibility. The code mandates that cyclists must wear appropriate reflective clothing and must have a white front light lit. You may also have red lamps fitted to the rear. Additionally, in windy weather, be prepared for sudden gusts that may cause you to swerve.",
+   "covers": [
+    "r13",
+    "r16",
+    "r17"
+   ],
+   "audio": "lessons/l0801/3d7660452353.mp3",
+   "duration": 17.16
+  },
+  {
+   "type": "points",
+   "heading": "Essential Cycle Gear",
+   "items": [
+    {
+     "icon": "first_aid",
+     "text": "Always wear a securely fastened crash helmet."
+    },
+    {
+     "icon": "warning",
+     "text": "Bell must allow braking while sounding simultaneously."
+    },
+    {
+     "icon": "light",
+     "text": "An additional red tail-light is strongly recommended."
+    }
+   ],
+   "narration": "Protect yourself from severe injuries. You must always wear a crash helmet of the correct size that is fastened securely. For warnings, a bell is the only device you are allowed to carry. It must be positioned so you can sound it and brake at the same time.",
+   "covers": [
+    "r15",
+    "r26",
+    "r28"
+   ],
+   "audio": "lessons/l0801/d972ba2c095e.mp3",
+   "duration": 13.13
+  },
+  {
+   "type": "rule",
+   "quote": "You are required to display red reflective material on the rear mudguard as near to the bottom as possible.",
+   "section": "6.1 Rules for pedal cyclists",
+   "narration": "This specific rule is crucial for visibility. The code requires this red reflective material to be displayed as near to the bottom of your rear mudguard as possible. It is dangerous to disobey this rule at night.",
+   "covers": [
+    "r27"
+   ],
+   "audio": "lessons/l0801/2bf1de232ba4.mp3",
+   "duration": 12.36
+  },
+  {
+   "type": "number",
+   "value": "35",
+   "unit": "millimetres",
+   "caption": "Minimum width of rear mudguard reflective material.",
+   "narration": "The code is highly specific about your rear reflector. It must be at least 35 millimetres wide, and it must show a minimum of 4000 square millimetres of uninterrupted reflective surface to ensure drivers see you clearly.",
+   "covers": [
+    "r29"
+   ],
+   "audio": "lessons/l0801/4990f60b99fd.mp3",
+   "duration": 13.75
+  },
+  {
+   "type": "question",
+   "question": "How many brakes must a bicycle with only one rear wheel have?",
+   "options": [
+    "One rear brake",
+    "Two brakes operating on front and rear",
+    "Three brakes for extra safety"
+   ],
+   "answer_index": 1,
+   "narration": "Think about your bicycle's stopping power before you ride down a steep road. If your bicycle has only one rear wheel, what does the code say about brakes?",
+   "reveal_narration": "The correct answer is two. The code demands that pedal cycles having only one rear wheel must be equipped with two brakes which operate on the rear and front wheels.",
+   "covers": [
+    "r30"
+   ],
+   "audio": "lessons/l0801/606deb2404d2.mp3",
+   "duration": 9.0,
+   "reveal_audio": "lessons/l0801/efbfd7435397.mp3",
+   "reveal_duration": 8.86
+  },
+  {
+   "type": "sign_focus",
+   "sign": "r111-pedal-cycles-only-sign",
+   "facts": [
+    "Blue retro-reflective background",
+    "White retro-reflective symbol",
+    "Pedal cycles only",
+    "Forbidden to use the road"
+   ],
+   "narration": "This blue circle with a white bicycle is the Pedal Cycles Only sign. The code states that where a cycle track is provided, you are required to use it, and you are forbidden from using the road.",
+   "covers": [
+    "r14",
+    "r31",
+    "r32"
+   ],
+   "audio": "lessons/l0801/aa0e54b1d870.mp3",
+   "duration": 10.27
+  },
+  {
+   "type": "signs",
+   "heading": "Shared Paths",
+   "signs": [
+    "r112-pedal-cycles-and-pedestrians-only-sign",
+    "r114-pedal-cycles-and-pedestrians-only-sign"
+   ],
+   "narration": "These signs feature both a bicycle and a pedestrian. They also have a white retro-reflective border and symbol on a blue background. They indicate the path is set aside exclusively for pedal cyclists and pedestrians.",
+   "covers": [
+    "r33",
+    "r34"
+   ],
+   "audio": "lessons/l0801/2e18b926180c.mp3",
+   "duration": 12.38
+  },
+  {
+   "type": "exam",
+   "question_id": "q309",
+   "narration": "You might see this exact sign on your VID test. It combines the symbol for a cyclist and a pedestrian. According to the code, it means that this portion of the public road is set aside exclusively for pedestrians and pedal cyclists.",
+   "covers": [
+    "r34"
+   ],
+   "audio": "lessons/l0801/18ab6a7d7724.mp3",
+   "duration": 12.91
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Single file is much safer.",
+    "Maximum load mass is 40 kilogrammes.",
+    "Reflective clothing and lights are mandatory at night.",
+    "Cyclists under 16 must not carry passengers.",
+    "You must use cycle tracks where provided."
+   ],
+   "narration": "Always follow these rules to share the road safely. Stay visible, respect your limits, and ride safely.",
+   "covers": [],
+   "audio": "lessons/l0801/de83fb2f34a2.mp3",
+   "duration": 6.43
+  }
+ ],
+ "checks": [
+  {
+   "question": "Where should you ride if your side of the road is divided into lanes?",
+   "options": [
+    "On the left side of the appropriate lane",
+    "In the center of the left lane",
+    "On the shoulder only"
+   ],
+   "answer_index": 0,
+   "why": "The code says your correct position is on the left side of the appropriate lane.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "question": "How much weight is a pedal cyclist allowed to carry?",
+   "options": [
+    "20 kilogrammes",
+    "40 kilogrammes",
+    "60 kilogrammes"
+   ],
+   "answer_index": 1,
+   "why": "Pedal cyclists must not carry any load or passenger greater than 40 kilogrammes in mass.",
+   "section": "6.1 Rules for pedal cyclists"
+  },
+  {
+   "question": "What must a cyclist do when a cycle track is provided alongside the road?",
+   "options": [
+    "Use it only during peak traffic hours",
+    "They are required to use it and forbidden to use the road",
+    "They can choose between the road and the track"
+   ],
+   "answer_index": 1,
+   "why": "The code strictly states that where a cycle track is provided you are required to use it and forbidden to use the road.",
+   "section": "6.1 Rules for pedal cyclists"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Who is vulnerable because they lack protection and share the road with larger vehicles?",
+   "back": "Pedal cyclists."
+  },
+  {
+   "front": "What is the maximum load weight allowed on a pedal cycle?",
+   "back": "40 kilogrammes."
+  },
+  {
+   "front": "Cyclists under what age must not carry passengers?",
+   "back": "Under 16 years of age."
+  },
+  {
+   "front": "What is the only warning device a cyclist is allowed to carry?",
+   "back": "A bell in good working order."
+  },
+  {
+   "front": "What does the R111 sign with a blue background and a white bicycle mean?",
+   "back": "Pedal cycles only (you must use the track).",
+   "sign": "r111-pedal-cycles-only-sign"
+  },
+  {
+   "front": "How wide must the rear reflective material on a bicycle mudguard be?",
+   "back": "At least 35 millimetres wide."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

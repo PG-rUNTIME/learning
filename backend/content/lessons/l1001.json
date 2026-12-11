@@ -1,0 +1,384 @@
+{
+ "id": "l1001",
+ "module_id": "m10",
+ "title": "Parking",
+ "summary": "You will know exactly where you can and cannot park, how to safely secure your vehicle, and the correct way to exit.",
+ "sections": [
+  "13. Parking",
+  "13.1 Parallel parking"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Do not stop your vehicle suddenly unless there is an emergency.",
+   "anchor": "Do not stop suddenly, except in an emergency.",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r2",
+   "rule": "Always ensure you give a stop signal well in advance before stopping.",
+   "anchor": "Always give the stop signal in good time.",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r3",
+   "rule": "Do not stop or park opposite or alongside a traffic refuge, road-works, stationary vehicles, or other obstacles.",
+   "anchor": "opposite or along a traffic refuge, road-works, stationary vehicles",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r4",
+   "rule": "Do not stop or park on or near intersections, corners, bridges, subways, blind rises, or rural road carriageways.",
+   "anchor": "on or near an intersection, corner, bridge, subway, blind rise",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r5",
+   "rule": "Do not stop or park at or near a pedestrian crossing or a bus stop.",
+   "anchor": "at or near a pedestrian crossing or bus stop;",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r6",
+   "rule": "Do not stop or park where it obstructs traffic flow or hides traffic signs.",
+   "anchor": "where it will obstruct traffic or obscure traffic signs;",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r7",
+   "rule": "Do not stop or park in any area where stopping or parking is explicitly prohibited.",
+   "anchor": "where stopping or parking is prohibited.",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r8",
+   "rule": "You must never leave a parked vehicle unattended while the engine is running.",
+   "anchor": "MUST NOT leave a parked vehicle unattended with the engine running",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r9",
+   "rule": "Do not leave the engine running unnecessarily when your vehicle is stationary on a public road.",
+   "anchor": "leave a vehicle engine running unnecessarily while that vehicle is stationary",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r10",
+   "rule": "When parking, always apply the handbrake and take other necessary precautions to stop the vehicle from moving.",
+   "anchor": "When parking, use your handbrake and take precautions to prevent",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r11",
+   "rule": "Never open a vehicle door or exit until it is completely stationary and safe to do so based on traffic.",
+   "anchor": "Never get out or even open the door of a vehicle until it is stationary",
+   "section": "13. Parking (page 20)"
+  },
+  {
+   "id": "r12",
+   "rule": "The correct and safe way to exit a vehicle is through the nearside doors.",
+   "anchor": "Your proper exit is via the nearside doors.",
+   "section": "13. Parking (page 20)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Safe Parking Rules",
+   "subheading": "Slamming your brakes for a quick drop-off causes crashes.",
+   "narration": "Stopping your car seems simple, but getting it wrong causes chaos. The Highway Code says you must not stop suddenly unless it is a true emergency.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l1001/37d1179bef84.mp3",
+   "duration": 8.54
+  },
+  {
+   "type": "scenario",
+   "preset": "parallel_parking",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Signal your intentions early",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Apply the handbrake",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you find a parking spot in Bulawayo, always give your stop signal in good time. Once you are parked, the code says you must use your handbrake to prevent the vehicle from moving.",
+   "covers": [
+    "r2",
+    "r10"
+   ],
+   "audio": "lessons/l1001/0e3c92661a04.mp3",
+   "duration": 10.08
+  },
+  {
+   "type": "rule",
+   "quote": "You MUST NOT leave a parked vehicle unattended with the engine running, or leave a vehicle engine running unnecessarily while that vehicle is stationary on a public road.",
+   "section": "13. Parking",
+   "narration": "Are you waiting for someone outside a shop? Turn your car off. The code strictly prohibits leaving your engine running unnecessarily when parked on a public road.",
+   "covers": [
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l1001/dec9b8948ffc.mp3",
+   "duration": 8.76
+  },
+  {
+   "type": "exam",
+   "question_id": "q267",
+   "narration": "Let us look at this VID test question about securing your car. The Highway Code explicitly states that when parking, you use your handbrake to prevent moving. Therefore, the correct answer is to keep the vehicle stationary.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l1001/58bda47410e8.mp3",
+   "duration": 11.9
+  },
+  {
+   "type": "dodont",
+   "heading": "Illegal Stopping Spots",
+   "do": [
+    "Park in authorised parking places",
+    "Keep traffic flowing freely"
+   ],
+   "dont": [
+    "Stop opposite road-works",
+    "Obscure traffic signs",
+    "Block a traffic refuge"
+   ],
+   "narration": "Never park where you create a bottleneck. The code says do not stop opposite a traffic refuge, road-works, stationary vehicles, or anywhere that obstructs traffic flow or hides signs.",
+   "covers": [
+    "r3",
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l1001/c588c19b4501.mp3",
+   "duration": 11.26
+  },
+  {
+   "type": "question",
+   "question": "You spot a vendor selling airtime right next to a busy ZUPCO bus stop. You only need two minutes. Should you pull over?",
+   "options": [
+    "Yes, as long as the hazard lights are on.",
+    "Yes, if the bus has already left.",
+    "No, you must never park near a bus stop."
+   ],
+   "answer_index": 2,
+   "narration": "Imagine you see an airtime vendor near a bus stop and want to buy quickly. Think about whether pulling over here is allowed.",
+   "reveal_narration": "The answer is no. The Highway Code states you must not stop or park at or near a bus stop, or near a pedestrian crossing.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1001/0993e9527617.mp3",
+   "duration": 6.98,
+   "reveal_audio": "lessons/l1001/ddbf858a6f28.mp3",
+   "reveal_duration": 7.54
+  },
+  {
+   "type": "scenario",
+   "preset": "bus_stop",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Bus drops off passengers",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Do not park here",
+     "tone": "bad"
+    }
+   ],
+   "narration": "Look at this bus letting passengers off. The Highway Code prohibits stopping or parking at or near a bus stop. You also cannot stop anywhere that stopping is explicitly prohibited.",
+   "covers": [
+    "r5",
+    "r7"
+   ],
+   "audio": "lessons/l1001/88f53672b21b.mp3",
+   "duration": 10.97
+  },
+  {
+   "type": "points",
+   "heading": "More Dangerous Places to Stop",
+   "items": [
+    {
+     "icon": "road",
+     "text": "On or near an intersection or corner"
+    },
+    {
+     "icon": "warning",
+     "text": "On a bridge or subway"
+    },
+    {
+     "icon": "eye",
+     "text": "Near a blind rise"
+    },
+    {
+     "icon": "car",
+     "text": "Carriageways outside urban areas"
+    }
+   ],
+   "narration": "Some areas are far too dangerous for stationary vehicles. You must never stop on or near intersections, corners, bridges, or subways. Outside an urban area, keep entirely off the carriageway.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1001/ddc8d44168a3.mp3",
+   "duration": 12.07
+  },
+  {
+   "type": "exam",
+   "question_id": "q369",
+   "narration": "Here is another common exam question about rural roads. Because the code forbids stopping on the carriageway outside an urban area, you must pull entirely off. The correct answer is that you must keep off the carriageway.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1001/7ecb97502f9c.mp3",
+   "duration": 12.1
+  },
+  {
+   "type": "question",
+   "question": "Your friend slows down in Harare traffic to drop you off. Can you open the door to jump out before they fully stop?",
+   "options": [
+    "Yes, if they are moving slowly.",
+    "No, wait until it is stationary.",
+    "Yes, but only on the nearside."
+   ],
+   "answer_index": 1,
+   "narration": "Imagine you are running late and want to jump out while the kombi or car is still rolling. Is this allowed? Let us see.",
+   "reveal_narration": "The answer is no. The Highway Code says you must never get out or even open the door until the vehicle is completely stationary. You must also check traffic conditions to ensure it is safe.",
+   "covers": [
+    "r11"
+   ],
+   "audio": "lessons/l1001/341858500269.mp3",
+   "duration": 7.39,
+   "reveal_audio": "lessons/l1001/84d5f59dac60.mp3",
+   "reveal_duration": 10.49
+  },
+  {
+   "type": "compare",
+   "heading": "Exiting Your Vehicle",
+   "wrong": {
+    "title": "Traffic Side Exit",
+    "text": "Opening the door into traffic before the car stops."
+   },
+   "right": {
+    "title": "Nearside Exit",
+    "text": "Waiting until completely stationary and using nearside doors."
+   },
+   "narration": "When getting out, never open your door until the vehicle is stationary. Check traffic conditions to ensure it is safe. The code says your proper exit is always via the nearside doors.",
+   "covers": [
+    "r11",
+    "r12"
+   ],
+   "audio": "lessons/l1001/d4637cc128ca.mp3",
+   "duration": 10.97
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Give your stop signal early.",
+    "Do not park near intersections or bus stops.",
+    "Turn off your engine when parked.",
+    "Apply your handbrake to secure the vehicle.",
+    "Always exit through the nearside doors."
+   ],
+   "narration": "Always signal before stopping, and avoid parking where you block traffic, like intersections or bus stops. Secure your car with the handbrake, turn the engine off, and exit safely on the nearside.",
+   "covers": [
+    "r1",
+    "r2",
+    "r5",
+    "r8",
+    "r10",
+    "r12"
+   ],
+   "audio": "lessons/l1001/5d4c7e1e2565.mp3",
+   "duration": 10.78
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must you do with your vehicle's engine when parked unattended?",
+   "options": [
+    "Leave it running to keep the battery charged.",
+    "Turn it off.",
+    "Rev it occasionally."
+   ],
+   "answer_index": 1,
+   "why": "The Highway Code states you MUST NOT leave a parked vehicle unattended with the engine running.",
+   "section": "13. Parking"
+  },
+  {
+   "question": "Which doors are the proper exit from a parked vehicle?",
+   "options": [
+    "The driver's side doors.",
+    "The nearside doors.",
+    "Any door that opens easily."
+   ],
+   "answer_index": 1,
+   "why": "The Highway Code specifies that your proper exit is via the nearside doors.",
+   "section": "13. Parking"
+  },
+  {
+   "question": "Is it legal to park your vehicle opposite road-works?",
+   "options": [
+    "Yes, if the workers wave you through.",
+    "Yes, if you leave your hazard lights on.",
+    "No, it is strictly prohibited."
+   ],
+   "answer_index": 2,
+   "why": "The code states you must not stop or park opposite or along road-works.",
+   "section": "13. Parking"
+  },
+  {
+   "question": "When can you stop suddenly on a road?",
+   "options": [
+    "To pick up a friend waiting at a corner.",
+    "Only in an emergency.",
+    "When a kombi stops in front of you."
+   ],
+   "answer_index": 1,
+   "why": "The rule is clear: Do not stop suddenly, except in an emergency.",
+   "section": "13. Parking"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "Can you stop suddenly to pick up a passenger?",
+   "back": "No, do not stop suddenly except in an emergency."
+  },
+  {
+   "front": "When you park, what must you use to prevent the vehicle moving?",
+   "back": "The handbrake and other necessary precautions."
+  },
+  {
+   "front": "What is the proper exit door for a parked vehicle?",
+   "back": "The nearside doors."
+  },
+  {
+   "front": "Can you park on the carriageway of a rural road?",
+   "back": "No, stopping or parking there is prohibited."
+  },
+  {
+   "front": "Is it legal to leave your parked car unattended with the engine running?",
+   "back": "No, you must not leave the engine running."
+  },
+  {
+   "front": "Can you park next to a pedestrian crossing?",
+   "back": "No, you must not stop or park at or near a pedestrian crossing."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

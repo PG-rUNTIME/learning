@@ -1,0 +1,380 @@
+{
+ "id": "l0902",
+ "module_id": "m09",
+ "title": "Motorcades and emergency vehicles",
+ "summary": "You will know exactly how to safely yield to emergency vehicles, position your car for the State Motorcade on any road, and handle racing vehicles.",
+ "sections": [
+  "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching",
+  "11.2 Do not",
+  "12. Other purpose and emergency vehicles"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "On roads with one lane or no demarcations, stop your vehicle at the extreme left for an approaching State Motorcade.",
+   "anchor": "draw your vehicle to a halt at the extreme left",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "id": "r2",
+   "rule": "On a two-lane road, if you are in the left lane, stop safely at the extreme left of the road.",
+   "anchor": "draw your vehicle to a halt in a safe position at the extreme left",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "id": "r3",
+   "rule": "On a two-lane road, if you are in the right lane, stop adjacent to any vehicle that may be to your left.",
+   "anchor": "adjacent to any vehicle which may be to your left",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "id": "r4",
+   "rule": "On roads with more than two lanes, stop safely. This safe position may include a lane reserved for right-turning traffic.",
+   "anchor": "draw your vehicle to a halt in a safe position, which may include",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "id": "r5",
+   "rule": "If stopped at a controlled intersection, remain stationary until directed by a police officer's hand signals or until the motorcade passes.",
+   "anchor": "remain stationary and only proceed when instructed to do so",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "id": "r6",
+   "rule": "Do not stop for a State Motorcade in a dangerous position, such as on a bridge.",
+   "anchor": "stop in a dangerous position such as a bridge",
+   "section": "11.2 Do not"
+  },
+  {
+   "id": "r7",
+   "rule": "Do not attempt to overtake or join a State Motorcade.",
+   "anchor": "try to overtake or join in the State Motorcade",
+   "section": "11.2 Do not"
+  },
+  {
+   "id": "r8",
+   "rule": "Always indicate your intentions to other road users when slowing down to stop for the State Motorcade.",
+   "anchor": "indicate your intentions to other road-users both when you slow down",
+   "section": "11.2 Do not"
+  },
+  {
+   "id": "r9",
+   "rule": "Always indicate your intentions to other road users when resuming your journey after the State Motorcade.",
+   "anchor": "and when you resume your journey",
+   "section": "11.2 Do not"
+  },
+  {
+   "id": "r10",
+   "rule": "Give precedence to fire engines, ambulances, or police vehicles using their special warning devices or flashing beacons.",
+   "anchor": "Give precedence to a fire engine, ambulance or police vehicle",
+   "section": "12. Other purpose and emergency vehicles"
+  },
+  {
+   "id": "r11",
+   "rule": "Move out of the path of an emergency vehicle and stay stationary until it has passed.",
+   "anchor": "Move out of its course and remain stationary until it has passed",
+   "section": "12. Other purpose and emergency vehicles"
+  },
+  {
+   "id": "r12",
+   "rule": "When racing, vehicles must be confined strictly to a designated racing circuit.",
+   "anchor": "racing vehicles should be confined to a racing circuit",
+   "section": "12. Other purpose and emergency vehicles"
+  },
+  {
+   "id": "r13",
+   "rule": "On public roads, racing vehicles must obey the same traffic rules as all other vehicles.",
+   "anchor": "racing vehicles MUST obey the same traffic rules as other vehicles",
+   "section": "12. Other purpose and emergency vehicles"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Motorcades & Emergencies",
+   "subheading": "Sirens in your rearview mirror demand immediate action.",
+   "narration": "A flashing blue light or blaring siren cuts through traffic noise. Knowing exactly how to yield to state motorcades and emergency vehicles prevents major collisions.",
+   "covers": [],
+   "audio": "lessons/l0902/8d3c51962817.mp3",
+   "duration": 9.36
+  },
+  {
+   "type": "scenario",
+   "preset": "emergency_vehicle",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Siren sounding behind",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Move left and stop",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Remain stationary",
+     "tone": "good"
+    }
+   ],
+   "narration": "You are driving down a busy avenue in Bulawayo when an ambulance approaches with flashing lights. The code says you must give precedence to fire engines, ambulances, or police vehicles using special warning devices. Move completely out of their course and stay stationary.",
+   "covers": [
+    "r10",
+    "r11"
+   ],
+   "audio": "lessons/l0902/ea9f3429acfe.mp3",
+   "duration": 14.66
+  },
+  {
+   "type": "exam",
+   "question_id": "q177",
+   "narration": "The VID test checks your reaction to this exact situation. When you hear an ambulance sounding its special warning device, you must move out of its course and stop. Never just slow down or keep driving; you must remain stationary until it has passed completely.",
+   "covers": [
+    "r11"
+   ],
+   "audio": "lessons/l0902/646b86476f2e.mp3",
+   "duration": 13.8
+  },
+  {
+   "type": "question",
+   "question": "What must you do to communicate with others when stopping for the State Motorcade?",
+   "options": [
+    "Brake suddenly without warning",
+    "Turn on hazard lights and speed up",
+    "Indicate your intentions to other road-users"
+   ],
+   "answer_index": 2,
+   "narration": "When pulling over for a State Motorcade, you cannot just slam on your brakes in front of a trailing ZUPCO bus. How should you safely let trailing traffic know what you are doing?",
+   "reveal_narration": "The highway code strictly requires you to indicate your intentions to other road-users. You must use your indicators both when you slow down to stop, and later when you resume your journey.",
+   "covers": [
+    "r8",
+    "r9"
+   ],
+   "audio": "lessons/l0902/4056c7e28011.mp3",
+   "duration": 9.6,
+   "reveal_audio": "lessons/l0902/deab08ea1014.mp3",
+   "reveal_duration": 9.26
+  },
+  {
+   "type": "scenario",
+   "preset": "motorcade",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Blue flashing lights approach",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Halt at extreme left",
+     "tone": "good"
+    },
+    {
+     "at": 0.9,
+     "text": "Wait for entire convoy",
+     "tone": "good"
+    }
+   ],
+   "narration": "A State Motorcade approaches on a rural road with no demarcations, or just one lane for your direction. You must draw your vehicle to a halt at the extreme left of the road. Stay put until the convoy passes.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0902/f1d6eb60c8ca.mp3",
+   "duration": 11.74
+  },
+  {
+   "type": "points",
+   "heading": "Stopping on Two-Lane Roads",
+   "items": [
+    {
+     "icon": "car",
+     "text": "In left lane: Halt safely at extreme left"
+    },
+    {
+     "icon": "car",
+     "text": "In right lane: Stop adjacent to left vehicle"
+    }
+   ],
+   "narration": "On a road demarcated into two lanes for your direction, your stopping position depends on your lane. In the left lane, stop safely at the extreme left. If you are in the right lane, stop right next to any vehicle that might be on your left.",
+   "covers": [
+    "r2",
+    "r3"
+   ],
+   "audio": "lessons/l0902/68387fa660c5.mp3",
+   "duration": 12.7
+  },
+  {
+   "type": "question",
+   "question": "Where should you stop for a motorcade on a road with more than two lanes in your direction?",
+   "options": [
+    "Pull to the far left lane only",
+    "Stop in a safe position, including a right-turning lane",
+    "Keep driving slowly in the right lane"
+   ],
+   "answer_index": 1,
+   "narration": "Wide avenues in Harare often have three or four lanes. When the motorcade approaches, what is your safest move? Think about where you can stop without blocking the convoy.",
+   "reveal_narration": "The code dictates you must draw your vehicle to a halt in a safe position. On roads with more than two lanes, this safe position may even include a lane reserved for right-turning traffic.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0902/39cb13b3f4b3.mp3",
+   "duration": 8.52,
+   "reveal_audio": "lessons/l0902/eee0e0e6cfff.mp3",
+   "reveal_duration": 10.2
+  },
+  {
+   "type": "rule",
+   "quote": "...remain stationary and only proceed when instructed to do so by means of the hand signals of the police officer, or when the State Motorcade has passed.",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching",
+   "narration": "If you are already stopped at a red traffic light or a controlled intersection, do not move. Wait for a police officer's hand signals, or stay completely stationary until the entire State Motorcade clears the area.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l0902/10d5b89fa917.mp3",
+   "duration": 11.5
+  },
+  {
+   "type": "dodont",
+   "heading": "Motorcade Hazards",
+   "do": [
+    "Stop in a safe position",
+    "Wait until passed completely"
+   ],
+   "dont": [
+    "Stop in a dangerous position like a bridge",
+    "Try to overtake the motorcade",
+    "Join in the State Motorcade"
+   ],
+   "narration": "Never stop in a dangerous position, such as right in the middle of a bridge, when the motorcade approaches. Furthermore, under no circumstances should you ever try to overtake or join in the State Motorcade yourself.",
+   "covers": [
+    "r6",
+    "r7"
+   ],
+   "audio": "lessons/l0902/dbeb16db9dd8.mp3",
+   "duration": 11.02
+  },
+  {
+   "type": "compare",
+   "heading": "Racing Vehicles",
+   "wrong": {
+    "title": "Public Road Racing",
+    "text": "Driving fast and ignoring normal traffic rules on highways."
+   },
+   "right": {
+    "title": "Strict Confinement",
+    "text": "Confined to a racing circuit or obeying normal rules on public roads."
+   },
+   "narration": "High-speed racing belongs strictly on a designated racing circuit, never on public streets. If a racing car is driven on a public road, the rules mandate it must obey the exact same traffic rules as standard kombis or private cars.",
+   "covers": [
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l0902/560f39986eb3.mp3",
+   "duration": 12.74
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Give way and stop for emergency vehicles",
+    "Pull to the extreme left for motorcades",
+    "Indicate when slowing down and resuming",
+    "Do not stop on bridges for motorcades",
+    "Never overtake or join the convoy",
+    "Racing cars obey standard road rules"
+   ],
+   "narration": "Let emergency vehicles clear the way and respect the State Motorcade. Stop safely, communicate your intentions with your indicators, never join convoys, and keep racing off the public streets.",
+   "covers": [
+    "r1",
+    "r6",
+    "r8",
+    "r10",
+    "r12"
+   ],
+   "audio": "lessons/l0902/1db436d0b5d5.mp3",
+   "duration": 11.06
+  }
+ ],
+ "checks": [
+  {
+   "question": "What must you do if a police vehicle approaches sounding its special warning device?",
+   "options": [
+    "Speed up to clear the road ahead",
+    "Move out of its course and remain stationary",
+    "Switch on your hazard lights and continue driving"
+   ],
+   "answer_index": 1,
+   "why": "The code requires you to give precedence by moving out of its course and remaining stationary until the emergency vehicle has passed.",
+   "section": "12. Other purpose and emergency vehicles"
+  },
+  {
+   "question": "You are driving in the right lane of a two-lane road. The State Motorcade approaches. What should you do?",
+   "options": [
+    "Draw to a halt adjacent to any vehicle which may be to your left",
+    "Cross over into the left lane immediately",
+    "Stop in the middle of both lanes"
+   ],
+   "answer_index": 0,
+   "why": "If you are in the right lane of a two-lane road, draw your vehicle to a halt adjacent to any vehicle which may be to your left.",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "question": "While stopped in a lane at a controlled intersection, a State Motorcade approaches. How long do you remain stationary?",
+   "options": [
+    "Until the traffic light turns green",
+    "Until the first police car passes",
+    "Until instructed by a police officer's hand signals or the motorcade has passed"
+   ],
+   "answer_index": 2,
+   "why": "Remain stationary and only proceed when instructed to do so by a police officer's hand signals or when the State Motorcade has completely passed.",
+   "section": "11.1 If you hear the siren or see the blue flashing lights of the state motorcade approaching"
+  },
+  {
+   "question": "Are racing vehicles allowed to speed on public roads in Zimbabwe?",
+   "options": [
+    "Yes, if they use hazard lights",
+    "No, they MUST obey the same traffic rules as other vehicles",
+    "Yes, but only during daylight hours"
+   ],
+   "answer_index": 1,
+   "why": "On public roads, racing vehicles MUST obey the same traffic rules as other vehicles. Racing is confined to racing circuits.",
+   "section": "12. Other purpose and emergency vehicles"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What must you do on a single-lane road when the State Motorcade approaches?",
+   "back": "Draw your vehicle to a halt at the extreme left of the road."
+  },
+  {
+   "front": "Where should you stop for a motorcade on a road with more than two lanes?",
+   "back": "Halt in a safe position, which may include a lane reserved for right-turning traffic."
+  },
+  {
+   "front": "When slowing down to stop for the State Motorcade, what must you do first?",
+   "back": "Indicate your intentions to other road-users."
+  },
+  {
+   "front": "Give one example of a dangerous position where you should NOT stop for a motorcade.",
+   "back": "On a bridge."
+  },
+  {
+   "front": "What action is strictly prohibited when you encounter the State Motorcade?",
+   "back": "Trying to overtake or join in the State Motorcade."
+  },
+  {
+   "front": "What must you do when a fire engine approaches with flashing beacons?",
+   "back": "Move out of its course and remain stationary until it has passed."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

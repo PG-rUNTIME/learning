@@ -1,0 +1,344 @@
+{
+ "id": "l1003",
+ "module_id": "m10",
+ "title": "First aid on the road",
+ "summary": "You will know exactly how to handle casualties at an accident scene and provide emergency care using the DRABC method.",
+ "sections": [
+  "15.1 First aid on the road",
+  "15.2 Provide emergency care (DRABC)- if trained in first aid"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "You should warm and comfort the casualty or casualties at the scene of an accident.",
+   "anchor": "warm and comfort the casualty or casualties;",
+   "section": "15.1 First aid on the road (page 21)"
+  },
+  {
+   "id": "r2",
+   "rule": "You should give reassurance to the casualties to help keep them calm.",
+   "anchor": "the casualty or casualties; give reassurance.",
+   "section": "15.1 First aid on the road (page 21)"
+  },
+  {
+   "id": "r3",
+   "rule": "You must not move the casualty or casualties.",
+   "anchor": "DO NOT: move the casualty or casualties;",
+   "section": "15.1 First aid on the road (page 21)"
+  },
+  {
+   "id": "r4",
+   "rule": "You must not remove the helmets of any motorcyclists involved in the accident.",
+   "anchor": "move the casualty or casualties; remove motor cyclist/s' helmet/s;",
+   "section": "15.1 First aid on the road (page 21)"
+  },
+  {
+   "id": "r5",
+   "rule": "Do not give the casualty or casualties anything to drink or eat.",
+   "anchor": "give them anything to drink or eat.",
+   "section": "15.1 First aid on the road (page 21)"
+  },
+  {
+   "id": "r6",
+   "rule": "Before providing emergency care, check that you are not in danger.",
+   "anchor": "Danger - Check that you are not in danger.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid (page 21)"
+  },
+  {
+   "id": "r7",
+   "rule": "Check the casualty for a response or any movements.",
+   "anchor": "Response - Check for movements.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid (page 21)"
+  },
+  {
+   "id": "r8",
+   "rule": "Check the casualty's airway and remove any obstructions to their breathing.",
+   "anchor": "Airway - Check for and remove any obstruction to breathing.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid (page 21)"
+  },
+  {
+   "id": "r9",
+   "rule": "Check the casualty's breathing for up to 10 seconds.",
+   "anchor": "Breathing - Check breathing for up to 10 seconds.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid (page 21)"
+  },
+  {
+   "id": "r10",
+   "rule": "If the casualty has no pulse, administer chest compressions.",
+   "anchor": "Compressions - If there is no pulse, administer chest compressions.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid (page 21)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "First Aid on the Road",
+   "subheading": "You find a crash on the highway. What happens next?",
+   "narration": "A kombi has overturned on the Bulawayo road. People are hurt. Knowing exactly what to do in the first few minutes can save a life.",
+   "covers": [],
+   "audio": "lessons/l1003/91eb6279292f.mp3",
+   "duration": 8.02
+  },
+  {
+   "type": "scenario",
+   "preset": "breakdown",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Protect the scene",
+     "tone": "info"
+    },
+    {
+     "at": 0.6,
+     "text": "Check on casualties",
+     "tone": "info"
+    }
+   ],
+   "narration": "You pull safely off the road and approach the scene. The code says your first job is to warm and comfort the casualties. Give them reassurance to help keep them calm while waiting for help.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l1003/6f1cdbd0e149.mp3",
+   "duration": 9.67
+  },
+  {
+   "type": "dodont",
+   "heading": "At the Accident Scene",
+   "do": [
+    "Warm and comfort them",
+    "Give reassurance"
+   ],
+   "dont": [
+    "Move the casualty",
+    "Remove motorcyclist helmets",
+    "Give food or drink"
+   ],
+   "narration": "It is natural to want to help, but mistakes cause harm. The code says you must not move the casualty. Never remove a motorcyclist's helmet, and do not give them anything to eat or drink.",
+   "covers": [
+    "r3",
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l1003/ddfe14f9fef0.mp3",
+   "duration": 10.68
+  },
+  {
+   "type": "question",
+   "question": "A passenger is injured in a crash and complains of severe thirst. What should you do?",
+   "options": [
+    "Offer them some water",
+    "Give them a sweet",
+    "Do not give them anything"
+   ],
+   "answer_index": 2,
+   "narration": "Imagine it is a hot day and a crash victim asks for water. Should you give it to them to help them feel better?",
+   "reveal_narration": "The correct answer is to give them nothing. The code says you must not give a casualty anything to drink or eat. You must always follow this strict rule.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l1003/7ec3f2e7488d.mp3",
+   "duration": 5.95,
+   "reveal_audio": "lessons/l1003/43c2e41f9d1a.mp3",
+   "reveal_duration": 9.22
+  },
+  {
+   "type": "rule",
+   "quote": "Danger - Check that you are not in danger.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid",
+   "narration": "If you are trained in first aid, the code says you can provide emergency care using DRABC. But before you start, check that you are not in danger.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l1003/0a9c342f1cfa.mp3",
+   "duration": 8.83
+  },
+  {
+   "type": "steps",
+   "heading": "Emergency Care (DRABC)",
+   "steps": [
+    "Danger - Check you are safe",
+    "Response - Check for movements",
+    "Airway - Remove breathing obstructions",
+    "Breathing - Check for 10 seconds",
+    "Compressions - Administer if no pulse"
+   ],
+   "narration": "After checking for danger, look for a response or any movements from the victim. Next, check their airway and carefully remove any obstruction to their breathing.",
+   "covers": [
+    "r7",
+    "r8"
+   ],
+   "audio": "lessons/l1003/d192169029c5.mp3",
+   "duration": 9.46
+  },
+  {
+   "type": "number",
+   "value": "10",
+   "unit": "seconds",
+   "caption": "Check breathing for up to 10 seconds.",
+   "narration": "How long do you check if they are breathing? The code says to check breathing for up to ten seconds. Watch their chest closely during this time.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l1003/002391cbffd9.mp3",
+   "duration": 6.77
+  },
+  {
+   "type": "scenario",
+   "preset": "emergency_vehicle",
+   "weather": "dusk",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.3,
+     "text": "Ambulance arrives safely",
+     "tone": "good"
+    },
+    {
+     "at": 0.7,
+     "text": "Let professionals take over",
+     "tone": "info"
+    }
+   ],
+   "narration": "If the casualty has no pulse, the code says you should administer chest compressions if trained. Keep doing this until emergency vehicles arrive and paramedics take over.",
+   "covers": [
+    "r10"
+   ],
+   "audio": "lessons/l1003/e8ba4f277d3d.mp3",
+   "duration": 9.29
+  },
+  {
+   "type": "exam",
+   "question_id": "q125",
+   "narration": "Let us look at a real VID test question. If a person is knocked unconscious in a road accident, what is your action? The code says you check the airway and remove any obstructions, making checking for clear breathing the correct answer.",
+   "covers": [
+    "r8"
+   ],
+   "audio": "lessons/l1003/5028581377d7.mp3",
+   "duration": 12.46
+  },
+  {
+   "type": "question",
+   "question": "If a motorcyclist is injured and lying on the road, should you remove their helmet?",
+   "options": [
+    "Yes, to check their breathing",
+    "Never remove the helmet",
+    "Only unstrap it"
+   ],
+   "answer_index": 1,
+   "narration": "Look at a situation involving a motorbike rider who has crashed. They are lying flat on the tarmac. What should you do with their crash helmet?",
+   "reveal_narration": "The correct answer is to never remove the helmet. The code says you must not remove a motorcyclist's helmet. Leave it exactly as you found it.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l1003/830f74404e91.mp3",
+   "duration": 8.23,
+   "reveal_audio": "lessons/l1003/c55a090d49c4.mp3",
+   "reveal_duration": 8.54
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Warm and comfort casualties",
+    "Never move the injured",
+    "Do not give food or drink",
+    "Use DRABC if trained",
+    "Check breathing for 10 seconds"
+   ],
+   "narration": "First aid on the road is about protecting life. Keep casualties warm, do not move them, give no food or drink, and use the DRABC method to check their airway and breathing.",
+   "covers": [
+    "r1",
+    "r3",
+    "r5",
+    "r6",
+    "r9"
+   ],
+   "audio": "lessons/l1003/429077c22c2d.mp3",
+   "duration": 9.7
+  }
+ ],
+ "checks": [
+  {
+   "question": "Which is the first step in the DRABC method?",
+   "options": [
+    "Check that you are not in danger",
+    "Remove breathing obstructions",
+    "Check for movements"
+   ],
+   "answer_index": 0,
+   "why": "The code says the first step is Danger: Check that you are not in danger.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid"
+  },
+  {
+   "question": "What must you do for casualties at an accident scene?",
+   "options": [
+    "Give them a cold drink",
+    "Move them to the grass",
+    "Warm and comfort them"
+   ],
+   "answer_index": 2,
+   "why": "The code says you DO warm and comfort the casualty or casualties.",
+   "section": "15.1 First aid on the road"
+  },
+  {
+   "question": "Under what condition should you administer chest compressions?",
+   "options": [
+    "If there is no pulse",
+    "If they are crying",
+    "If they are complaining of pain"
+   ],
+   "answer_index": 0,
+   "why": "The code says if there is no pulse, administer chest compressions.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid"
+  },
+  {
+   "question": "How long should you check a casualty's breathing?",
+   "options": [
+    "Up to 5 seconds",
+    "Up to 10 seconds",
+    "Up to 15 seconds"
+   ],
+   "answer_index": 1,
+   "why": "The code says to check breathing for up to 10 seconds.",
+   "section": "15.2 Provide emergency care (DRABC)- if trained in first aid"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What does the D in DRABC stand for?",
+   "back": "Danger - Check that you are not in danger."
+  },
+  {
+   "front": "How should you treat casualties emotionally at a crash site?",
+   "back": "Warm and comfort them, and give reassurance."
+  },
+  {
+   "front": "Is it acceptable to move a casualty off the road?",
+   "back": "No, the code says DO NOT move the casualty."
+  },
+  {
+   "front": "Should you remove a crashed motorcyclist's helmet?",
+   "back": "No, DO NOT remove motorcyclists' helmets."
+  },
+  {
+   "front": "What must you do if there is an airway obstruction?",
+   "back": "Check for and remove any obstruction to breathing."
+  },
+  {
+   "front": "How long do you check a casualty's breathing?",
+   "back": "Check breathing for up to 10 seconds."
+  },
+  {
+   "front": "When do you administer chest compressions?",
+   "back": "If there is no pulse."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

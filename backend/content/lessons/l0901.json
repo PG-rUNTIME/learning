@@ -1,0 +1,772 @@
+{
+ "id": "l0901",
+ "module_id": "m09",
+ "title": "Heavy vehicles and abnormal loads",
+ "summary": "You will know the specific rules, restrictions, and safety procedures for driving heavy vehicles, towing trailers, and interacting with abnormal load vehicles on Zimbabwe's roads.",
+ "sections": [
+  "9. Rules for drivers of heavy vehicles",
+  "10. Abnormal load vehicle (ALV) and its escort",
+  "10.1 Abnormal load vehicles",
+  "10.2 Escort vehicles"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "Because heavy vehicles are harder to handle due to their mass and length, you must leave more space to pull up.",
+   "anchor": "you must leave more space in which to pull up.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r2",
+   "rule": "The speed of heavy vehicles is limited by law and safety considerations.",
+   "anchor": "Safety considerations and the law limit your speed.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r3",
+   "rule": "Keep control and exercise caution when passing or overtaking, because trailers and caravans tend to sway.",
+   "anchor": "Trailers and caravans have a tendency to sway, so keep control",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r4",
+   "rule": "You are not allowed to tow more than three trailers.",
+   "anchor": "You MUST NOT tow more than three trailers.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r5",
+   "rule": "Vehicle loads must be securely tied down and must not stick out dangerously.",
+   "anchor": "Loads MUST be secured and MUST NOT stick out dangerously.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r6",
+   "rule": "Heavy vehicles and trailers must never be overloaded.",
+   "anchor": "Heavy vehicles or trailers MUST NOT be overloaded.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r7",
+   "rule": "Do not tow a weight that is greater than the legally recommended limit.",
+   "anchor": "You should not tow a weight greater than that recommended by the law.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r8",
+   "rule": "Safety chains must be fitted on all heavy vehicles towing a drawbar.",
+   "anchor": "Heavy vehicles towing a drawbar MUST have safety chains fitted.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r9",
+   "rule": "You may need to adjust your headlights when carrying a load or pulling a trailer.",
+   "anchor": "Carrying a load or pulling a trailer may require you to adjust the headlights.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r10",
+   "rule": "Properly distribute load weight to prevent swerving, snaking, or losing control of the vehicle.",
+   "anchor": "Weight should be properly distributed to avoid swerving, snaking or loss of control.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r11",
+   "rule": "Pick-up trucks and commercial vehicles must display their gross and net mass in kilograms.",
+   "anchor": "MUST display their gross and net mass in kilogrammes.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r12",
+   "rule": "Haulage trucks must not pass through or park in the Central Business District without authorization.",
+   "anchor": "Haulage trucks MUST NOT pass through and/or be parked in the CBD",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r13",
+   "rule": "Do not park heavy vehicles on the road verge or in residential areas.",
+   "anchor": "Heavy vehicles MUST NOT be parked on the verge of the road and in residential areas.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r14",
+   "rule": "Heavy vehicles parked along the highway must be moved completely off the road.",
+   "anchor": "If they are parked along the highway, they MUST be completely off the road.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r15",
+   "rule": "For safety reasons, attend to a broken down vehicle as soon as possible.",
+   "anchor": "a broken down vehicle should be attended to as soon as possible.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r16",
+   "rule": "Heavy vehicles carrying dangerous goods must be appropriately labelled.",
+   "anchor": "All heavy vehicles conveying dangerous goods MUST be appropriately labelled.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r17",
+   "rule": "Because a trailer is legally a vehicle, all rules applicable to other vehicles apply to it.",
+   "anchor": "all rules applicable to other vehicles also apply to it.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r18",
+   "rule": "Heavy vehicles must have a specified red and yellow chevron fitted at the rear.",
+   "anchor": "a specified red and yellow chevron fitted at the rear;",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r19",
+   "rule": "Heavy vehicles must have two specified white reflective strips fitted at the front.",
+   "anchor": "two specified white reflective strips fitted at the front;",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r20",
+   "rule": "Heavy vehicles must have specified yellow reflective strips fitted at the sides.",
+   "anchor": "specified yellow reflective strips fitted at the sides.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r21",
+   "rule": "A set of red reflective triangles must be carried on the vehicle in case of a breakdown.",
+   "anchor": "A set of red reflective triangles must be carried on the vehicle",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r22",
+   "rule": "Place red reflective triangles 30 to 50 metres behind and in front of a stationary vehicle.",
+   "anchor": "placed not less than 30 metres and not more than 50 metres behind and in front",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r23",
+   "rule": "Reflective triangles must be placed on the same side of the road as the broken down vehicle.",
+   "anchor": "The triangles MUST be on the same side of the road as the vehicle.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r24",
+   "rule": "Drivers must take note of the limits for width, height, length, axle, and vehicle loads for heavy vehicles.",
+   "anchor": "Take note of limits for width, height, length and axle and vehicle loads",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r25",
+   "rule": "Height markers must be fitted at both the front and rear of heavy motor vehicles.",
+   "anchor": "Heavy motor vehicles MUST be fitted with height markers both at the front and at the rear.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "id": "r26",
+   "rule": "An abnormal load vehicle (ALV) must always be under escort.",
+   "anchor": "An abnormal load vehicle MUST always be under escort.",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r27",
+   "rule": "An abnormal load vehicle must not travel on the road between 6 p.m. and 6 a.m.",
+   "anchor": "It MUST NOT be on the road between 6 p.m. and 6 a.m.",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r28",
+   "rule": "An abnormal load vehicle must always be labelled with 'ABNORMAL LOAD' in red.",
+   "anchor": "It MUST always be labelled \"ABNORMAL LOAD\" in red",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r29",
+   "rule": "ALVs must have red flags attached to their front and rear left and right corners.",
+   "anchor": "have red flags attached to its front and rear left and right corners.",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r30",
+   "rule": "ALVs must have flashing amber beacons and keep their headlamps on at all times.",
+   "anchor": "It MUST have flashing amber beacons and its headlamps MUST always be on.",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r31",
+   "rule": "An ALV may occupy multiple lanes and is usually driven in the centre of the road.",
+   "anchor": "occupy more than one lane, and is usually driven at the centre of the road",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r32",
+   "rule": "Never overtake an ALV unless the rear escort vehicle signals to do so or the road is clear.",
+   "anchor": "Never overtake an ALV, unless the rear escort vehicle signals that you should do so",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r33",
+   "rule": "Do not hog the road in front of an ALV on steep descents as the load pushes it forward.",
+   "anchor": "Do not hog the road in front of an ALV at a steep descent",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r34",
+   "rule": "It is not recommended for an ALV to travel under adverse weather or road conditions.",
+   "anchor": "It is not recommended that an ALV travels under adverse conditions.",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r35",
+   "rule": "When you see an ALV escort, pull off the road, let it pass, and proceed when safe.",
+   "anchor": "When an ALV escort is in sight, pull off the road, let it pass",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "id": "r36",
+   "rule": "Escort vehicles drive ahead of or behind an ALV to alert road users of impending danger.",
+   "anchor": "drives ahead of or behind an abnormal vehicle to flag down, or alert road-users",
+   "section": "10.2 Escort vehicles"
+  },
+  {
+   "id": "r37",
+   "rule": "Escort vehicles must display a board reading 'ABNORMAL LOAD VEHICLE AHEAD', red flags, and an amber beacon.",
+   "anchor": "displays a board written \" ABNORMAL LOAD VEHICLE AHEAD\", and bears red flags and an amber beacon.",
+   "section": "10.2 Escort vehicles"
+  },
+  {
+   "id": "r38",
+   "rule": "Always obey instructions from the escort vehicle; general road rules do not apply to ALVs.",
+   "anchor": "Always obey the instructions of the escort vehicle, as the general rules",
+   "section": "10.2 Escort vehicles"
+  },
+  {
+   "id": "r39",
+   "rule": "Slow down and prepare to pull off the road when seeing an escort vehicle on a blind curve.",
+   "anchor": "As soon as you see an escort vehicle on a blind rise or sharp curve, slow down",
+   "section": "10.2 Escort vehicles"
+  }
+ ],
+ "minutes_target": 6,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Heavy Vehicles & Abnormal Loads",
+   "subheading": "Dealing with the giants of the road",
+   "narration": "Massive haulage trucks and abnormal loads command our highways. Knowing exactly how to handle them, or react to them, prevents horrific accidents.",
+   "covers": [],
+   "audio": "lessons/l0901/2d0a804b7e9d.mp3",
+   "duration": 8.62
+  },
+  {
+   "type": "scenario",
+   "preset": "heavy_vehicle",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Truck takes a wide turn",
+     "tone": "info"
+    },
+    {
+     "at": 0.5,
+     "text": "Needs extra stopping distance",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Car waits safely",
+     "tone": "good"
+    }
+   ],
+   "narration": "Heavy vehicles are harder to handle because of their extra mass and length. The code says you must leave more space for them to pull up. Because of this, their speed is strictly limited by law and safety considerations.",
+   "covers": [
+    "r1",
+    "r2"
+   ],
+   "audio": "lessons/l0901/f4e50f0bfc3c.mp3",
+   "duration": 11.54
+  },
+  {
+   "type": "points",
+   "heading": "Towing Trailers & Caravans",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Exercise caution as trailers tend to sway"
+    },
+    {
+     "icon": "tool",
+     "text": "Safety chains needed for drawbar towing"
+    },
+    {
+     "icon": "x",
+     "text": "Never tow more than three trailers"
+    }
+   ],
+   "narration": "Trailers tend to sway violently, so keep firm control and exercise caution when overtaking. If a heavy vehicle is towing a drawbar, it must have safety chains fitted. Finally, you must not tow more than three trailers at once.",
+   "covers": [
+    "r3",
+    "r4",
+    "r8"
+   ],
+   "audio": "lessons/l0901/868b09456ad7.mp3",
+   "duration": 12.96
+  },
+  {
+   "type": "dodont",
+   "heading": "Managing Heavy Loads",
+   "do": [
+    "Distribute load weight properly",
+    "Tie loads down securely"
+   ],
+   "dont": [
+    "Overload trailers",
+    "Let loads stick out",
+    "Exceed legal weight limits"
+   ],
+   "narration": "Distribute your load properly to avoid swerving, snaking, or losing control. Never overload heavy vehicles. Loads must be securely tied down and must never stick out dangerously. Also, never tow a weight greater than the legally recommended limit.",
+   "covers": [
+    "r5",
+    "r6",
+    "r7",
+    "r10"
+   ],
+   "audio": "lessons/l0901/395bc58dc672.mp3",
+   "duration": 14.3
+  },
+  {
+   "type": "question",
+   "question": "What must you often adjust on your vehicle when carrying a heavy load or pulling a trailer?",
+   "options": [
+    "Your tyre size",
+    "Your steering wheel height",
+    "Your headlights"
+   ],
+   "answer_index": 2,
+   "narration": "When you add massive weight to the back of a vehicle, the balance changes. What component at the front needs your attention before driving?",
+   "reveal_narration": "You may need to adjust your headlights. The heavy weight in the back pushes the front of your car up, blinding oncoming traffic on dark highways. Adjusting them downward restores safe visibility.",
+   "covers": [
+    "r9"
+   ],
+   "audio": "lessons/l0901/1756b5cfe138.mp3",
+   "duration": 7.2,
+   "reveal_audio": "lessons/l0901/ef343a60c765.mp3",
+   "reveal_duration": 9.46
+  },
+  {
+   "type": "points",
+   "heading": "Vehicle Mass & Limits",
+   "items": [
+    {
+     "icon": "info",
+     "text": "Display gross mass in kilograms"
+    },
+    {
+     "icon": "info",
+     "text": "Display net mass in kilograms"
+    },
+    {
+     "icon": "warning",
+     "text": "Note all width and height limits"
+    }
+   ],
+   "narration": "Pick-up trucks, ZUPCO buses, and other commercial vehicles must clearly display their gross and net mass in kilograms. Drivers must also carefully take note of the limits for width, height, length, axle, and vehicle loads.",
+   "covers": [
+    "r11",
+    "r24"
+   ],
+   "audio": "lessons/l0901/d3dcb62c235d.mp3",
+   "duration": 12.96
+  },
+  {
+   "type": "rule",
+   "quote": "Since a trailer is a vehicle, all rules applicable to other vehicles also apply to it.",
+   "section": "9. Rules for drivers of heavy vehicles",
+   "narration": "Do not treat a trailer as just an attachment. The code clearly states that because it is legally a vehicle, it is subject to the exact same strict road regulations and traffic laws as the car pulling it.",
+   "covers": [
+    "r17"
+   ],
+   "audio": "lessons/l0901/0d9c589bf168.mp3",
+   "duration": 11.95
+  },
+  {
+   "type": "sign_focus",
+   "sign": "residential-area",
+   "facts": [
+    "Indicates a residential area",
+    "No heavy vehicle parking allowed",
+    "Do not park on the road verge"
+   ],
+   "narration": "Heavy vehicles must not be parked on the road verge or in residential areas. Furthermore, haulage trucks must not pass through or park in the Central Business District in cities like Harare or Bulawayo without specific authorisation.",
+   "covers": [
+    "r12",
+    "r13"
+   ],
+   "audio": "lessons/l0901/eb4d3cfc25dd.mp3",
+   "duration": 13.49
+  },
+  {
+   "type": "compare",
+   "heading": "Parking Along the Highway",
+   "wrong": {
+    "title": "Partially on road",
+    "text": "Leaving tyres on the tarmac is deadly"
+   },
+   "right": {
+    "title": "Completely off road",
+    "text": "Move entirely clear of the highway"
+   },
+   "narration": "If you must park a heavy vehicle along a major route, the code says it must be moved completely off the road. Leaving any part of a heavy truck on the tarmac invites devastating high-speed collisions.",
+   "covers": [
+    "r14"
+   ],
+   "audio": "lessons/l0901/155718607673.mp3",
+   "duration": 11.62
+  },
+  {
+   "type": "scenario",
+   "preset": "breakdown",
+   "weather": "night",
+   "rotated": true,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Vehicle breaks down",
+     "tone": "bad"
+    },
+    {
+     "at": 0.5,
+     "text": "Hazard lights switched on",
+     "tone": "good"
+    },
+    {
+     "at": 0.8,
+     "text": "Triangles placed properly",
+     "tone": "good"
+    }
+   ],
+   "narration": "A broken down truck causes chaos on dark roads. For safety reasons, you must attend to a broken down vehicle as soon as possible. A set of red reflective triangles must always be carried for use in a breakdown.",
+   "covers": [
+    "r15",
+    "r21"
+   ],
+   "audio": "lessons/l0901/437931389944.mp3",
+   "duration": 12.0
+  },
+  {
+   "type": "steps",
+   "heading": "Placing Breakdown Triangles",
+   "steps": [
+    "Walk 30 to 50 metres behind the vehicle",
+    "Place the first red reflective triangle",
+    "Place another 30 to 50 metres in front",
+    "Ensure both are on the vehicle's side"
+   ],
+   "narration": "Place one red reflective triangle 30 to 50 metres behind the stationary vehicle, and another 30 to 50 metres in front. Ensure both triangles are on the exact same side of the road as the broken down vehicle.",
+   "covers": [
+    "r22",
+    "r23"
+   ],
+   "audio": "lessons/l0901/2be1903f1df5.mp3",
+   "duration": 11.81
+  },
+  {
+   "type": "exam",
+   "question_id": "q013",
+   "narration": "Consider this VID exam question about towing limits. The highway code strictly dictates how many loads you can pull. Rule 9 clearly states you must not tow more than three trailers. Therefore, the correct answer is 'Three trailers'.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0901/9b8457fc2dd3.mp3",
+   "duration": 12.5
+  },
+  {
+   "type": "points",
+   "heading": "Heavy Vehicle Reflectors",
+   "items": [
+    {
+     "icon": "light",
+     "text": "Rear: Red and yellow chevron"
+    },
+    {
+     "icon": "light",
+     "text": "Front: Two white reflective strips"
+    },
+    {
+     "icon": "light",
+     "text": "Sides: Yellow reflective strips"
+    },
+    {
+     "icon": "warning",
+     "text": "Height markers at both front and rear"
+    }
+   ],
+   "narration": "Heavy vehicles need specific reflectors to be seen. You must have a specified red and yellow chevron fitted at the rear, two white strips at the front, and yellow strips on the sides. Height markers must be fitted front and rear.",
+   "covers": [
+    "r18",
+    "r19",
+    "r20",
+    "r25"
+   ],
+   "audio": "lessons/l0901/79ae53eeb203.mp3",
+   "duration": 12.6
+  },
+  {
+   "type": "exam",
+   "question_id": "q186",
+   "narration": "This real exam question tests your knowledge of those heavy vehicle reflectors. The code mandates two white reflective strips at the front, and a red and yellow chevron at the rear. So, the correct choice is 'White in front and red and yellow chevron pattern at the rear'.",
+   "covers": [
+    "r18",
+    "r19"
+   ],
+   "audio": "lessons/l0901/6e54fab66911.mp3",
+   "duration": 14.02
+  },
+  {
+   "type": "sign_focus",
+   "sign": "abnormal-vehicle-a-vehicle-that-operates-under-a-permit",
+   "facts": [
+    "Labelled 'ABNORMAL LOAD' in red",
+    "Red flags on all four corners",
+    "Must always be under escort"
+   ],
+   "narration": "Abnormal load vehicles, or ALVs, demand extreme caution. An ALV must always be under escort. It must be labelled 'ABNORMAL LOAD' in red, and have red flags attached to its front and rear left and right corners.",
+   "covers": [
+    "r26",
+    "r28",
+    "r29"
+   ],
+   "audio": "lessons/l0901/86382fa59d5b.mp3",
+   "duration": 13.03
+  },
+  {
+   "type": "points",
+   "heading": "ALV Road Presence",
+   "items": [
+    {
+     "icon": "light",
+     "text": "Flashing amber beacons active"
+    },
+    {
+     "icon": "light",
+     "text": "Headlamps kept on at all times"
+    },
+    {
+     "icon": "warning",
+     "text": "Occupies multiple lanes in the centre"
+    }
+   ],
+   "narration": "ALVs must have flashing amber beacons and keep their headlamps on always. Because of their massive dimensions, ALVs may occupy more than one lane. They are usually driven right at the centre of the road, becoming a high risk.",
+   "covers": [
+    "r30",
+    "r31"
+   ],
+   "audio": "lessons/l0901/9c0b3462aa01.mp3",
+   "duration": 13.27
+  },
+  {
+   "type": "dodont",
+   "heading": "Escort Vehicles",
+   "do": [
+    "Obey escort instructions always",
+    "Watch for amber beacons"
+   ],
+   "dont": [
+    "Assume normal road rules apply",
+    "Ignore escort warnings"
+   ],
+   "narration": "Escort vehicles drive ahead or behind to warn users of impending danger. They display a board reading 'ABNORMAL LOAD VEHICLE AHEAD', red flags, and an amber beacon. Always obey the escort vehicle; general road rules do not apply to ALVs.",
+   "covers": [
+    "r36",
+    "r37",
+    "r38"
+   ],
+   "audio": "lessons/l0901/be599edc8c82.mp3",
+   "duration": 14.4
+  },
+  {
+   "type": "question",
+   "question": "You are stuck behind a slow-moving Abnormal Load Vehicle on the highway. When is it safe to pass?",
+   "options": [
+    "As soon as you see an open lane",
+    "Only when the rear escort signals",
+    "Whenever the ALV stops"
+   ],
+   "answer_index": 1,
+   "narration": "These huge convoys crawl along, testing your patience. But under what exact condition does the highway code permit you to overtake them?",
+   "reveal_narration": "The code says never overtake an ALV unless the rear escort vehicle signals that you should do so, or the road ahead is clearly empty. Impatience here can easily cause a fatal crash.",
+   "covers": [
+    "r32"
+   ],
+   "audio": "lessons/l0901/d66935a41d83.mp3",
+   "duration": 7.97,
+   "reveal_audio": "lessons/l0901/c1e469d09d8f.mp3",
+   "reveal_duration": 10.75
+  },
+  {
+   "type": "scenario",
+   "preset": "no_overtaking_bend",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Blind curve ahead",
+     "tone": "info"
+    },
+    {
+     "at": 0.4,
+     "text": "Escort vehicle appears",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Pull off safely to wait",
+     "tone": "good"
+    }
+   ],
+   "narration": "If you spot an escort vehicle on a blind rise or curve, slow down immediately and prepare to pull off. When an ALV escort is in sight, pull completely off the road, let it pass, and proceed only when safe.",
+   "covers": [
+    "r35",
+    "r39"
+   ],
+   "audio": "lessons/l0901/b06ba80159f4.mp3",
+   "duration": 13.27
+  },
+  {
+   "type": "compare",
+   "heading": "Hills and Weather",
+   "wrong": {
+    "title": "Hogging space ahead",
+    "text": "Driving closely in front on a descent"
+   },
+   "right": {
+    "title": "Giving clear space",
+    "text": "Staying out of the massive load's path"
+   },
+   "narration": "Do not hog the road in front of an ALV on a steep descent. The massive load tends to push the vehicle forward, making it hard to stop. It is also not recommended for an ALV to travel under adverse weather conditions.",
+   "covers": [
+    "r33",
+    "r34"
+   ],
+   "audio": "lessons/l0901/be8c42d483a1.mp3",
+   "duration": 13.42
+  },
+  {
+   "type": "rule",
+   "quote": "It MUST NOT be on the road between 6 p.m. and 6 a.m.",
+   "section": "10.1 Abnormal load vehicles",
+   "narration": "Abnormal load vehicles are massive and extremely difficult to navigate around safely in the dark. For this reason, the law bans them from night driving entirely.",
+   "covers": [
+    "r27"
+   ],
+   "audio": "lessons/l0901/fbac65e1078e.mp3",
+   "duration": 9.82
+  },
+  {
+   "type": "points",
+   "heading": "Dangerous Cargo",
+   "items": [
+    {
+     "icon": "warning",
+     "text": "Dangerous goods must be labelled"
+    },
+    {
+     "icon": "info",
+     "text": "Protects public from toxic spills"
+    },
+    {
+     "icon": "first_aid",
+     "text": "Alerts emergency services instantly"
+    }
+   ],
+   "narration": "Heavy vehicles conveying dangerous goods must be appropriately labelled. This critical rule warns emergency services in case of a crash, protecting both the driver and the public from toxic or flammable chemical spills.",
+   "covers": [
+    "r16"
+   ],
+   "audio": "lessons/l0901/c6916168989a.mp3",
+   "duration": 11.23
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Leave heavy vehicles extra space to stop",
+    "Never tow more than three trailers",
+    "Place triangles 30-50m away in a breakdown",
+    "ALVs must always be under escort",
+    "Obey all escort vehicle instructions",
+    "ALVs must not travel from 6pm to 6am"
+   ],
+   "narration": "Always remember these critical points: Give heavy vehicles extra space to stop. Never tow more than three trailers. In a breakdown, place warning triangles 30 to 50 metres away. ALVs always require an escort, and you must obey that escort's instructions without question.",
+   "covers": [],
+   "audio": "lessons/l0901/8056e961cb93.mp3",
+   "duration": 16.42
+  }
+ ],
+ "checks": [
+  {
+   "question": "What information must pick-up trucks and commercial vehicles display on their exterior?",
+   "options": [
+    "Gross and net mass in kilograms",
+    "Maximum passenger capacity",
+    "Tyre pressure limits"
+   ],
+   "answer_index": 0,
+   "why": "The code requires pick-up trucks and other commercial vehicles to display their gross and net mass in kilogrammes.",
+   "section": "9. Rules for drivers of heavy vehicles"
+  },
+  {
+   "question": "During which hours are Abnormal Load Vehicles (ALVs) banned from travelling on the road?",
+   "options": [
+    "During peak traffic hours only",
+    "Between 6 p.m. and 6 a.m.",
+    "During the rainy season"
+   ],
+   "answer_index": 1,
+   "why": "An abnormal load vehicle MUST NOT be on the road between 6 p.m. and 6 a.m.",
+   "section": "10.1 Abnormal load vehicles"
+  },
+  {
+   "question": "What should you do if you encounter an ALV escort vehicle on a blind rise or sharp curve?",
+   "options": [
+    "Flash your headlights to warn them",
+    "Speed up to clear the curve quickly",
+    "Slow down and prepare to pull off the road"
+   ],
+   "answer_index": 2,
+   "why": "As soon as you see an escort vehicle on a blind rise or sharp curve, you must slow down and prepare to pull off the road to avoid a collision.",
+   "section": "10.2 Escort vehicles"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "What is the maximum number of trailers a heavy vehicle can tow?",
+   "back": "Three trailers."
+  },
+  {
+   "front": "What reflectors are required at the rear of heavy vehicles?",
+   "back": "A specified red and yellow chevron."
+  },
+  {
+   "front": "At what distance must you place red reflective triangles during a breakdown?",
+   "back": "30 to 50 metres behind and in front of the vehicle."
+  },
+  {
+   "front": "What curfew applies to Abnormal Load Vehicles?",
+   "back": "They must not be on the road between 6 p.m. and 6 a.m."
+  },
+  {
+   "front": "What must you do when an ALV escort is in sight?",
+   "back": "Pull off the road, let it pass, and proceed when it is safe."
+  },
+  {
+   "front": "Who dictates the rules around an ALV on the road?",
+   "back": "The escort vehicle. General road rules do not apply to ALVs."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}

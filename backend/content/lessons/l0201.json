@@ -1,0 +1,329 @@
+{
+ "id": "l0201",
+ "module_id": "m02",
+ "title": "Meeting other vehicles",
+ "summary": "The learner will know exactly where to position their vehicle when meeting oncoming traffic on regular, narrow, and strip roads, and how to safely pass heavy vehicles with trailers.",
+ "sections": [
+  "2.3 Meeting other vehicles"
+ ],
+ "rules": [
+  {
+   "id": "r1",
+   "rule": "When meeting oncoming vehicles, you must keep well to your side of the road.",
+   "anchor": "When you meet oncoming vehicles, keep well to your side",
+   "section": "2.3 Meeting other vehicles (page 7)"
+  },
+  {
+   "id": "r2",
+   "rule": "On strip roads, your right-hand (offside) wheels must be positioned on the left-hand strip.",
+   "anchor": "On strip roads your offside (right-hand) wheels should be on the left-hand strip.",
+   "section": "2.3 Meeting other vehicles (page 7)"
+  },
+  {
+   "id": "r3",
+   "rule": "Motorcyclists are fully entitled to use one strip on a strip road.",
+   "anchor": "Motor cyclists are entitled to use of one strip.",
+   "section": "2.3 Meeting other vehicles (page 7)"
+  },
+  {
+   "id": "r4",
+   "rule": "On narrow, single-lane tarmac roads, move far enough to your left to give oncoming vehicles room to pass safely.",
+   "anchor": "move sufficiently far to your left to allow the other vehicle room",
+   "section": "2.3 Meeting other vehicles (page 7)"
+  },
+  {
+   "id": "r5",
+   "rule": "Because single-lane tarmac roads are narrow, your left-hand (nearside) wheels must go onto the gravel verges to pass.",
+   "anchor": "your nearside (left-hand) wheels should be well on the gravel verges",
+   "section": "2.3 Meeting other vehicles (page 7)"
+  },
+  {
+   "id": "r6",
+   "rule": "Heavy vehicles may be towing trailers; keep well clear of them until the entire vehicle and trailer have passed.",
+   "anchor": "Keep well clear until the whole train has passed.",
+   "section": "2.3 Meeting other vehicles (page 7)"
+  }
+ ],
+ "minutes_target": 3,
+ "scenes": [
+  {
+   "type": "title",
+   "heading": "Meeting Other Vehicles",
+   "subheading": "You meet a speeding kombi on a narrow road. Now what?",
+   "narration": "Imagine driving just outside Bulawayo. Suddenly, a fast-moving kombi appears right in front of you on a narrow stretch. Knowing exactly where to put your wheels ensures you keep well to your side of the road.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0201/5ddb071980c3.mp3",
+   "duration": 10.7
+  },
+  {
+   "type": "scenario",
+   "preset": "meeting_oncoming",
+   "weather": "day",
+   "rotated": false,
+   "beats": [
+    {
+     "at": 0.2,
+     "text": "Keep well to your side",
+     "tone": "info"
+    },
+    {
+     "at": 0.7,
+     "text": "Leave plenty of room",
+     "tone": "good"
+    }
+   ],
+   "narration": "When you meet oncoming vehicles, the code says you must keep well to your side of the road. Zimbabwe drives on the left, so stay far to the left to give the other driver space.",
+   "covers": [
+    "r1"
+   ],
+   "audio": "lessons/l0201/10e078eeaa91.mp3",
+   "duration": 9.02
+  },
+  {
+   "type": "points",
+   "heading": "Driving on Strip Roads",
+   "items": [
+    {
+     "icon": "car",
+     "text": "Right-hand wheels on the left strip"
+    },
+    {
+     "icon": "motorbike",
+     "text": "Motorcyclists get one full strip"
+    }
+   ],
+   "narration": "Rural areas often have strip roads. When a car approaches, you must move over so your right-hand, or offside, wheels run exactly on the left-hand strip.",
+   "covers": [
+    "r2"
+   ],
+   "audio": "lessons/l0201/1013cc68c35a.mp3",
+   "duration": 8.9
+  },
+  {
+   "type": "question",
+   "question": "Where should a motorcyclist ride when meeting oncoming traffic on a strip road?",
+   "options": [
+    "On the gravel entirely",
+    "On one of the strips",
+    "In the grassy ditch"
+   ],
+   "answer_index": 1,
+   "narration": "Think about motorcycles on these rural strip roads. When a car approaches, do they have to move completely off the road onto the loose gravel?",
+   "reveal_narration": "The correct answer is on one of the strips. The code strictly states that motor cyclists are entitled to the use of one strip when meeting other vehicles.",
+   "covers": [
+    "r3"
+   ],
+   "audio": "lessons/l0201/a6eaee8b4588.mp3",
+   "duration": 7.1,
+   "reveal_audio": "lessons/l0201/09badb84b2ff.mp3",
+   "reveal_duration": 8.9
+  },
+  {
+   "type": "rule",
+   "quote": "On single lane (narrow) tarmac roads, move sufficiently far to your left to allow the other vehicle room to pass safely.",
+   "section": "2.3 Meeting other vehicles",
+   "narration": "Single-lane tarmac roads are common when connecting farms or smaller towns. As there is not enough room on these narrow surfaces for two cars, you must make room.",
+   "covers": [
+    "r4"
+   ],
+   "audio": "lessons/l0201/578dd1845d29.mp3",
+   "duration": 9.55
+  },
+  {
+   "type": "compare",
+   "heading": "Narrow Tarmac Passing",
+   "wrong": {
+    "title": "Staying on the tar",
+    "text": "Keeping all wheels on the narrow tarmac blocks the road."
+   },
+   "right": {
+    "title": "Using the verge",
+    "text": "Putting your left wheels well onto the gravel verge."
+   },
+   "narration": "Because there is not enough room on the tar, someone has to move. The code says your nearside, or left-hand, wheels must be well on the gravel verges of the road.",
+   "covers": [
+    "r5"
+   ],
+   "audio": "lessons/l0201/de8f53d651ab.mp3",
+   "duration": 9.07
+  },
+  {
+   "type": "steps",
+   "heading": "Passing on Narrow Tarmac",
+   "steps": [
+    "Notice the oncoming vehicle",
+    "Move sufficiently far left",
+    "Put nearside wheels on the gravel",
+    "Allow room to pass safely"
+   ],
+   "narration": "When driving on narrow surfaces, follow the right procedure to pass safely. You must move sufficiently far to your left and put your nearside, or left-hand, wheels well on the gravel verges to give the other vehicle room.",
+   "covers": [
+    "r4",
+    "r5"
+   ],
+   "audio": "lessons/l0201/f89339106c9b.mp3",
+   "duration": 11.98
+  },
+  {
+   "type": "dodont",
+   "heading": "Meeting Heavy Vehicles",
+   "do": [
+    "Keep well clear",
+    "Wait for the entire train to pass"
+   ],
+   "dont": [
+    "Steer back towards the centre early",
+    "Assume the vehicle has no trailer"
+   ],
+   "narration": "Out on the highways near Harare, you will frequently meet big haulage trucks. The code warns that a heavy vehicle might be drawing a trailer. Because of this, never steer back towards the centre line the moment the main truck cabin passes you.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0201/f02ab25c0e2e.mp3",
+   "duration": 13.44
+  },
+  {
+   "type": "scenario",
+   "preset": "heavy_vehicle",
+   "weather": "dusk",
+   "rotated": true,
+   "beats": [
+    {
+     "at": 0.1,
+     "text": "Truck approaches",
+     "tone": "info"
+    },
+    {
+     "at": 0.8,
+     "text": "Wait for the trailer",
+     "tone": "good"
+    }
+   ],
+   "narration": "Watch this long truck pass on the road. The strict rule here is that you must keep well clear until the whole train has completely passed your vehicle. Always assume a heavy vehicle might have a trailer attached.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0201/8cd6049ba3cb.mp3",
+   "duration": 10.75
+  },
+  {
+   "type": "question",
+   "question": "Why must you stay well clear when passing a heavy vehicle?",
+   "options": [
+    "It might drop its cargo on the road",
+    "It might be drawing a trailer",
+    "It is always driving over the speed limit"
+   ],
+   "answer_index": 1,
+   "narration": "Imagine a massive truck approaching on the highway. Why does the code specifically warn you to stay clear of the back of it as it goes by?",
+   "reveal_narration": "The correct answer is that a heavy vehicle might be drawing a trailer. You must keep well clear until the whole train has passed.",
+   "covers": [
+    "r6"
+   ],
+   "audio": "lessons/l0201/931b7f2f6ff1.mp3",
+   "duration": 7.75,
+   "reveal_audio": "lessons/l0201/f60e841ab76f.mp3",
+   "reveal_duration": 6.58
+  },
+  {
+   "type": "recap",
+   "items": [
+    "Keep well to your side when meeting vehicles.",
+    "Put your right-hand wheels on the left strip.",
+    "Motorcycles are entitled to one full strip.",
+    "Put your left-hand wheels on the gravel for narrow tarmac.",
+    "Wait for the full truck and trailer to pass."
+   ],
+   "narration": "Let us round up the facts. Always keep well to your side of the road. Drop your nearside wheels onto the gravel or position your offside wheels on the strip. Finally, keep clear of heavy vehicles until the whole train has passed.",
+   "covers": [
+    "r1",
+    "r2",
+    "r3",
+    "r4",
+    "r5",
+    "r6"
+   ],
+   "audio": "lessons/l0201/b0105faa8045.mp3",
+   "duration": 13.15
+  }
+ ],
+ "checks": [
+  {
+   "question": "What is the general rule when meeting an oncoming vehicle?",
+   "options": [
+    "Keep well to your side of the road",
+    "Move to the centre to block them",
+    "Flash your headlights rapidly"
+   ],
+   "answer_index": 0,
+   "why": "The code clearly states that when you meet oncoming vehicles, you must keep well to your side of the road.",
+   "section": "2.3 Meeting other vehicles"
+  },
+  {
+   "question": "Where should your wheels be when passing another car on a strip road?",
+   "options": [
+    "Left wheels in the ditch, right wheels on gravel",
+    "Offside (right-hand) wheels on the left-hand strip",
+    "All wheels straddling the centre grass"
+   ],
+   "answer_index": 1,
+   "why": "On strip roads, your offside (right-hand) wheels should be positioned on the left-hand strip.",
+   "section": "2.3 Meeting other vehicles"
+  },
+  {
+   "question": "What must you do on a narrow single-lane tarmac road when meeting a vehicle?",
+   "options": [
+    "Speed up to pass quickly",
+    "Honk until the other vehicle reverses",
+    "Put your nearside (left-hand) wheels well on the gravel verge"
+   ],
+   "answer_index": 2,
+   "why": "Because there is not enough room for two cars on the tarmac, your left-hand (nearside) wheels should be well on the gravel verges.",
+   "section": "2.3 Meeting other vehicles"
+  },
+  {
+   "question": "When meeting a heavy vehicle, why must you keep well clear?",
+   "options": [
+    "It might be drawing a trailer",
+    "It has brighter headlights",
+    "Heavy vehicles always throw up dust"
+   ],
+   "answer_index": 0,
+   "why": "A heavy vehicle might be drawing a trailer. Keep well clear until the whole train has passed.",
+   "section": "2.3 Meeting other vehicles"
+  }
+ ],
+ "flashcards": [
+  {
+   "front": "When meeting an oncoming vehicle, what must you do?",
+   "back": "Keep well to your side of the road."
+  },
+  {
+   "front": "On a strip road, where do your offside (right) wheels go when meeting traffic?",
+   "back": "On the left-hand strip."
+  },
+  {
+   "front": "What right do motorcyclists have on a strip road?",
+   "back": "They are entitled to the use of one full strip."
+  },
+  {
+   "front": "On a single-lane narrow tarmac road, where must your nearside (left) wheels go?",
+   "back": "Well onto the gravel verges of the road."
+  },
+  {
+   "front": "Why must you move your wheels onto the gravel on single-lane tarmac roads?",
+   "back": "Because there is not enough room for two cars to pass safely on the narrow surface."
+  },
+  {
+   "front": "When meeting a heavy vehicle, how long should you keep well clear?",
+   "back": "Until the whole train (including any trailer) has passed."
+  }
+ ],
+ "model": "gemini-pro",
+ "voice": {
+  "model": "gemini-3.8-flash-tts",
+  "voice": "Achird"
+ }
+}
